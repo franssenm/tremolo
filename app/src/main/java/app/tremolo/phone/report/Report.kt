@@ -215,7 +215,7 @@ fun resultRows(
     posturePct?.let { add("At rest in dystonic posture (experimental)" to Fmt.pct(it)) }
     irregularPct?.let { add("Irregular movement at rest (experimental)" to Fmt.pct(it)) }
     summary.walking?.let {
-        add("Walking pace (${it.count} checks)" to "${Fmt.num(it.medianCadenceSpm, 0)} steps/min")
+        add((if (it.count == 1) "Walking pace (1 check)" else "Walking pace (${it.count} checks)") to "${Fmt.num(it.medianCadenceSpm, 0)} steps/min")
         add("Arm swing while walking" to "${Fmt.num(it.medianArmSwingDegPerSec, 0)} °/s")
     }
 }
@@ -301,7 +301,7 @@ class SettingResult(
         return "tremor ${avg { it.tremor }}, side effects ${avg { it.sideEffects }}, " +
             "mood ${avg { it.mood }}" +
             symptomAverages().entries.joinToString("") { ", ${it.key} ${Fmt.num(it.value)}" } +
-            " (${ratings.size} days)"
+            if (ratings.size == 1) " (1 day)" else " (${ratings.size} days)"
     }
 }
 

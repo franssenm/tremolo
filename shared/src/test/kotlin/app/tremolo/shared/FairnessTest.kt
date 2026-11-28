@@ -73,7 +73,7 @@ class FairnessTest {
         val concerns = Fairness.check(a, b, "Program A", "Program B", zone).concerns
         assertEquals(concerns.toString(), 2, concerns.size)
         assertTrue(concerns.any { "at rest in 100%" in it })
-        assertTrue(concerns.any { "Program A was measured on only 1 day" in it })
+        assertTrue(concerns.any { "Program A covers only about one day" in it })
     }
 
     @Test

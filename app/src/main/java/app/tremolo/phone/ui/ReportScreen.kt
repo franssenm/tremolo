@@ -385,10 +385,11 @@ private fun ComparisonCard(a: SettingResult, b: SettingResult, comparison: Compa
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("A: ${a.label}  vs  B: ${b.label}", style = MaterialTheme.typography.titleMedium)
-            Text(describeComparison(comparison.tremorTime, a.label, b.label, "time with tremor", " percentage points"))
-            Text(describeComparison(comparison.amplitude, a.label, b.label, "tremor strength", " °/s"))
+            // The heading says what A and B are; repeating the full names makes the lines unreadable.
+            Text(describeComparison(comparison.tremorTime, "A", "B", "time with tremor", " percentage points"))
+            Text(describeComparison(comparison.amplitude, "A", "B", "tremor strength", " °/s"))
             val fairness = remember(a.key, b.key) {
-                Fairness.check(a.samples, b.samples, a.label, b.label, ZoneId.systemDefault(), a.dayKinds, b.dayKinds)
+                Fairness.check(a.samples, b.samples, "A", "B", ZoneId.systemDefault(), a.dayKinds, b.dayKinds)
             }
             Text("Is this a fair comparison?", style = MaterialTheme.typography.titleSmall)
             if (fairness.fair) {

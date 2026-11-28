@@ -33,6 +33,9 @@ object Fairness {
     /** Fewer days than this cannot show how much one day differs from the next. */
     const val MIN_DAYS = 3
 
+    /** Measurements within this span count as one day of measuring, with some slack for a late end. */
+    const val ONE_DAY_MILLIS = 30 * 3_600_000L
+
     /** A group (time of day and activity) needs this many measurements on both sides to be matched. */
     const val MIN_PER_GROUP = 5
 
@@ -97,12 +100,18 @@ object Fairness {
             }
         }
 
-        listOf(labelA to days(ua), labelB to days(ub)).forEach { (label, count) ->
-            if (count < MIN_DAYS) {
-                concerns += if (count == 1) {
-                    "$label was measured on only 1 day, so an unusual day can explain a difference."
-                } else {
-                    "$label was measured on only $count days, so an unusual day can explain a difference."
+        // A trial of 24 hours touches two dates but is still one day of measuring.
+        fun aboutOneDay(samples: List<Sample>) =
+            samples.maxOf { it.timeMillis } - samples.minOf { it.timeMillis } <= ONE_DAY_MILLIS
+        if (aboutOneDay(ua) && aboutOneDay(ub)) {
+            concerns += "$labelA and $labelB each cover only about one day, so an unusual day can explain a difference."
+        } else {
+            listOf(labelA to ua, labelB to ub).forEach { (label, samples) ->
+                val count = days(samples)
+                if (aboutOneDay(samples)) {
+                    concerns += "$label covers only about one day, so an unusual day can explain a difference."
+                } else if (count < MIN_DAYS) {
+                    concerns += "$label was measured on only $count days, so an unusual day can explain a difference."
                 }
             }
         }
