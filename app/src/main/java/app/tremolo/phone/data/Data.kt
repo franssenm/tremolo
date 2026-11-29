@@ -57,6 +57,16 @@ data class DbsSetting(
         return if (amplitudes.isEmpty()) label else "$label · ${tr("body")} $amplitudes mA"
     }
 
+    /** Everything about the setting as text, to keep with a trial that was measured on it. */
+    fun toSnapshot(): String = org.json.JSONObject()
+        .put("id", id).put("label", label)
+        .put("amplitudeLeft", amplitudeLeft).put("amplitudeRight", amplitudeRight)
+        .put("pulseWidthLeft", pulseWidthLeft).put("pulseWidthRight", pulseWidthRight)
+        .put("frequencyLeft", frequencyLeft).put("frequencyRight", frequencyRight)
+        .put("contactsLeft", contactsLeft).put("contactsRight", contactsRight)
+        .put("notes", notes).put("photoPath", photoPath)
+        .toString()
+
     /** One-line description of the parameters that were filled in. */
     fun details(): String {
         fun side(name: String, amp: String, pw: String, freq: String, contacts: String): String? {
@@ -76,6 +86,19 @@ data class DbsSetting(
     }
 }
 
+/** The setting a snapshot made with [DbsSetting.toSnapshot] describes; null when there is none. */
+fun settingFromSnapshot(snapshot: String): DbsSetting? = if (snapshot.isBlank()) null else runCatching {
+    val json = org.json.JSONObject(snapshot)
+    DbsSetting(
+        id = json.optLong("id"), label = json.optString("label"),
+        amplitudeLeft = json.optString("amplitudeLeft"), amplitudeRight = json.optString("amplitudeRight"),
+        pulseWidthLeft = json.optString("pulseWidthLeft"), pulseWidthRight = json.optString("pulseWidthRight"),
+        frequencyLeft = json.optString("frequencyLeft"), frequencyRight = json.optString("frequencyRight"),
+        contactsLeft = json.optString("contactsLeft"), contactsRight = json.optString("contactsRight"),
+        notes = json.optString("notes"), photoPath = json.optString("photoPath"),
+    )
+}.getOrNull()
+
 @Entity(tableName = "trials")
 data class Trial(
     @PrimaryKey val id: String,
@@ -94,8 +117,17 @@ data class Trial(
     val blindCode: String? = null,
     /** "left" or "right": the wrist the watch was on; "" for trials from before this was recorded. */
     val wrist: String = "",
+    /**
+     * The setting as it was while this trial ran ([DbsSetting.toSnapshot]). A patient can change
+     * the amplitude of a setting afterwards; a finished trial keeps what it was measured on.
+     * It follows edits of the setting only while the trial is still running. "" for none.
+     */
+    val settingSnapshot: String = "",
 ) {
     val endMillis: Long get() = endedMillis ?: plannedEndMillis
+
+    /** The setting this trial was measured on, as it was then; null for a trial without a snapshot. */
+    fun measuredSetting(): DbsSetting? = settingFromSnapshot(settingSnapshot)
 
     /** True during the settling-in gap after a switch, before measuring begins. */
     fun inWashout(now: Long = System.currentTimeMillis()): Boolean = isRunning(now) && now < startMillis
@@ -309,6 +341,10 @@ interface TremoloDao {
     @Insert
     suspend fun insertTrial(trial: Trial)
 
+    /** Trials still running take over an edit of their setting; finished ones keep what they had. */
+    @Query("UPDATE trials SET settingSnapshot = :snapshot WHERE settingId = :settingId AND endedMillis IS NULL AND plannedEndMillis > :now")
+    suspend fun refreshRunningSnapshots(settingId: Long, snapshot: String, now: Long = System.currentTimeMillis())
+
     @Query("UPDATE trials SET endedMillis = :at WHERE id = :id")
     suspend fun endTrial(id: String, at: Long)
 
@@ -426,7 +462,7 @@ interface TremoloDao {
         SkipRecord::class, DailyRating::class, EventLogEntry::class, Medication::class,
         Plan::class, PhoneTest::class, DayKindEntry::class, SymptomScore::class,
     ],
-    version = 9,
+    version = 10,
     exportSchema = false,
 )
 @TypeConverters(Converters::class)
@@ -437,7 +473,7 @@ abstract class TremoloDatabase : RoomDatabase() {
         /** [demo] opens the separate database with example data instead of the user's own. */
         fun open(context: Context, demo: Boolean = false): TremoloDatabase =
             Room.databaseBuilder(context, TremoloDatabase::class.java, if (demo) Demo.DB_NAME else "tremolo.db")
-                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9)
+                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10)
                 .build()
 
         /**
@@ -473,6 +509,31 @@ abstract class TremoloDatabase : RoomDatabase() {
                     "CREATE TABLE IF NOT EXISTS medications (id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, " +
                         "name TEXT NOT NULL, dose TEXT NOT NULL, times TEXT NOT NULL, remind INTEGER NOT NULL)",
                 )
+            }
+        }
+
+        /**
+         * Trials get a copy of their setting. Existing trials are given the setting as it is
+         * now, which is the best that is known about what they were measured on.
+         */
+        private val MIGRATION_9_10 = object : Migration(9, 10) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE trials ADD COLUMN settingSnapshot TEXT NOT NULL DEFAULT ''")
+                db.query("SELECT * FROM settings").use { rows ->
+                    fun text(name: String) = rows.getString(rows.getColumnIndexOrThrow(name)).orEmpty()
+                    while (rows.moveToNext()) {
+                        val id = rows.getLong(rows.getColumnIndexOrThrow("id"))
+                        val setting = DbsSetting(
+                            id = id, label = text("label"),
+                            amplitudeLeft = text("amplitudeLeft"), amplitudeRight = text("amplitudeRight"),
+                            pulseWidthLeft = text("pulseWidthLeft"), pulseWidthRight = text("pulseWidthRight"),
+                            frequencyLeft = text("frequencyLeft"), frequencyRight = text("frequencyRight"),
+                            contactsLeft = text("contactsLeft"), contactsRight = text("contactsRight"),
+                            notes = text("notes"), photoPath = text("photoPath"),
+                        )
+                        db.execSQL("UPDATE trials SET settingSnapshot = ? WHERE settingId = ?", arrayOf<Any>(setting.toSnapshot(), id))
+                    }
+                }
             }
         }
 

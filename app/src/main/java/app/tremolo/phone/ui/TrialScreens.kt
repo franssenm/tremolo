@@ -293,7 +293,12 @@ fun SettingEditorScreen(settingId: Long, onBack: () -> Unit) {
             onClick = {
                 scope.launch {
                     val cleaned = setting.copy(label = setting.label.trim())
-                    if (settingId == 0L) app.dao.insertSetting(cleaned) else app.dao.updateSetting(cleaned)
+                    if (settingId == 0L) {
+                        app.dao.insertSetting(cleaned)
+                    } else {
+                        app.dao.updateSetting(cleaned)
+                        app.dao.refreshRunningSnapshots(settingId, cleaned.toSnapshot())
+                    }
                     onBack()
                 }
             },
@@ -313,7 +318,7 @@ fun SettingEditorScreen(settingId: Long, onBack: () -> Unit) {
             Text(
                 "Testing the same program at another amplitude? Change the amplitude above and " +
                     "save it as a new setting. The original stays as it was, and each gets its " +
-                    "own results.",
+                    "own results. Finished trials always keep the values they were measured on.",
                 style = MaterialTheme.typography.bodySmall,
             )
         }

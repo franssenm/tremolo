@@ -229,7 +229,8 @@ suspend fun loadReport(
     val trial = dao.trial(trialId) ?: return@withContext null
     val plan = trial.planId?.let { dao.plan(it) }
     val locked = plan != null && !plan.isFinished
-    val setting = dao.setting(trial.settingId)
+    // As it was when measured; a later change of the setting leaves a finished trial alone.
+    val setting = trial.measuredSetting() ?: dao.setting(trial.settingId)
     val windows = dao.windowsFor(trialId)
     val hidden = windows.filter { it.kind == WindowKind.PASSIVE }
     val analysed = hidden.mapNotNull { w -> w.features?.let { Sample(w.startMillis, it) } }
@@ -342,16 +343,17 @@ suspend fun loadSettingResults(app: TremoloApp): List<SettingResult> = withConte
         .filter { !it.locked }
         // A tremor differs between arms, so trials with the watch on different wrists are
         // never pooled. Older trials without a recorded wrist count as the current one.
-        .groupBy { it.trial.settingId to it.trial.wrist.ifEmpty { app.prefs.wrist } }
+        // Neither are trials of one setting from before and after its values were changed.
+        .groupBy { Triple(it.trial.settingId, it.trial.wrist.ifEmpty { app.prefs.wrist }, it.setting?.copy(notes = "", photoPath = "")) }
         .let { groups ->
             val severalWrists = groups.keys.map { it.second }.distinct().size > 1
             groups.map { (key, reports) -> Triple(key, reports, severalWrists) }
         }
         .map { (key, reports, severalWrists) ->
-            val (settingId, wrist) = key
+            val (settingId, wrist, values) = key
             val samples = reports.flatMap { it.samples }
             SettingResult(
-                key = settingId * 2 + if (wrist == "right") 1 else 0,
+                key = java.util.Objects.hash(settingId, wrist, values).toLong(),
                 settingId = settingId,
                 label = reports.first().label + if (severalWrists) " ($wrist wrist)" else "",
                 details = reports.first().setting?.details().orEmpty(),

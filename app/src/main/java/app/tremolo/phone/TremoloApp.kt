@@ -215,6 +215,7 @@ class TrialManager(private val app: TremoloApp) {
             planId = plan?.id,
             blindCode = plan?.codeOf(settingId),
             wrist = app.prefs.wrist,
+            settingSnapshot = app.dao.setting(settingId)?.toSnapshot().orEmpty(),
         )
         app.dao.insertTrial(trial)
         // A trial started on example data stays inside the example.
