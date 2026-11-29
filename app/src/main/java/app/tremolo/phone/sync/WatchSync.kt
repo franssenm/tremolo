@@ -12,6 +12,7 @@ import app.tremolo.shared.dsp.AnalyzerParams
 import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.model.RawWindowCodec
 import app.tremolo.shared.protocol.ActiveTestRequest
+import app.tremolo.shared.protocol.BACKGROUND_TRIAL_ID
 import app.tremolo.shared.protocol.ProtocolJson
 import app.tremolo.shared.protocol.SkipEvent
 import app.tremolo.shared.protocol.TrialConfig
@@ -126,7 +127,7 @@ class WindowIngestor(
                     dao.insertWindow(
                         SampleWindow(
                             windowId = meta.windowId,
-                            trialId = meta.trialId,
+                            trialId = ownerOf(meta.trialId, meta.startMillis),
                             kind = meta.kind,
                             startMillis = meta.startMillis,
                             rawPath = file.absolutePath,
@@ -145,7 +146,8 @@ class WindowIngestor(
                 val skip = map.getString(WearPaths.KEY_SKIP)?.let {
                     runCatching { ProtocolJson.decodeFromString(SkipEvent.serializer(), it) }.getOrNull()
                 } ?: return@withContext
-                dao.insertSkip(SkipRecord(skip.eventId, skip.trialId, skip.timeMillis, skip.reason))
+                val owner = ownerOf(skip.trialId, skip.timeMillis) ?: skip.trialId
+                dao.insertSkip(SkipRecord(skip.eventId, owner, skip.timeMillis, skip.reason))
                 acknowledge(nodeId, path)
             }
 
@@ -164,6 +166,20 @@ class WindowIngestor(
                 acknowledge(nodeId, path)
             }
         }
+    }
+
+    /**
+     * The trial something the watch did at [timeMillis] belongs to. The watch names the trial
+     * it knows of, but a watch that was out of reach when a trial ended keeps naming that one,
+     * also after the stimulation was switched. So the time decides: the trial that ran at that
+     * moment gets it, and outside every trial it counts as everyday monitoring only.
+     */
+    private suspend fun ownerOf(trialId: String?, timeMillis: Long): String? {
+        val trials = dao.trialList()
+        fun covers(trial: app.tremolo.phone.data.Trial) = timeMillis >= trial.startMillis && timeMillis < trial.endMillis
+        if (trials.any { it.id == trialId && covers(it) }) return trialId
+        trials.firstOrNull(::covers)?.let { return it.id }
+        return if (trialId == null) null else BACKGROUND_TRIAL_ID
     }
 
     /** Re-analyses stored captures that were analysed by an older version of the analyser. */

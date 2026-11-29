@@ -67,6 +67,28 @@ class FairnessTest {
     }
 
     @Test
+    fun `a difference hidden by the circumstances is called out`() {
+        // B has more tremor at every time of day, but was measured mostly in the calm mornings.
+        val a = trial(0..3, mapOf(9 to 3, 20 to 12)) { hour -> if (hour >= 18) 0.30 else 0.05 }
+        val grows = trial(10..13, mapOf(9 to 12, 20 to 3)) { hour -> if (hour >= 18) 0.50 else 0.20 }
+        val note = Fairness.check(a, grows, "Program A", "Program B", zone).matchedNote!!
+        assertTrue(note, "grows from 1 to 18" in note)
+        val appears = trial(10..13, mapOf(9 to 12, 20 to 3)) { hour -> if (hour >= 18) 0.45 else 0.20 }
+        val second = Fairness.check(a, appears, "Program A", "Program B", zone).matchedNote!!
+        assertTrue(second, "of 15 percentage points appears" in second)
+    }
+
+    @Test
+    fun `too few measurements are never called fair`() {
+        val hours = mapOf(9 to 5, 14 to 5, 20 to 5)
+        val enough = trial(0..3, hours) { 0.5 }
+        val none = Fairness.check(enough, emptyList(), "Program A", "Program B", zone)
+        assertEquals(listOf("Program B has too few usable measurements (0) to say whether the comparison is fair."), none.concerns)
+        val walking = List(50) { sample(it / 10, 10, 0.3, MovementContext.WALKING) }
+        assertTrue(!Fairness.check(walking, enough, "Program A", "Program B", zone).fair)
+    }
+
+    @Test
     fun `too few days and unequal activity are reported`() {
         val a = List(40) { sample(0, 10, 0.3, MovementContext.REST) }
         val b = (0..3).flatMap { day -> List(10) { sample(day, 10, 0.3, MovementContext.ACTIVE) } }

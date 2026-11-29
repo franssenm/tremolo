@@ -102,9 +102,11 @@ save a backup yourself. See the [privacy policy](docs/privacy.md).
 2. The phone computes a power spectrum and looks for a sustained rhythm in the 3–12 Hz band
    (or your own calibrated range).
 3. Each recording is labelled as rest, activity, walking or large movement. Only rest and
-   activity count towards the results.
-4. Trials are summarised with bootstrap confidence intervals, and two settings are compared
-   only when each has at least 30 usable recordings.
+   activity count towards the results. A recording counts for the trial that was running when
+   it was made, whatever the watch believed at that moment.
+4. Trials are summarised with bootstrap confidence intervals that resample whole days first
+   and recordings within them second, because recordings of one day are not independent. Two
+   settings are compared only when each has at least 30 usable recordings.
 
 The watch only records and sends. All analysis happens on the phone, so recordings can be
 re-analysed when the method improves.

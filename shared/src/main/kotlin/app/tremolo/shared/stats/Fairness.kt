@@ -48,7 +48,15 @@ object Fairness {
     ): FairnessCheck {
         val ua = a.filter(TrialStatistics::isUsable)
         val ub = b.filter(TrialStatistics::isUsable)
-        if (ua.isEmpty() || ub.isEmpty()) return FairnessCheck(emptyList())
+        // Without enough on both sides there is nothing to call fair.
+        val tooFew = listOf(labelA to ua, labelB to ub).filter { it.second.size < TrialStatistics.MIN_SAMPLES_TO_COMPARE }
+        if (tooFew.isNotEmpty()) {
+            return FairnessCheck(
+                tooFew.map { (label, samples) ->
+                    "$label has too few usable measurements (${samples.size}) to say whether the comparison is fair."
+                },
+            )
+        }
 
         fun hour(sample: Sample) = Instant.ofEpochMilli(sample.timeMillis).atZone(zone).hour
         fun dayPart(sample: Sample) = hour(sample) / 6
@@ -151,12 +159,18 @@ object Fairness {
         return when {
             rawPoints == 0 && matchedPoints == 0 ->
                 "Compared only within the same time of day and activity, there is still no difference in time with tremor."
+            rawPoints == 0 ->
+                "Compared only within the same time of day and activity, a difference in time with tremor of " +
+                    "$matchedPoints percentage points appears. The circumstances may have hidden it."
             raw * matched < 0 && matchedPoints >= 1 ->
                 "Compared only within the same time of day and activity, the difference in time with tremor " +
                     "turns around. The circumstances may explain the result."
             abs(matched) < 0.5 * abs(raw) ->
                 "Compared only within the same time of day and activity, the difference in time with tremor " +
                     "shrinks from $rawPoints to $matchedPoints percentage points. The circumstances may explain much of it."
+            abs(matched) >= 2 * abs(raw) ->
+                "Compared only within the same time of day and activity, the difference in time with tremor " +
+                    "grows from $rawPoints to $matchedPoints percentage points. The circumstances may have hidden part of it."
             else ->
                 "Compared only within the same time of day and activity, the difference in time with tremor " +
                     "stays about the same ($matchedPoints percentage points), so the circumstances probably do not explain it."

@@ -345,8 +345,10 @@ object ReportExporter {
                     "otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the " +
                     "patient has linked it, and otherwise from three or more consecutive recordings " +
                     "without any arm movement spanning at least 45 minutes.",
-                "Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in " +
-                    "time are not independent, so true uncertainty is somewhat larger.",
+                "Uncertainty: 95% confidence intervals by a two-stage bootstrap: whole days are resampled " +
+                    "first, then recordings within each day, so that differences between days widen the " +
+                    "interval. With only one or two days measured, the spread between days is poorly known " +
+                    "and true uncertainty is larger.",
                 "Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; " +
                     "thresholds are engineering estimates, not clinically validated; settings were not " +
                     "necessarily tested in random order or under the same daily conditions unless the " +

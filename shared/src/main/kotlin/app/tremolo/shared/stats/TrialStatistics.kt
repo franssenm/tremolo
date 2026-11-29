@@ -62,18 +62,19 @@ object TrialStatistics {
 
     fun summarize(samples: List<Sample>, zone: ZoneId, seed: Int = 42): TrialSummary {
         val usable = samples.filter(::isUsable)
-        val fractions = usable.map { it.features.tremorFraction * 100.0 }.toDoubleArray()
         val amplitudes = usable.map { it.features.tremorRmsDegPerSec }.toDoubleArray()
+        val fractionDays = perDay(usable, zone) { it.features.tremorFraction * 100.0 }
+        val amplitudeDays = perDay(usable, zone) { it.features.tremorRmsDegPerSec }
         val detected = usable.filter { it.features.tremorDetected }
         val random = Random(seed)
 
         return TrialSummary(
             windowCount = samples.size,
             usableCount = usable.size,
-            tremorTimePct = bootstrap(fractions, random, ::mean),
+            tremorTimePct = bootstrap(fractionDays, random, ::mean),
             windowsWithTremorPct =
                 if (usable.isEmpty()) null else 100.0 * detected.size / usable.size,
-            medianAmplitude = bootstrap(amplitudes, random, ::median),
+            medianAmplitude = bootstrap(amplitudeDays, random, ::median),
             p90Amplitude = if (amplitudes.isEmpty()) null else percentile(amplitudes, 0.9),
             medianTremorFreqHz =
                 if (detected.isEmpty()) null
@@ -97,22 +98,37 @@ object TrialStatistics {
     }
 
     /** Compares two trials on tremor time and amplitude; lower is better for both. */
-    fun compare(a: List<Sample>, b: List<Sample>, seed: Int = 42): Comparison {
+    fun compare(a: List<Sample>, b: List<Sample>, seed: Int = 42, zone: ZoneId = ZoneId.systemDefault()): Comparison {
         val ua = a.filter(::isUsable)
         val ub = b.filter(::isUsable)
         val random = Random(seed)
         return Comparison(
             tremorTime = compareMetric(
-                ua.map { it.features.tremorFraction * 100.0 }.toDoubleArray(),
-                ub.map { it.features.tremorFraction * 100.0 }.toDoubleArray(),
+                perDay(ua, zone) { it.features.tremorFraction * 100.0 },
+                perDay(ub, zone) { it.features.tremorFraction * 100.0 },
                 random, ::mean,
             ),
             amplitude = compareMetric(
-                ua.map { it.features.tremorRmsDegPerSec }.toDoubleArray(),
-                ub.map { it.features.tremorRmsDegPerSec }.toDoubleArray(),
+                perDay(ua, zone) { it.features.tremorRmsDegPerSec },
+                perDay(ub, zone) { it.features.tremorRmsDegPerSec },
                 random, ::median,
             ),
         )
+    }
+
+    /** One measure of the samples, kept apart per calendar day. */
+    private fun perDay(samples: List<Sample>, zone: ZoneId, value: (Sample) -> Double): List<DoubleArray> =
+        samples.groupBy { localTime(it, zone).toLocalDate() }.toSortedMap().values
+            .map { day -> DoubleArray(day.size) { value(day[it]) } }
+
+    private fun pooled(days: List<DoubleArray>): DoubleArray {
+        val out = DoubleArray(days.sumOf { it.size })
+        var at = 0
+        days.forEach { day ->
+            day.copyInto(out, at)
+            at += day.size
+        }
+        return out
     }
 
     /** Tremor cannot be judged reliably while walking or during large movement. */
@@ -121,19 +137,21 @@ object TrialStatistics {
             sample.features.context != MovementContext.WALKING
 
     private fun compareMetric(
-        a: DoubleArray,
-        b: DoubleArray,
+        a: List<DoubleArray>,
+        b: List<DoubleArray>,
         random: Random,
         statistic: (DoubleArray) -> Double,
     ): MetricComparison {
-        if (a.size < MIN_SAMPLES_TO_COMPARE || b.size < MIN_SAMPLES_TO_COMPARE) {
+        val allA = pooled(a)
+        val allB = pooled(b)
+        if (allA.size < MIN_SAMPLES_TO_COMPARE || allB.size < MIN_SAMPLES_TO_COMPARE) {
             return MetricComparison(Verdict.NOT_ENOUGH_DATA, null)
         }
         val diffs = DoubleArray(RESAMPLES) {
             statistic(resample(a, random)) - statistic(resample(b, random))
         }
         val estimate = Estimate(
-            value = statistic(a) - statistic(b),
+            value = statistic(allA) - statistic(allB),
             low = percentile(diffs, 0.025),
             high = percentile(diffs, 0.975),
         )
@@ -155,17 +173,28 @@ object TrialStatistics {
         Instant.ofEpochMilli(sample.timeMillis).atZone(zone).toLocalDateTime()
 
     private fun bootstrap(
-        values: DoubleArray,
+        days: List<DoubleArray>,
         random: Random,
         statistic: (DoubleArray) -> Double,
     ): Estimate? {
-        if (values.isEmpty()) return null
-        val stats = DoubleArray(RESAMPLES) { statistic(resample(values, random)) }
-        return Estimate(statistic(values), percentile(stats, 0.025), percentile(stats, 0.975))
+        if (days.isEmpty()) return null
+        val stats = DoubleArray(RESAMPLES) { statistic(resample(days, random)) }
+        return Estimate(statistic(pooled(days)), percentile(stats, 0.025), percentile(stats, 0.975))
     }
 
-    private fun resample(values: DoubleArray, random: Random) =
-        DoubleArray(values.size) { values[random.nextInt(values.size)] }
+    /**
+     * Measurements of one day share that day's circumstances, so they are not independent
+     * draws: one unusual day moves them all. A resample therefore first draws whole days, then
+     * measurements within each drawn day. The interval then reflects how much days differ as
+     * well as how much single measurements do. With one day it is the plain bootstrap.
+     */
+    private fun resample(days: List<DoubleArray>, random: Random): DoubleArray {
+        val drawn = List(days.size) { days[random.nextInt(days.size)] }
+        val out = DoubleArray(drawn.sumOf { it.size })
+        var at = 0
+        for (day in drawn) repeat(day.size) { out[at++] = day[random.nextInt(day.size)] }
+        return out
+    }
 
     /** Angle in degrees between two directions given as 3-vectors. */
     fun angleDeg(a: DoubleArray, b: DoubleArray): Double {

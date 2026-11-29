@@ -101,6 +101,23 @@ class TrialStatisticsTest {
     }
 
     @Test
+    fun `one unusual day does not make a setting worse`() {
+        // Setting A had one bad day out of three; within a day every measurement is alike.
+        fun days(vararg fractions: Double) = fractions.flatMapIndexed { day, fraction ->
+            List(60) { sample(day * 24 * hour + 8 * hour + it * hour / 6, fraction, 10.0 + 20 * fraction) }
+        }
+        val a = days(0.1, 0.1, 0.7)
+        val b = days(0.2, 0.2, 0.2)
+        val c = TrialStatistics.compare(a, b, zone = ZoneOffset.UTC)
+        assertEquals(Verdict.NO_CLEAR_DIFFERENCE, c.tremorTime.verdict)
+        val d = c.tremorTime.difference!!
+        assertEquals(10.0, d.value, 1e-9)
+        assertTrue("${d.low}..${d.high}", d.low <= -9.0 && d.high >= 40.0)
+        // The same every day: then the days add no doubt.
+        assertEquals(Verdict.B_BETTER, TrialStatistics.compare(days(0.3, 0.3, 0.3), b, zone = ZoneOffset.UTC).tremorTime.verdict)
+    }
+
+    @Test
     fun `too few samples refuses to compare`() {
         val a = trial(10, 0.2, 8.0, 1)
         val b = trial(60, 0.6, 20.0, 2)

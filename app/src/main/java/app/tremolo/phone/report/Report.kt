@@ -231,7 +231,10 @@ suspend fun loadReport(
     val locked = plan != null && !plan.isFinished
     // As it was when measured; a later change of the setting leaves a finished trial alone.
     val setting = trial.measuredSetting() ?: dao.setting(trial.settingId)
-    val windows = dao.windowsFor(trialId)
+    // Only what was measured while the trial ran: a watch out of reach can go on naming a
+    // trial after it was ended and the stimulation switched.
+    fun during(timeMillis: Long) = timeMillis >= trial.startMillis && timeMillis < trial.endMillis
+    val windows = dao.windowsFor(trialId).filter { during(it.startMillis) }
     val hidden = windows.filter { it.kind == WindowKind.PASSIVE }
     val analysed = hidden.mapNotNull { w -> w.features?.let { Sample(w.startMillis, it) } }
     val split = SleepClassifier.split(analysed, SleepImport.sessions(app, trial.startMillis, trial.endMillis))
@@ -255,7 +258,7 @@ suspend fun loadReport(
         summary = TrialStatistics.summarize(samples, zone),
         hiddenWindows = hidden,
         unanalysedCount = hidden.size - analysed.size,
-        skips = dao.skipsFor(trialId).groupingBy { it.reason }.eachCount(),
+        skips = dao.skipsFor(trialId).filter { during(it.timeMillis) }.groupingBy { it.reason }.eachCount(),
         tests = windows.filter {
             it.kind == WindowKind.TEST_REST || it.kind == WindowKind.TEST_POSTURAL
         },
