@@ -16,6 +16,8 @@ import app.tremolo.phone.ui.VOICE_TEST
 import app.tremolo.phone.ui.describeComparison
 import app.tremolo.shared.dsp.MovementContext
 import app.tremolo.shared.i18n.tr
+import app.tremolo.shared.stats.DayKind
+import kotlin.math.roundToInt
 import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.protocol.WindowKind
 import app.tremolo.shared.stats.Fairness
@@ -107,7 +109,9 @@ object ReportExporter {
                     "not been clinically validated; see \"Method and limits\" at the end.",
             )
             pdf.space(4f)
-            pdf.row("Watch worn on", "${app.prefs.wrist} wrist")
+            // The wrist of the trials reported, which need not be the one worn now.
+            val wrists = trials.map { it.wrist.ifEmpty { app.prefs.wrist } }.distinct().ifEmpty { listOf(app.prefs.wrist) }
+            pdf.row("Watch worn on", wrists.joinToString(" / ") { tr("$it wrist") })
             watch?.let {
                 pdf.row(
                     "Watch",
@@ -155,7 +159,12 @@ object ReportExporter {
                     }
                     if (setting.notes.isNotBlank()) pdf.text("Patient's note: ${setting.notes}", size = 9f)
                     SettingPhotos.load(context, setting.photoPath)?.let {
-                        pdf.text("Patient's photo of the programmer screen:", size = 9f)
+                        pdf.text(
+                            "Patient's photo of the programmer screen, as the setting was programmed. If the " +
+                                "amplitude differs from the table above, the patient changed it with the remote; " +
+                                "the table shows what was in use during the trials.",
+                            size = 9f,
+                        )
                         pdf.image(it)
                     }
                 }
@@ -169,12 +178,17 @@ object ReportExporter {
                         )
                     }
                 }
-                pdf.text(
-                    "Tested: " + result.reports.sortedBy { it.trial.startMillis }.joinToString("; ") {
-                        "${Fmt.dateTime(it.trial.startMillis)} for ${Fmt.duration(it.trial.endMillis - it.trial.startMillis)}" +
-                            if (it.trial.wrist.isBlank()) "" else ", ${it.trial.wrist} wrist"
+                pdf.table(
+                    listOf("Trial started", "Length", "Watch worn on", "Usable measurements"),
+                    result.reports.sortedBy { it.trial.startMillis }.map {
+                        listOf(
+                            Fmt.dateTime(it.trial.startMillis),
+                            Fmt.duration(it.trial.endMillis - it.trial.startMillis),
+                            if (it.trial.wrist.isBlank()) "–" else tr("${it.trial.wrist} wrist"),
+                            it.summary.usableCount.toString(),
+                        )
                     },
-                    size = 9f,
+                    listOf(2.4f, 1.6f, 1.8f, 1.8f),
                 )
             }
 
@@ -222,6 +236,31 @@ object ReportExporter {
                 listOf(0.5f, 1.4f, 1.4f, 1.4f, 1.4f, 1.4f, 1.4f),
             )
             pdf.text("Percent of time with tremor, with the number of measurements in brackets. A dash means fewer than five.", size = 9f)
+            // How much one day differs from the next says how far a difference between settings can be trusted.
+            results.forEachIndexed { i, r ->
+                val days = r.summary.byDay.entries.toList()
+                if (days.isEmpty()) return@forEachIndexed
+                pdf.space(4f)
+                pdf.text("${letters[i]}: " + tr("Day by day"), bold = true)
+                pdf.table(
+                    listOf("Day", "Kind of day", "Usable measurements", "Time with tremor", "Typical strength °/s"),
+                    days.map { (day, group) ->
+                        listOf(
+                            Fmt.date(day.toEpochDay()),
+                            r.dayKinds[day]?.let { DayKind.title(it) } ?: "–",
+                            group.count.toString(),
+                            if (group.count < 5) "–" else Fmt.pct(group.tremorTimePct),
+                            if (group.count < 5) "–" else Fmt.num(group.medianAmplitude),
+                        )
+                    },
+                    listOf(1.6f, 2.2f, 1.6f, 1.6f, 1.6f),
+                )
+            }
+            pdf.text(
+                "Days are calendar days; the first and last day of a trial are usually partial. " +
+                    "The kind of day is what the patient reported.",
+                size = 9f,
+            )
 
             pdf.heading("4. Tolerability and the patient's own view")
             fun isSideEffect(type: String) = type.contains("side effect", ignoreCase = true)
@@ -329,11 +368,14 @@ object ReportExporter {
             }
 
             pdf.heading("Method and limits")
+            // The pace is a choice per trial; state what these trials actually used.
+            val gapFrom = ((trials.minOfOrNull { it.minIntervalSeconds } ?: app.prefs.captureInterval().first) / 60.0).roundToInt()
+            val gapTo = ((trials.maxOfOrNull { it.maxIntervalSeconds } ?: app.prefs.captureInterval().last) / 60.0).roundToInt()
             listOf(
                 "Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resampled to " +
                     "50 Hz, on the arm stated above. Watch models differ in sensor noise, so compare " +
                     "settings measured with the same watch.",
-                "Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the " +
+                "Sampling: 20-second recordings at random intervals of roughly $gapFrom to $gapTo minutes during the " +
                     "patient's waking hours. The patient cannot tell when a recording is made and sees no " +
                     "results until a trial (or a whole multi-setting plan) has ended.",
                 "Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope " +
