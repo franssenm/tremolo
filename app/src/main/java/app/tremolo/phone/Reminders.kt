@@ -41,6 +41,9 @@ object Reminders {
     /** The same problem is not announced again within this time. */
     private const val WATCH_WARNING_REPEAT_MILLIS = 6 * 3_600_000L
 
+    /** A "trial finished" alarm that comes at most this early simply waits; earlier ones are set again. */
+    private const val EARLY_WAIT_MILLIS = 5_000L
+
     /** Most reminder times one medication can have. */
     const val MAX_TIMES_PER_MEDICATION = 8
 
@@ -153,6 +156,17 @@ object Reminders {
             ACTION_WATCH_CHECK -> checkWatch(context, app)
 
             ACTION_TRIAL_END -> {
+                // Some phones bundle alarms and deliver this one a minute or two early. The
+                // trial is then still running: wait for its real end before saying it is over.
+                val unfinished = if (app.prefs.demoMode) null else app.trials.running()
+                if (unfinished != null) {
+                    val left = unfinished.plannedEndMillis - System.currentTimeMillis()
+                    if (left > EARLY_WAIT_MILLIS) {
+                        scheduleTrialEnd(context, unfinished.plannedEndMillis)
+                        return
+                    }
+                    kotlinx.coroutines.delay(left.coerceAtLeast(0L) + 200L)
+                }
                 if (!app.prefs.demoMode) cancelWatchCheck(context)
                 notify(
                     context, TRIAL_END_NOTIFICATION, "Trial finished",
