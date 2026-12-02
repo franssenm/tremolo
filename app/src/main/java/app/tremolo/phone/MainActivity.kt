@@ -26,6 +26,7 @@ import app.tremolo.phone.ui.ReportScreen
 import app.tremolo.phone.ui.DayKindsScreen
 import app.tremolo.phone.ui.DbsSettingsScreen
 import app.tremolo.phone.ui.SettingEditorScreen
+import app.tremolo.phone.ui.SwitchSettingScreen
 import app.tremolo.phone.ui.SettingsScreen
 import app.tremolo.phone.ui.SpeechTestScreen
 import app.tremolo.phone.ui.SpiralTestScreen
@@ -102,6 +103,13 @@ private fun AppNavigation(openRoute: Pair<String, Int>?) {
             SettingEditorScreen(
                 settingId = entry.arguments?.getString("id")?.toLongOrNull() ?: 0L,
                 onBack = back,
+            )
+        }
+        composable("switchSetting/{trialId}") { entry ->
+            SwitchSettingScreen(
+                trialId = entry.arguments?.getString("trialId").orEmpty(),
+                onBack = back,
+                onEditSetting = { nav.navigate("setting/$it") },
             )
         }
         composable("report/{trialId}") { entry ->

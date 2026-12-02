@@ -348,6 +348,23 @@ interface TremoloDao {
     @Query("UPDATE trials SET endedMillis = :at WHERE id = :id")
     suspend fun endTrial(id: String, at: Long)
 
+    @Query("DELETE FROM settings WHERE id = :id")
+    suspend fun deleteSetting(id: Long)
+
+    @Query("SELECT COUNT(*) FROM trials WHERE settingId = :settingId")
+    suspend fun trialCountFor(settingId: Long): Int
+
+    /** Trials from before snapshots existed get one, so they can outlive their setting. */
+    @Query("UPDATE trials SET settingSnapshot = :snapshot WHERE settingId = :settingId AND settingSnapshot = ''")
+    suspend fun fillMissingSnapshots(settingId: Long, snapshot: String)
+
+    /** Hands what [from] measured from [since] up to [until] over to [to]. */
+    @Query("UPDATE windows SET trialId = :to WHERE trialId = :from AND startMillis >= :since AND startMillis < :until")
+    suspend fun moveWindows(from: String, to: String, since: Long, until: Long)
+
+    @Query("UPDATE skips SET trialId = :to WHERE trialId = :from AND timeMillis >= :since AND timeMillis < :until")
+    suspend fun moveSkips(from: String, to: String, since: Long, until: Long)
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun saveDayKind(entry: DayKindEntry)
 

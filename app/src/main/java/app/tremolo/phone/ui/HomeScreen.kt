@@ -65,7 +65,11 @@ fun HomeScreen(navigate: (String) -> Unit) {
     ) {
         DemoBanner()
         if (running != null) {
-            RunningTrialCard(running, labelOf(running), now, onProgress = { navigate("progress/${running.id}") })
+            RunningTrialCard(
+                running, labelOf(running), now,
+                onProgress = { navigate("progress/${running.id}") },
+                onSwitch = { navigate("switchSetting/${running.id}") },
+            )
         }
         if (activePlan != null) {
             PlanCard(activePlan, settings, blockRunning = running?.planId == activePlan.id)
@@ -179,7 +183,7 @@ fun HomeScreen(navigate: (String) -> Unit) {
 }
 
 @Composable
-private fun RunningTrialCard(trial: Trial, label: String, now: Long, onProgress: () -> Unit) {
+private fun RunningTrialCard(trial: Trial, label: String, now: Long, onProgress: () -> Unit, onSwitch: () -> Unit) {
     val app = app()
     val scope = rememberCoroutineScope()
     var confirmEnd by remember { mutableStateOf(false) }
@@ -254,6 +258,12 @@ private fun RunningTrialCard(trial: Trial, label: String, now: Long, onProgress:
                     },
                     modifier = Modifier.weight(1f),
                 ) { Text("Posture test") }
+            }
+            // A block of a plan is not split: its order and length are the plan's.
+            if (trial.planId == null) {
+                BigOutlinedButton(onClick = onSwitch, modifier = Modifier.fillMaxWidth()) {
+                    Text("I changed my DBS setting")
+                }
             }
             TextButton(
                 onClick = { confirmEnd = true },

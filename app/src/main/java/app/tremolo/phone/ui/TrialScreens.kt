@@ -10,8 +10,10 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -32,6 +34,12 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.tremolo.phone.SleepImport
 import app.tremolo.phone.data.DbsSetting
+import app.tremolo.phone.data.Trial
+import app.tremolo.phone.report.Fmt
+import app.tremolo.shared.i18n.tr
+import app.tremolo.shared.stats.SwitchTime
+import java.time.Instant
+import java.time.ZoneId
 import kotlinx.coroutines.launch
 
 @Composable
@@ -190,7 +198,7 @@ fun DbsSettingsScreen(onBack: () -> Unit, onEditSetting: (Long) -> Unit) {
                     }
                     if (setting.id == measuredNow) {
                         Text(
-                            "Being measured now. To try other values, open it and use Save as a new setting.",
+                            "Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.primary,
                         )
@@ -210,6 +218,9 @@ fun SettingEditorScreen(settingId: Long, onBack: () -> Unit) {
     val app = app()
     val scope = rememberCoroutineScope()
     var setting by remember { mutableStateOf(DbsSetting(label = "")) }
+    var confirmDelete by remember { mutableStateOf(false) }
+    val inUse by produceState(false, settingId) { value = settingId != 0L && app.trials.settingInUse(settingId) }
+    val trialCount by produceState(0, settingId) { value = app.dao.trialCountFor(settingId) }
 
     LaunchedEffect(settingId) {
         if (settingId != 0L) app.dao.setting(settingId)?.let { setting = it }
@@ -321,6 +332,176 @@ fun SettingEditorScreen(settingId: Long, onBack: () -> Unit) {
                     "own results. Finished trials always keep the values they were measured on.",
                 style = MaterialTheme.typography.bodySmall,
             )
+
+            if (inUse) {
+                Text(
+                    "This setting cannot be deleted now: it is being measured or is part of a running plan.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            } else {
+                TextButton(
+                    onClick = { confirmDelete = true },
+                    modifier = Modifier.fillMaxWidth().heightIn(min = TouchTarget),
+                ) { Text("Delete this setting", color = MaterialTheme.colorScheme.error) }
+            }
         }
+    }
+
+    if (confirmDelete) {
+        AlertDialog(
+            onDismissRequest = { confirmDelete = false },
+            title = { Text("Delete this setting?") },
+            text = {
+                Text(
+                    when (trialCount) {
+                        0 -> "It is removed from your list of settings."
+                        1 -> "It is removed from your list of settings. Its trial stays in your " +
+                            "results, with the values it was measured on."
+                        else -> "It is removed from your list of settings. Its $trialCount trials stay " +
+                            "in your results, with the values they were measured on."
+                    },
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    confirmDelete = false
+                    scope.launch {
+                        // Deleted as it is stored, not as it stands half edited on this screen.
+                        app.dao.setting(settingId)?.let { app.trials.deleteSetting(it) }
+                        onBack()
+                    }
+                }) { Text("Delete", color = MaterialTheme.colorScheme.error) }
+            },
+            dismissButton = { TextButton(onClick = { confirmDelete = false }) { Text("Keep") } },
+        )
+    }
+}
+
+/**
+ * Records that the stimulation was changed while a trial runs: which setting it is on now and
+ * when the switch was. The trial is split at that moment, so nothing measured before it is
+ * counted for the new setting.
+ */
+@Composable
+fun SwitchSettingScreen(trialId: String, onBack: () -> Unit, onEditSetting: (Long) -> Unit) {
+    val app = app()
+    val scope = rememberCoroutineScope()
+    val settings by app.dao.settings().collectAsStateWithLifecycle(emptyList())
+    val loaded by produceState<Pair<Boolean, Trial?>>(false to null, trialId) { value = true to app.dao.trial(trialId) }
+    val now by tickingNow()
+    val zone = ZoneId.systemDefault()
+    var selectedId by rememberSaveable { mutableStateOf<Long?>(null) }
+    // The half hour that is running now, as a first guess.
+    var minute by rememberSaveable {
+        mutableStateOf(Instant.ofEpochMilli(System.currentTimeMillis()).atZone(zone).toLocalTime().let { it.hour * 60 + it.minute / 30 * 30 })
+    }
+    var settleHours by rememberSaveable { mutableStateOf(0) }
+    var switching by remember { mutableStateOf(false) }
+
+    Screen(title = "Changed DBS setting", onBack = onBack) {
+        if (!loaded.first) return@Screen
+        val trial = loaded.second
+        if (trial == null || !trial.isRunning(now) || trial.planId != null) {
+            Text("There is no running trial to record a switch for.")
+            return@Screen
+        }
+        val current = trial.measuredSetting() ?: settings.firstOrNull { it.id == trial.settingId }
+        val currentTitle = current?.title() ?: tr("the setting you were on")
+        val selected = settings.firstOrNull { it.id == selectedId && it.id != trial.settingId }
+
+        Text(
+            "Use this when you changed your stimulation while this trial runs. The trial is " +
+                "split at the moment of the switch, so what was measured before it stays with " +
+                "the setting you were on.",
+            style = MaterialTheme.typography.bodySmall,
+        )
+        LabelValue("Trial running on", currentTitle)
+
+        SectionTitle("1. Which setting are you on now?")
+        settings.filter { it.id != trial.settingId }.forEach { setting ->
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { selectedId = setting.id },
+            ) {
+                RadioButton(selected = selectedId == setting.id, onClick = { selectedId = setting.id })
+                Column(Modifier.weight(1f)) {
+                    Text(setting.title(), style = MaterialTheme.typography.titleMedium)
+                    setting.details().takeIf { it.isNotBlank() }?.let {
+                        Text(it, style = MaterialTheme.typography.bodySmall)
+                    }
+                }
+                TextButton(onClick = { onEditSetting(setting.id) }) { Text("Edit") }
+            }
+        }
+        Text(
+            "Same program at other values, such as a new amplitude? Open the setting you were " +
+                "on, change the values and choose Save as a new setting. It then appears in this list.",
+            style = MaterialTheme.typography.bodySmall,
+        )
+        BigOutlinedButton(onClick = { onEditSetting(trial.settingId) }, modifier = Modifier.fillMaxWidth()) {
+            Text("Open the setting I was on")
+        }
+        BigOutlinedButton(onClick = { onEditSetting(0L) }, modifier = Modifier.fillMaxWidth()) {
+            Text("Add a setting")
+        }
+
+        SectionTitle("2. When did you switch?")
+        TimeField("Time of the switch", minute) { minute = it }
+        val at = SwitchTime.resolve(minute, now, zone)
+        val start = at + settleHours * 3_600_000L
+        val tooEarly = at <= trial.startMillis
+        val tooLate = start >= trial.plannedEndMillis
+        Text(Fmt.dateTime(at), style = MaterialTheme.typography.bodySmall)
+        if (tooEarly) {
+            Text(
+                "That is before this trial started measuring (${Fmt.dateTime(trial.startMillis)}). Choose a later time.",
+                color = MaterialTheme.colorScheme.error,
+            )
+        }
+
+        SectionTitle("3. Settling-in time")
+        Text(
+            "Time after the switch that is left out, to let the new setting settle. Choose None " +
+                "for a small change.",
+            style = MaterialTheme.typography.bodySmall,
+        )
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            listOf(0, 2, 24, 48, 72).forEach { option ->
+                FilterChip(
+                    selected = settleHours == option,
+                    onClick = { settleHours = option },
+                    label = { Text(if (option == 0) "None" else "$option h") },
+                )
+            }
+        }
+        if (tooLate && !tooEarly) {
+            Text(
+                "With this settling-in time nothing is left to measure before the trial ends.",
+                color = MaterialTheme.colorScheme.error,
+            )
+        }
+
+        if (selected != null && !tooEarly && !tooLate) {
+            Text(
+                if (settleHours == 0) {
+                    "Measurements up to ${Fmt.dateTime(at)} stay with ${currentTitle}. From then on they count for ${selected.title()}."
+                } else {
+                    "Measurements up to ${Fmt.dateTime(at)} stay with ${currentTitle}. After settling in, from ${Fmt.dateTime(start)}, they count for ${selected.title()}."
+                },
+            )
+            LabelValue("Trial ends", Fmt.dateTime(trial.plannedEndMillis))
+        }
+        BigButton(
+            enabled = selected != null && !tooEarly && !tooLate && !switching,
+            onClick = {
+                switching = true
+                scope.launch {
+                    app.trials.switchSetting(trial, selected!!.id, at, settleHours * 3_600_000L)
+                    onBack()
+                }
+            },
+        ) { Text("Record the switch") }
     }
 }

@@ -5,7 +5,10 @@ import app.tremolo.shared.i18n.Translations
 import android.app.Application
 import android.content.Context
 import android.content.SharedPreferences
+import androidx.room.withTransaction
+import app.tremolo.phone.data.DbsSetting
 import app.tremolo.phone.data.Plan
+import app.tremolo.phone.ui.SettingPhotos
 import app.tremolo.phone.data.Trial
 import app.tremolo.phone.data.TremoloDao
 import app.tremolo.phone.data.TremoloDatabase
@@ -247,6 +250,64 @@ class TrialManager(private val app: TremoloApp) {
         app.dao.deleteSkipsFor(trial.id)
         app.dao.deleteTrial(trial.id)
         withContext(Dispatchers.IO) { files.forEach { File(it).delete() } }
+    }
+
+    /**
+     * Records that the stimulation was changed to [newSettingId] at [atMillis] while [trial]
+     * ran. The trial ends at that moment and keeps what it measured until then; a new trial
+     * on the new setting takes over, [settleMillis] later, and runs to the same planned end.
+     * Returns the new trial, or null when the switch does not fit the trial.
+     */
+    suspend fun switchSetting(trial: Trial, newSettingId: Long, atMillis: Long, settleMillis: Long = 0L): Trial? {
+        val now = System.currentTimeMillis()
+        val setting = app.dao.setting(newSettingId) ?: return null
+        val start = atMillis + settleMillis
+        // A block of a plan is not split: its order and length are the plan's.
+        if (!trial.isRunning(now) || trial.planId != null) return null
+        if (atMillis <= trial.startMillis || atMillis > now || start >= trial.plannedEndMillis) return null
+
+        val next = trial.copy(
+            id = UUID.randomUUID().toString(),
+            settingId = newSettingId,
+            startMillis = start,
+            endedMillis = null,
+            settingSnapshot = setting.toSnapshot(),
+        )
+        app.db.withTransaction {
+            app.dao.endTrial(trial.id, atMillis)
+            app.dao.insertTrial(next)
+            // What the watch measured after the switch was measured on the new setting. During
+            // the settling-in it counts for neither, like anything measured outside a trial.
+            app.dao.moveWindows(trial.id, BACKGROUND_TRIAL_ID, atMillis, start)
+            app.dao.moveSkips(trial.id, BACKGROUND_TRIAL_ID, atMillis, start)
+            app.dao.moveWindows(trial.id, next.id, start, Long.MAX_VALUE)
+            app.dao.moveSkips(trial.id, next.id, start, Long.MAX_VALUE)
+        }
+        // The end time is unchanged, so the reminders that were set still hold.
+        if (!app.prefs.demoMode) app.wear.pushTrial(next.toConfig())
+        return next
+    }
+
+    /** True while a setting is being measured or still has blocks to come in a plan. */
+    suspend fun settingInUse(settingId: Long): Boolean =
+        running()?.settingId == settingId ||
+            app.dao.activePlan()?.sequenceList()?.contains(settingId) == true
+
+    /**
+     * Removes a setting from the list. Trials measured on it stay, each with its own copy of
+     * the values; the photo stays with them. Returns false when the setting is in use.
+     */
+    suspend fun deleteSetting(setting: DbsSetting): Boolean {
+        if (settingInUse(setting.id)) return false
+        val hasTrials = app.dao.trialCountFor(setting.id) > 0
+        app.db.withTransaction {
+            app.dao.fillMissingSnapshots(setting.id, setting.toSnapshot())
+            app.dao.deleteSetting(setting.id)
+        }
+        if (!hasTrials && setting.photoPath.isNotBlank()) {
+            withContext(Dispatchers.IO) { SettingPhotos.file(app, setting.photoPath).delete() }
+        }
+        return true
     }
 
     suspend fun running(): Trial? = app.dao.trialList().firstOrNull { it.isRunning() }
