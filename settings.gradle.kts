@@ -16,4 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "tremolo"
 
-include(":shared", ":wear", ":app")
+include(":shared", ":wear", ":app", ":bench")
