@@ -111,7 +111,7 @@ private suspend fun adviseSensitivity(app: TremoloApp, labelled: List<SampleWind
  */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun DebugScreen(onBack: () -> Unit) {
+fun DebugScreen(onBack: () -> Unit, onGuided: () -> Unit) {
     val app = app()
     val scope = rememberCoroutineScope()
     val allWindows by app.dao.recentWindows(if (BuildConfig.DEBUG) 20 else 200)
@@ -164,6 +164,14 @@ fun DebugScreen(onBack: () -> Unit) {
             }
             BatterySection(latest?.windowId)
         }
+
+        SectionTitle("Guided session")
+        Text(
+            "About fifteen minutes of short tasks, each recorded by the watch and scored by you. " +
+                "These scored recordings are what the analysis is checked against.",
+            style = MaterialTheme.typography.bodySmall,
+        )
+        BigOutlinedButton(onClick = onGuided, modifier = Modifier.fillMaxWidth()) { Text("Start a guided session") }
 
         SectionTitle("Teach and check the analysis")
         Text(

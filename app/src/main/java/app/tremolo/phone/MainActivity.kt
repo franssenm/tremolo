@@ -15,6 +15,7 @@ import app.tremolo.phone.ui.CompareScreen
 import app.tremolo.phone.ui.DebugScreen
 import app.tremolo.phone.ui.EventLogScreen
 import app.tremolo.phone.ui.GuideScreen
+import app.tremolo.phone.ui.GuidedSessionScreen
 import app.tremolo.phone.ui.HandTestsScreen
 import app.tremolo.phone.ui.HomeScreen
 import app.tremolo.phone.ui.MedicationsScreen
@@ -136,6 +137,7 @@ private fun AppNavigation(openRoute: Pair<String, Int>?) {
         composable("spiral") { SpiralTestScreen(onBack = back) }
         composable("speech") { SpeechTestScreen(onBack = back) }
         composable("guide") { GuideScreen(onBack = back) }
-        composable("debug") { DebugScreen(onBack = back) }
+        composable("debug") { DebugScreen(onBack = back, onGuided = { nav.navigate("guided") }) }
+        composable("guided") { GuidedSessionScreen(onBack = back) }
     }
 }

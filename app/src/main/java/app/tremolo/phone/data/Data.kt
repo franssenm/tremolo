@@ -166,6 +166,13 @@ data class SampleWindow(
     val batteryPercent: Int? = null,
     /** Average planned gap between hidden checks at the time, in seconds. */
     val plannedGapSeconds: Int? = null,
+    /**
+     * How strong the wearer found the tremor during a guided recording: 0 none, 1 slight,
+     * 2 mild, 3 moderate, 4 severe. Null for every other recording.
+     */
+    val labelRating: Int? = null,
+    /** Whether the wearer called it jerky or irregular; null when not asked. */
+    val labelJerky: Boolean? = null,
 )
 
 /** A scheduled capture the watch skipped (off the wrist or on the charger). */
@@ -417,6 +424,16 @@ interface TremoloDao {
     @Query("SELECT * FROM windows WHERE label IS NOT NULL ORDER BY startMillis DESC")
     fun labelledWindows(): Flow<List<SampleWindow>>
 
+    /** The first recording with [label] made from [since] on, once it has arrived from the watch. */
+    @Query("SELECT * FROM windows WHERE label = :label AND startMillis >= :since ORDER BY startMillis LIMIT 1")
+    suspend fun labelledWindowSince(label: String, since: Long): SampleWindow?
+
+    @Query("UPDATE windows SET labelRating = :rating, labelJerky = :jerky WHERE windowId = :id")
+    suspend fun setLabelRating(id: String, rating: Int, jerky: Boolean?)
+
+    @Query("SELECT COUNT(*) FROM windows WHERE labelRating IS NOT NULL")
+    fun ratedWindowCount(): Flow<Int>
+
     @Query("SELECT * FROM windows WHERE analysisVersion < :version")
     suspend fun windowsAnalysedBefore(version: Int): List<SampleWindow>
 
@@ -479,7 +496,7 @@ interface TremoloDao {
         SkipRecord::class, DailyRating::class, EventLogEntry::class, Medication::class,
         Plan::class, PhoneTest::class, DayKindEntry::class, SymptomScore::class,
     ],
-    version = 10,
+    version = 11,
     exportSchema = false,
 )
 @TypeConverters(Converters::class)
@@ -490,7 +507,7 @@ abstract class TremoloDatabase : RoomDatabase() {
         /** [demo] opens the separate database with example data instead of the user's own. */
         fun open(context: Context, demo: Boolean = false): TremoloDatabase =
             Room.databaseBuilder(context, TremoloDatabase::class.java, if (demo) Demo.DB_NAME else "tremolo.db")
-                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10)
+                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10, MIGRATION_10_11)
                 .build()
 
         /**
@@ -533,6 +550,14 @@ abstract class TremoloDatabase : RoomDatabase() {
          * Trials get a copy of their setting. Existing trials are given the setting as it is
          * now, which is the best that is known about what they were measured on.
          */
+        /** Guided recordings carry the wearer's own score of the tremor. */
+        private val MIGRATION_10_11 = object : Migration(10, 11) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE windows ADD COLUMN labelRating INTEGER")
+                db.execSQL("ALTER TABLE windows ADD COLUMN labelJerky INTEGER")
+            }
+        }
+
         private val MIGRATION_9_10 = object : Migration(9, 10) {
             override fun migrate(db: SupportSQLiteDatabase) {
                 db.execSQL("ALTER TABLE trials ADD COLUMN settingSnapshot TEXT NOT NULL DEFAULT ''")
