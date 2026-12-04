@@ -31,6 +31,13 @@ fun main(args: Array<String>) {
         println("Report written to ${out.absolutePath}")
         return
     }
+    // "compare <data folder> <folder of the PADS dataset>" sets candidate rules against the current ones.
+    if (args.firstOrNull() == "compare") {
+        val out = File(args[1], "compare-peak-rule.md")
+        out.writeText(Compare(Dataset(File(args[1])), Pads(File(args[2]))).run())
+        println("Report written to ${out.absolutePath}")
+        return
+    }
     val dir = File(args.firstOrNull() ?: error("Give the data folder as the argument."))
     val data = Dataset(dir)
     val out = File(dir, "audit-v${TremorAnalyzer.VERSION}.md")

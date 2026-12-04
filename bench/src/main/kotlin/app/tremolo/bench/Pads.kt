@@ -26,13 +26,28 @@ class Pads(private val dir: File) {
     /** The watch buzzed at the start of each recording; the dataset advises cutting this off. */
     private val skipSeconds = 0.5
 
-    private val categories = mapOf(
+    val categories = mapOf(
         "Relaxed" to "rest", "RelaxedTask" to "rest",
         "LiftHold" to "posture", "StretchHold" to "posture", "HoldWeight" to "posture",
         "PointFinger" to "movement", "DrinkGlas" to "movement", "CrossArms" to "movement",
         "TouchIndex" to "movement", "TouchNose" to "movement",
         "Entrainment" to "entrainment",
     )
+
+    /** Hands every readable recording to [block]: person, diagnosis, task, wrist and the readings. */
+    fun each(block: (String, String, String, String, RawWindow) -> Unit) {
+        val json = Json { ignoreUnknownKeys = true }
+        val conditions = File(dir, "patients").listFiles { f -> f.name.endsWith(".json") }.orEmpty().associate { file ->
+            val o = json.parseToJsonElement(file.readText()).jsonObject
+            o["id"]!!.jsonPrimitive.content to o["condition"]!!.jsonPrimitive.content
+        }
+        File(dir, "movement/timeseries").listFiles { f -> f.name.endsWith(".txt") }.orEmpty().sortedBy { it.name }.forEach { file ->
+            val parts = file.nameWithoutExtension.split('_')
+            if (parts.size != 3) return@forEach
+            val window = runCatching { read(file) }.getOrNull() ?: return@forEach
+            block(parts[0], conditions[parts[0]] ?: "unknown", parts[1], parts[2], window)
+        }
+    }
 
     private class Result(val subject: String, val condition: String, val task: String, val wrist: String, val features: WindowFeatures)
 
@@ -152,7 +167,7 @@ class Pads(private val dir: File) {
     }
 
     /** Chance that a value from [a] is above one from [b]; ties count half. */
-    private fun auc(a: List<Double>, b: List<Double>): Double {
+    fun auc(a: List<Double>, b: List<Double>): Double {
         if (a.isEmpty() || b.isEmpty()) return Double.NaN
         var wins = 0.0
         for (x in a) for (y in b) wins += if (x > y) 1.0 else if (x == y) 0.5 else 0.0

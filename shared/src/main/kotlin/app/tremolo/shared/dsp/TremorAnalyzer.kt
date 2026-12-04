@@ -89,6 +89,12 @@ data class AnalyzerParams(
      */
     val personalLoHz: Double? = null,
     val personalHiHz: Double? = null,
+    /**
+     * Experimental. When set, a segment counts as tremor when its peak holds at least this many
+     * times the power that the spectrum on either side of it predicts there. This then replaces
+     * the tail-of-slow-movement, concentration and spikiness rules.
+     */
+    val minPeakProminence: Double? = null,
 )
 
 /** Everything computed from one capture window. Rotation rates are in degrees per second. */
@@ -266,6 +272,12 @@ object TremorAnalyzer {
         return when {
             accelPsd != null && isWalking(accelPsd, p) -> SegmentClass.WALKING
             gyroPsd.bandPower(p.tremorLoHz, p.tremorHiHz) < minPower -> SegmentClass.QUIET
+            p.minPeakProminence != null -> when {
+                isHarmonicOfSlowRhythm(gyroPsd, p) -> SegmentClass.RHYTHMIC
+                peakProminence(gyroPsd, p) < p.minPeakProminence -> SegmentClass.BROADBAND
+                isOutsidePersonalRange(gyroPsd, p) -> SegmentClass.OTHER_RHYTHM
+                else -> SegmentClass.TREMOR
+            }
             isTailOfSlowMovement(gyroPsd, p) -> SegmentClass.SLOW
             isHarmonicOfSlowRhythm(gyroPsd, p) -> SegmentClass.RHYTHMIC
             peakShare(gyroPsd, p, p.tremorLoHz, p.tremorHiHz) < p.minConcentration -> SegmentClass.BROADBAND
@@ -342,6 +354,45 @@ object TremorAnalyzer {
             maxOf(f - p.peakHalfWidthHz, loHz), minOf(f + p.peakHalfWidthHz, hiHz),
         )
         return (around / total).coerceIn(0.0, 1.0)
+    }
+
+    /**
+     * How far the tremor-band peak stands above its surroundings: the power within 1 Hz of the
+     * peak, divided by what the spectrum on both sides (1.5 to 3 Hz away) predicts for that
+     * stretch. About 1 means no peak of its own; slow movement reaching into the band raises
+     * the prediction along with the peak, and a knock raises everything alike.
+     */
+    internal fun peakProminence(psd: Psd, p: AnalyzerParams): Double {
+        val peak = psd.peakBin(p.tremorLoHz, p.tremorHiHz)
+        if (peak < 0) return 0.0
+        val f = psd.frequencyOf(peak)
+        fun flank(loHz: Double, hiHz: Double): Pair<Double, Double>? {
+            val lo = kotlin.math.ceil(maxOf(loHz, 1.0) / psd.df).toInt()
+            val hi = kotlin.math.floor(minOf(hiHz, p.totalHiHz) / psd.df).toInt().coerceAtMost(psd.power.size - 1)
+            if (hi - lo < 2) return null
+            val values = (lo..hi).map { psd.power[it] }.sorted()
+            val median = values[values.size / 2]
+            return if (median > 0) Pair((lo + hi) / 2.0 * psd.df, kotlin.math.ln(median)) else null
+        }
+        val below = flank(f - 3.0, f - 1.5)
+        val above = flank(f + 1.5, f + 3.0)
+        if (below == null && above == null) return 0.0
+        var inPeak = 0.0
+        var predicted = 0.0
+        val lo = kotlin.math.ceil((f - 1.0) / psd.df).toInt().coerceAtLeast(0)
+        val hi = kotlin.math.floor((f + 1.0) / psd.df).toInt().coerceAtMost(psd.power.size - 1)
+        for (k in lo..hi) {
+            val freq = k * psd.df
+            // Between the two sides the prediction follows a straight line on a log scale.
+            val logBaseline = when {
+                below == null -> above!!.second
+                above == null -> below.second
+                else -> below.second + (above.second - below.second) * (freq - below.first) / (above.first - below.first)
+            }
+            inPeak += psd.power[k]
+            predicted += kotlin.math.exp(logBaseline)
+        }
+        return if (predicted > 0) inPeak / predicted else 0.0
     }
 
     private fun crestFactor(band: DoubleArray, start: Int, length: Int): Double {
