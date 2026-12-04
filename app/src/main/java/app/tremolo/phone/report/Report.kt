@@ -12,6 +12,7 @@ import app.tremolo.shared.protocol.SkipReason
 import app.tremolo.shared.protocol.WindowKind
 import app.tremolo.shared.stats.Estimate
 import app.tremolo.shared.stats.GroupSummary
+import app.tremolo.shared.stats.GuidedSessions
 import app.tremolo.phone.SleepImport
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
@@ -235,7 +236,15 @@ suspend fun loadReport(
     // trial after it was ended and the stimulation switched.
     fun during(timeMillis: Long) = timeMillis >= trial.startMillis && timeMillis < trial.endMillis
     val windows = dao.windowsFor(trialId).filter { during(it.startMillis) }
-    val hidden = windows.filter { it.kind == WindowKind.PASSIVE }
+    // A hidden check made while the wearer did the scripted tasks of a guided session does
+    // not show everyday life, so it is left out.
+    val guided = GuidedSessions.spans(
+        dao.labelledTimes(
+            GuidedSessions.LABEL_PREFIX,
+            trial.startMillis - GuidedSessions.MAX_GAP_MILLIS, trial.endMillis + GuidedSessions.MAX_GAP_MILLIS,
+        ),
+    )
+    val hidden = windows.filter { it.kind == WindowKind.PASSIVE && !GuidedSessions.during(it.startMillis, guided) }
     val analysed = hidden.mapNotNull { w -> w.features?.let { Sample(w.startMillis, it) } }
     val split = SleepClassifier.split(analysed, SleepImport.sessions(app, trial.startMillis, trial.endMillis))
     val samples = split.awake

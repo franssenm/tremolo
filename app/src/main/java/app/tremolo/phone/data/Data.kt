@@ -428,6 +428,10 @@ interface TremoloDao {
     @Query("SELECT * FROM windows WHERE label = :label AND startMillis >= :since ORDER BY startMillis LIMIT 1")
     suspend fun labelledWindowSince(label: String, since: Long): SampleWindow?
 
+    /** When each recording whose label starts with [prefix] was made, within a stretch of time. */
+    @Query("SELECT startMillis FROM windows WHERE label LIKE :prefix || '%' AND startMillis BETWEEN :from AND :to")
+    suspend fun labelledTimes(prefix: String, from: Long, to: Long): List<Long>
+
     @Query("UPDATE windows SET labelRating = :rating, labelJerky = :jerky WHERE windowId = :id")
     suspend fun setLabelRating(id: String, rating: Int, jerky: Boolean?)
 

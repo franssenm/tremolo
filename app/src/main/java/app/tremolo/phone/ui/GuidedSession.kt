@@ -24,11 +24,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.tremolo.shared.stats.GuidedSessions
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
-
-/** Labels of guided recordings start with this, which keeps them apart from the free ones. */
-const val GUIDED_LABEL_PREFIX = "Guided: "
 
 /** One thing to do while the watch records. [name] is stored with the recording. */
 private class GuidedTask(val name: String, val instruction: String)
@@ -118,7 +116,7 @@ fun GuidedSessionScreen(onBack: () -> Unit) {
                 delay(1000)
             }
             requestedAt = System.currentTimeMillis()
-            if (!app.wear.captureNow(GUIDED_LABEL_PREFIX + task.name)) {
+            if (!app.wear.captureNow(GuidedSessions.LABEL_PREFIX + task.name)) {
                 message = "The watch is not reachable right now. Check that it is on and nearby."
                 step = GuidedStep.READY
                 return@launch
@@ -136,7 +134,7 @@ fun GuidedSessionScreen(onBack: () -> Unit) {
 
     /** The recording may still be on its way from the watch, so the score waits for it. */
     fun save(task: GuidedTask, score: Int, wasJerky: Boolean?) {
-        val label = GUIDED_LABEL_PREFIX + task.name
+        val label = GuidedSessions.LABEL_PREFIX + task.name
         val since = requestedAt - 5_000
         app.appScope.launch {
             repeat(300) {
