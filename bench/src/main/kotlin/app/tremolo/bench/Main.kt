@@ -50,6 +50,12 @@ fun main(args: Array<String>) {
         println("Report written to ${out.absolutePath}")
         return
     }
+    if (args.firstOrNull() == "hours") {
+        val out = File(args[1], "time-of-day.md")
+        out.writeText(Hours(Dataset(File(args[1]))).run())
+        println("Report written to ${out.absolutePath}")
+        return
+    }
     val dir = File(args.firstOrNull() ?: error("Give the data folder as the argument."))
     val data = Dataset(dir)
     val out = File(dir, "audit-v${TremorAnalyzer.VERSION}.md")
