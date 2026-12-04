@@ -24,6 +24,13 @@ import kotlin.math.sqrt
  * The folder holds raw/ and the files written by tools/export_windows.py.
  */
 fun main(args: Array<String>) {
+    // "pads <folder of the PADS dataset> <folder for the report>" runs the open dataset instead.
+    if (args.firstOrNull() == "pads") {
+        val out = File(args[2], "pads-v${TremorAnalyzer.VERSION}.md")
+        out.writeText(Pads(File(args[1])).run())
+        println("Report written to ${out.absolutePath}")
+        return
+    }
     val dir = File(args.firstOrNull() ?: error("Give the data folder as the argument."))
     val data = Dataset(dir)
     val out = File(dir, "audit-v${TremorAnalyzer.VERSION}.md")
