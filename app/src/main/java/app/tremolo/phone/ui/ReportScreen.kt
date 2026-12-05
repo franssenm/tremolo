@@ -394,13 +394,24 @@ private fun ComparisonCard(a: SettingResult, b: SettingResult, comparison: Compa
             parts.forEach { row ->
                 LabelValue(
                     row.part.title,
-                    if (row.a == null || row.b == null || row.verdict == Verdict.NOT_ENOUGH_DATA) "too few measurements"
-                    else "A ${Fmt.pct(row.a!!.tremorTimePct)}  ·  B ${Fmt.pct(row.b!!.tremorTimePct)}",
+                    if (row.a == null || row.b == null || (row.verdict == Verdict.NOT_ENOUGH_DATA && !row.tooFewDays)) {
+                        "too few measurements"
+                    } else {
+                        "A ${Fmt.pct(row.a!!.tremorTimePct)}  ·  B ${Fmt.pct(row.b!!.tremorTimePct)}" + if (row.tooFewDays) " *" else ""
+                    },
                 )
             }
             val clear = parts.filter { it.verdict == Verdict.A_BETTER || it.verdict == Verdict.B_BETTER }
+            if (parts.any { it.tooFewDays }) {
+                Text(
+                    "* Fewer than ${DayParts.MIN_DAYS} days on one of the two: too few days to judge.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            }
             if (clear.isEmpty()) {
-                Text("No part of the day shows a clear difference.", style = MaterialTheme.typography.bodySmall)
+                if (parts.any { it.verdict == Verdict.NO_CLEAR_DIFFERENCE }) {
+                    Text("No part of the day shows a clear difference.", style = MaterialTheme.typography.bodySmall)
+                }
             } else {
                 clear.forEach { row ->
                     Text("${row.part.title}: ${if (row.verdict == Verdict.A_BETTER) "A" else "B"} had clearly less tremor.")

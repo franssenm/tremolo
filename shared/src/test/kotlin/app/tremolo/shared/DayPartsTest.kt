@@ -60,6 +60,16 @@ class DayPartsTest {
     }
 
     @Test
+    fun `two days in a part of the day give figures but no verdict`() {
+        val a = trial(0..3, listOf(14)) { 0.2 }
+        val b = trial(10..11, listOf(14)) { 0.4 }
+        val row = DayParts.compare(a, b, zone).first { it.part == DayPart.AFTERNOON }
+        assertEquals(Verdict.NOT_ENOUGH_DATA, row.verdict)
+        assertEquals(true, row.tooFewDays)
+        assertEquals(40.0, row.b!!.tremorTimePct, 1e-9)
+    }
+
+    @Test
     fun `night hours and walking are left out`() {
         val a = trial(0..3, listOf(3, 14)) { 0.2 } + List(50) { sample(1, 14, 0.9, MovementContext.WALKING) }
         val b = trial(10..13, listOf(14)) { 0.2 }
