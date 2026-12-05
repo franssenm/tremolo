@@ -56,6 +56,12 @@ fun main(args: Array<String>) {
         println("Report written to ${out.absolutePath}")
         return
     }
+    if (args.firstOrNull() == "agree") {
+        val out = File(args[1], "agree-still-in-use.md")
+        out.writeText(Agree(Dataset(File(args[1]))).run())
+        println("Report written to ${out.absolutePath}")
+        return
+    }
     if (args.firstOrNull() == "explore") {
         val out = File(args[1], "explore-guided.md")
         out.writeText(Explore(Dataset(File(args[1])), File(args[1])).run())
