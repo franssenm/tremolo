@@ -95,6 +95,19 @@ class Settings(private val data: Dataset) {
                 text.appendLine()
             }
         }
+        if (settings.size >= 2) {
+            text.appendLine("## As the app will show it").appendLine()
+            fun samples(s: String) = usable.filter { it.setting == s }.map { Sample(it.time, it.features) }
+            val rows = app.tremolo.shared.stats.DayParts.compare(samples(settings[0]), samples(settings[1]), zone)
+            text.append(
+                table(
+                    listOf("Part of the day", "A: ${settings[0]}", "B: ${settings[1]}", "Verdict"),
+                    rows.map { listOf(it.part.title, it.a?.tremorTimePct?.f(0) + "%", it.b?.tremorTimePct?.f(0) + "%", it.verdict.toString()) },
+                ),
+            )
+            val whole = TrialStatistics.compare(samples(settings[0]), samples(settings[1]), zone = zone).tremorTime
+            text.appendLine().appendLine("Whole day: ${whole.verdict}, difference ${whole.difference?.value?.f(1)} (${whole.difference?.low?.f(1)} to ${whole.difference?.high?.f(1)})")
+        }
         return text.toString()
     }
 }

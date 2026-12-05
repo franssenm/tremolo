@@ -39,6 +39,7 @@ import app.tremolo.phone.report.loadSettingResults
 import app.tremolo.phone.report.resultRows
 import app.tremolo.shared.stats.Comparison
 import app.tremolo.shared.stats.DayKind
+import app.tremolo.shared.stats.DayParts
 import app.tremolo.phone.report.loadTrialResults
 import app.tremolo.shared.stats.Fairness
 import java.time.ZoneId
@@ -388,6 +389,23 @@ private fun ComparisonCard(a: SettingResult, b: SettingResult, comparison: Compa
             // The heading says what A and B are; repeating the full names makes the lines unreadable.
             Text(describeComparison(comparison.tremorTime, "A", "B", "time with tremor", " percentage points"))
             Text(describeComparison(comparison.amplitude, "A", "B", "tremor strength", " °/s"))
+            val parts = remember(a.key, b.key) { DayParts.compare(a.samples, b.samples, ZoneId.systemDefault()) }
+            Text("Time with tremor, by part of the day", style = MaterialTheme.typography.titleSmall)
+            parts.forEach { row ->
+                LabelValue(
+                    row.part.title,
+                    if (row.a == null || row.b == null || row.verdict == Verdict.NOT_ENOUGH_DATA) "too few measurements"
+                    else "A ${Fmt.pct(row.a!!.tremorTimePct)}  ·  B ${Fmt.pct(row.b!!.tremorTimePct)}",
+                )
+            }
+            val clear = parts.filter { it.verdict == Verdict.A_BETTER || it.verdict == Verdict.B_BETTER }
+            if (clear.isEmpty()) {
+                Text("No part of the day shows a clear difference.", style = MaterialTheme.typography.bodySmall)
+            } else {
+                clear.forEach { row ->
+                    Text("${row.part.title}: ${if (row.verdict == Verdict.A_BETTER) "A" else "B"} had clearly less tremor.")
+                }
+            }
             val fairness = remember(a.key, b.key) {
                 Fairness.check(a.samples, b.samples, "A", "B", ZoneId.systemDefault(), a.dayKinds, b.dayKinds)
             }

@@ -97,8 +97,13 @@ object TrialStatistics {
         )
     }
 
-    /** Compares two trials on tremor time and amplitude; lower is better for both. */
-    fun compare(a: List<Sample>, b: List<Sample>, seed: Int = 42, zone: ZoneId = ZoneId.systemDefault()): Comparison {
+    /**
+     * Compares two trials on tremor time and amplitude; lower is better for both. A difference
+     * counts as clear when the interval at [confidence] leaves out zero.
+     */
+    fun compare(
+        a: List<Sample>, b: List<Sample>, seed: Int = 42, zone: ZoneId = ZoneId.systemDefault(), confidence: Double = 0.95,
+    ): Comparison {
         val ua = a.filter(::isUsable)
         val ub = b.filter(::isUsable)
         val random = Random(seed)
@@ -106,12 +111,12 @@ object TrialStatistics {
             tremorTime = compareMetric(
                 perDay(ua, zone) { it.features.tremorFraction * 100.0 },
                 perDay(ub, zone) { it.features.tremorFraction * 100.0 },
-                random, ::mean,
+                random, confidence, ::mean,
             ),
             amplitude = compareMetric(
                 perDay(ua, zone) { it.features.tremorRmsDegPerSec },
                 perDay(ub, zone) { it.features.tremorRmsDegPerSec },
-                random, ::median,
+                random, confidence, ::median,
             ),
         )
     }
@@ -140,6 +145,7 @@ object TrialStatistics {
         a: List<DoubleArray>,
         b: List<DoubleArray>,
         random: Random,
+        confidence: Double,
         statistic: (DoubleArray) -> Double,
     ): MetricComparison {
         val allA = pooled(a)
@@ -152,8 +158,8 @@ object TrialStatistics {
         }
         val estimate = Estimate(
             value = statistic(allA) - statistic(allB),
-            low = percentile(diffs, 0.025),
-            high = percentile(diffs, 0.975),
+            low = percentile(diffs, (1 - confidence) / 2),
+            high = percentile(diffs, 1 - (1 - confidence) / 2),
         )
         val verdict = when {
             estimate.high < 0 -> Verdict.A_BETTER

@@ -865,3 +865,11 @@ You scored {} recordings this time. Thank you: every session makes the check of 
 Sessions on different days, and on different DBS settings, are worth more than one long one.	Sessies op verschillende dagen, en bij verschillende DBS-instellingen, zijn meer waard dan één lange.
 Yes	Ja
 No	Nee
+Time with tremor, by part of the day	Tijd met tremor, per dagdeel
+Morning (8–12)	Ochtend (8–12)
+Afternoon (12–17)	Middag (12–17)
+Early evening (17–20)	Vroege avond (17–20)
+Late evening (20–24)	Late avond (20–24)
+too few measurements	te weinig metingen
+No part of the day shows a clear difference.	Geen enkel dagdeel laat een duidelijk verschil zien.
+{}: {} had clearly less tremor.	{}: {} had duidelijk minder tremor.
