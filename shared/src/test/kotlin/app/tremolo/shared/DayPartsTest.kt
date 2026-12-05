@@ -61,8 +61,9 @@ class DayPartsTest {
 
     @Test
     fun `two days in a part of the day give figures but no verdict`() {
-        val a = trial(0..3, listOf(14)) { 0.2 }
-        val b = trial(10..11, listOf(14)) { 0.4 }
+        // Enough measurements on both sides, so only the number of days stands in the way.
+        val a = trial(0..3, listOf(13, 14)) { 0.2 }
+        val b = trial(10..11, listOf(13, 14)) { 0.4 }
         val row = DayParts.compare(a, b, zone).first { it.part == DayPart.AFTERNOON }
         assertEquals(Verdict.NOT_ENOUGH_DATA, row.verdict)
         assertEquals(true, row.tooFewDays)
