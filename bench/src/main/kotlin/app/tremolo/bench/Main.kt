@@ -56,6 +56,12 @@ fun main(args: Array<String>) {
         println("Report written to ${out.absolutePath}")
         return
     }
+    if (args.firstOrNull() == "posture") {
+        val out = File(args[1], "arm-position.md")
+        out.writeText(Posture(Dataset(File(args[1]))).run())
+        println("Report written to ${out.absolutePath}")
+        return
+    }
     if (args.firstOrNull() == "settings") {
         val out = File(args[1], "settings-side-by-side.md")
         out.writeText(Settings(Dataset(File(args[1]))).run())
