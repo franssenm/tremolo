@@ -345,6 +345,7 @@ fun SettingsScreen(firstRun: Boolean, onDone: () -> Unit) {
     val app = app()
     val context = LocalContext.current
     var wrist by remember { mutableStateOf(app.prefs.wrist) }
+    var dominantHand by remember { mutableStateOf(app.prefs.dominantHand) }
     var wakeStart by remember { mutableIntStateOf(app.prefs.wakeStartMinute) }
     var wakeEnd by remember { mutableIntStateOf(app.prefs.wakeEndMinute) }
     var ratingMinute by remember { mutableIntStateOf(app.prefs.ratingMinute) }
@@ -379,6 +380,7 @@ fun SettingsScreen(firstRun: Boolean, onDone: () -> Unit) {
 
     fun save() {
         app.prefs.wrist = wrist
+        app.prefs.dominantHand = dominantHand
         app.prefs.wakeStartMinute = wakeStart
         app.prefs.wakeEndMinute = wakeEnd
         app.prefs.ratingMinute = ratingMinute
@@ -436,6 +438,18 @@ fun SettingsScreen(firstRun: Boolean, onDone: () -> Unit) {
             RadioButton(selected = wrist == "left", onClick = { wrist = "left" })
             Text("Left")
             RadioButton(selected = wrist == "right", onClick = { wrist = "right" })
+            Text("Right")
+        }
+
+        SectionTitle("Which hand do you write with?")
+        Text(
+            "The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.",
+            style = MaterialTheme.typography.bodySmall,
+        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            RadioButton(selected = dominantHand == "left", onClick = { dominantHand = "left" })
+            Text("Left")
+            RadioButton(selected = dominantHand == "right", onClick = { dominantHand = "right" })
             Text("Right")
         }
 

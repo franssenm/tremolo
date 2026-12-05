@@ -111,7 +111,13 @@ object ReportExporter {
             pdf.space(4f)
             // The wrist of the trials reported, which need not be the one worn now.
             val wrists = trials.map { it.wrist.ifEmpty { app.prefs.wrist } }.distinct().ifEmpty { listOf(app.prefs.wrist) }
-            pdf.row("Watch worn on", wrists.joinToString(" / ") { tr("$it wrist") })
+            val hand = app.prefs.dominantHand
+            pdf.row(
+                "Watch worn on",
+                wrists.joinToString(" / ") {
+                    tr("$it wrist") + if (hand.isEmpty()) "" else tr(if (it == hand) " (dominant hand)" else " (non-dominant hand)")
+                },
+            )
             watch?.let {
                 pdf.row(
                     "Watch",

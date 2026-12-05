@@ -71,6 +71,11 @@ class Prefs(context: Context) {
         get() = sp.getString("wrist", "left") ?: "left"
         set(value) = sp.edit().putString("wrist", value).apply()
 
+    /** "left" or "right": the hand the wearer writes with; "" when not given. */
+    var dominantHand: String
+        get() = sp.getString("dominantHand", "") ?: ""
+        set(value) = sp.edit().putString("dominantHand", value).apply()
+
     var wakeStartMinute: Int
         get() = sp.getInt("wakeStart", 7 * 60)
         set(value) = sp.edit().putInt("wakeStart", value).apply()
