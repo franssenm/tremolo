@@ -23,9 +23,7 @@ class Labels(private val data: Dataset, dir: File) {
         }
     }.orEmpty()
 
-    private val variants: List<Pair<String, AnalyzerParams>> =
-        listOf("Current rules" to AnalyzerParams()) +
-            listOf(2.0, 3.0, 4.0, 6.0).map { "Peak ${it.f(0)}×" to AnalyzerParams(minPeakProminence = it) }
+    private val variants = candidateRules
 
     private class Scored(val rec: Recording, val score: Int, val results: List<WindowFeatures?>)
 

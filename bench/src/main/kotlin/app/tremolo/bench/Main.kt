@@ -33,7 +33,7 @@ fun main(args: Array<String>) {
     }
     // "compare <data folder> <folder of the PADS dataset>" sets candidate rules against the current ones.
     if (args.firstOrNull() == "compare") {
-        val out = File(args[1], "compare-peak-rule.md")
+        val out = File(args[1], "compare-slow-rule.md")
         out.writeText(Compare(Dataset(File(args[1])), Pads(File(args[2]))).run())
         println("Report written to ${out.absolutePath}")
         return

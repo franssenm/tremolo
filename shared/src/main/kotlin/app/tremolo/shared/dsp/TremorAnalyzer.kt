@@ -95,6 +95,11 @@ data class AnalyzerParams(
      * the tail-of-slow-movement, concentration and spikiness rules.
      */
     val minPeakProminence: Double? = null,
+    /**
+     * Experimental. When set, a segment only counts as tremor when its tremor-band rotation is at
+     * least this many times its slow (voluntary) rotation. Meant to silence everyday movement.
+     */
+    val minTremorToSlowRatio: Double? = null,
 )
 
 /** Everything computed from one capture window. Rotation rates are in degrees per second. */
@@ -272,6 +277,9 @@ object TremorAnalyzer {
         return when {
             accelPsd != null && isWalking(accelPsd, p) -> SegmentClass.WALKING
             gyroPsd.bandPower(p.tremorLoHz, p.tremorHiHz) < minPower -> SegmentClass.QUIET
+            p.minTremorToSlowRatio != null &&
+                gyroPsd.bandPower(p.tremorLoHz, p.tremorHiHz) <
+                square(p.minTremorToSlowRatio) * gyroPsd.bandPower(p.lowLoHz, p.lowHiHz) -> SegmentClass.SLOW
             p.minPeakProminence != null -> when {
                 isHarmonicOfSlowRhythm(gyroPsd, p) -> SegmentClass.RHYTHMIC
                 peakProminence(gyroPsd, p) < p.minPeakProminence -> SegmentClass.BROADBAND

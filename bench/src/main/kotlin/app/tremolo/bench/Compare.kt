@@ -8,14 +8,17 @@ import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import java.util.Random
 
+/** The candidate rules under test, next to the current ones. */
+val candidateRules: List<Pair<String, AnalyzerParams>> =
+    listOf("Current rules" to AnalyzerParams()) +
+        listOf(0.5, 0.7, 1.0, 1.5).map { "Shaking at least ${it.f(1)}× slow movement" to AnalyzerParams(minTremorToSlowRatio = it) }
+
 /**
  * Sets candidate rules next to the current ones on the same three tests: the wearer's own
  * hidden checks, artificial tremor mixed into them, and the PADS open dataset.
  */
 class Compare(private val data: Dataset, private val pads: Pads) {
-    private val variants: List<Pair<String, AnalyzerParams>> =
-        listOf("Current rules" to AnalyzerParams()) +
-            listOf(2.0, 3.0, 4.0, 6.0).map { "Peak ${it.f(0)}× above surroundings" to AnalyzerParams(minPeakProminence = it) }
+    private val variants = candidateRules
 
     private val text = StringBuilder()
 
@@ -33,8 +36,8 @@ class Compare(private val data: Dataset, private val pads: Pads) {
     }
 
     fun run(): String {
-        text.appendLine("# A peak-above-surroundings rule against the current rules")
-        p("The candidate replaces three current rules (tail of slow movement, concentration, spikiness) by one: the peak in the tremor band must hold several times the power that the spectrum on both sides of it predicts. Everything else is unchanged. All settings and trials are taken together; nothing is shown per setting.")
+        text.appendLine("# A shaking-against-slow-movement rule against the current rules")
+        p("The candidate adds one rule to the current ones: a 4-second piece only counts as tremor when the shaking (3–12 Hz) is at least a set multiple of the slow arm movement (0.3–3 Hz) in that piece. Everything else is unchanged. All settings and trials are taken together; nothing is shown per setting.")
         own()
         open()
         return text.toString()
