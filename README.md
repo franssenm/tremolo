@@ -156,6 +156,13 @@ What follows from this:
   Alarms & reminders). Without it a dozing watch makes far fewer checks than planned. The
   watch app asks for this when it is missing.
 
+## Installing without building
+
+Ready-made files for the phone and the watch are on the
+[releases page](https://github.com/franssenm/tremolo/releases). The phone app installs by
+opening the file. The watch app has to be sent to the watch; [docs/INSTALL.md](docs/INSTALL.md)
+explains how to do that from the phone, without a computer, step by step.
+
 ## Building
 
 The project is a standard Gradle build with four modules:
