@@ -1,6 +1,6 @@
 # English<TAB>translation. {} marks a value filled in by the app. \n is a line break.
 Tremor	Tremor
-Posture: dystonic pulling	Houding: dystone trekking
+Posture: dystonic pulling	Houding: dystoon trekken
 Your tremor range is set to {}–{} Hz, from {} recordings.	Je tremorbereik is ingesteld op {}–{} Hz, op basis van {} opnamen.
 Tremor range not set: it needs at least {} recordings labelled as tremor in which tremor was found ({} so far).	Tremorbereik niet ingesteld: daarvoor zijn minstens {} opnamen met het label tremor nodig waarin tremor is gevonden ({} tot nu toe).
 Dystonic posture set from {} recording(s).	Dystone houding ingesteld op basis van {} opname(n).
@@ -42,7 +42,7 @@ Best setting against each other one	Beste instelling tegenover elke andere
 time with tremor	tijd met tremor
  percentage points	 procentpunten
 How to read this	Zo lees je dit
-Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	Metingen zijn polsopnamen van 20 seconden, gemaakt door een smartwatch op willekeurige momenten die de patiënt niet kon voorspellen, meerdere per wakker uur. Opnamen tijdens lopen, grote bewegingen of slaap tellen niet mee. De methode is niet klinisch gevalideerd.
+Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	Metingen zijn polsopnamen van 20 seconden, gemaakt door een smartwatch op willekeurige momenten die de patiënt niet kon voorspellen, meerdere per uur dat de patiënt wakker is. Opnamen tijdens lopen, grote bewegingen of slaap tellen niet mee. De methode is niet klinisch gevalideerd.
 Tremolo report for DBS programming	Tremolo-rapport voor het instellen van DBS
 Generated {}. Data collected by the patient with a smartwatch and phone. Tremolo is not a medical device and the method has not been clinically validated; see "Method and limits" at the end.	Gemaakt op {}. Gegevens verzameld door de patiënt met een smartwatch en telefoon. Tremolo is geen medisch hulpmiddel en de methode is niet klinisch gevalideerd; zie "Methode en beperkingen" aan het eind.
 Watch worn on	Horloge gedragen om
@@ -107,9 +107,9 @@ Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resam
 Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	Bemonstering: opnamen van 20 seconden met willekeurige tussenpozen van ongeveer 8 tot 22 minuten tijdens de wakkere uren van de patiënt. De patiënt kan niet merken wanneer er wordt opgenomen en ziet geen resultaten tot een proef (of een heel plan met meerdere instellingen) is afgelopen.
 Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope signal. Strength is RMS angular velocity in that band. Rhythms explained by walking, harmonics of slower movement, impacts or broadband movement are rejected.	Tremor: een aanhoudend (3 s of langer), smalbandig ritme in de tremorband van het gyroscoopsignaal. Sterkte is de RMS-hoeksnelheid in die band. Ritmes die verklaard worden door lopen, harmonischen van langzamere beweging, stoten of breedbandige beweging worden verworpen.
 Excluded: recordings while walking or during large movement, and moments when the watch was off the wrist or charging.	Uitgesloten: opnamen tijdens lopen of grote bewegingen, en momenten waarop het horloge niet om de pols zat of werd opgeladen.
-Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	Slaap: opnamen tijdens de slaap zijn uitgesloten, omdat tremor in de slaap stopt en ze het resultaat anders zouden verdunnen. Slaap komt uit de slaapregistratie van het horloge als de patiënt die heeft gekoppeld, en anders uit drie of meer opeenvolgende opnamen zonder enige armbeweging over minstens 45 minuten.
+Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	Slaap: opnamen tijdens de slaap zijn uitgesloten, omdat tremor in de slaap stopt en ze het resultaat anders zouden vertekenen. Slaap komt uit de slaapregistratie van het horloge als de patiënt die heeft gekoppeld, en anders uit drie of meer opeenvolgende opnamen zonder enige armbeweging over minstens 45 minuten.
 Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in time are not independent, so true uncertainty is somewhat larger.	Onzekerheid: 95%-betrouwbaarheidsintervallen via bootstrap over opnamen. Opnamen kort na elkaar zijn niet onafhankelijk, dus de werkelijke onzekerheid is iets groter.
-Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	Beperkingen: er wordt maar één arm gemeten; onregelmatige (schokkerige) dystone tremor kan worden ondergeteld; drempelwaarden zijn technische schattingen, niet klinisch gevalideerd; instellingen zijn niet per se in willekeurige volgorde of onder dezelfde dagelijkse omstandigheden getest, tenzij de patiënt een plan gebruikte; overdracht tussen instellingen is mogelijk.
+Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	Beperkingen: er wordt maar één arm gemeten; onregelmatige (schokkerige) dystone tremor kan worden onderschat; drempelwaarden zijn technische schattingen, niet klinisch gevalideerd; instellingen zijn niet per se in willekeurige volgorde of onder dezelfde dagelijkse omstandigheden getest, tenzij de patiënt een plan gebruikte; overdracht tussen instellingen is mogelijk.
 Share report	Rapport delen
 Tremolo trial report	Tremolo-proefrapport
 Few measurements were collected, so these numbers are uncertain.	Er zijn weinig metingen verzameld, dus deze cijfers zijn onzeker.
@@ -139,7 +139,7 @@ Skipped: watch off the wrist	Overgeslagen: horloge niet om de pols
 Skipped: watch charging	Overgeslagen: horloge aan de lader
 Could not be analysed	Niet te analyseren
 Only {} usable measurements; at least {} are needed to compare settings.	Slechts {} bruikbare metingen; er zijn er minstens {} nodig om instellingen te vergelijken.
-The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	Het horloge heeft maar {} van de geplande metingen gedaan. Horloges stellen achtergrondwerk uit om stroom te sparen, en een lege batterij of een horloge buiten bereik van de telefoon maakt dat erger. Een langere proef vangt dit op.
+The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	Het horloge heeft maar {} van de geplande metingen gedaan. Horloges stellen achtergrondwerk uit om stroom te sparen, en een bijna lege batterij of een horloge buiten bereik van de telefoon maakt dat erger. Een langere proef vangt dit op.
 {} of the checks were skipped because the watch was off the wrist or charging.	{} van de metingen is overgeslagen omdat het horloge niet om de pols zat of werd opgeladen.
 {} of the waking measurements found the arm completely motionless. Either the arm was resting very often, or the watch was lying somewhere instead of being worn; these count as "no tremor".	Bij {} van de metingen in wakkere toestand bewoog de arm helemaal niet. Of de arm lag heel vaak stil, of het horloge lag ergens in plaats van gedragen te worden; deze tellen als "geen tremor".
 Covers less than two days, so day-to-day variation is not captured.	Beslaat minder dan twee dagen, dus verschillen van dag tot dag zijn niet vastgelegd.
@@ -434,7 +434,7 @@ Time with tremor by hours since a medication dose	Tijd met tremor per uur sinds 
 {} after a dose	{} na een dosis
 Patterns in your log	Patronen in je logboek
 In the 2 hours after "{}" ({} times)	In de 2 uur na "{}" ({} keer)
-{} of time with tremor, against {} otherwise	{} van de tijd met tremor, tegenover {} anders
+{} of time with tremor, against {} otherwise	{} van de tijd met tremor, tegenover {} op andere momenten
 These are coincidences in your own data, not proof of cause. They need at least three logged events and eight measurements on each side to show up.	Dit zijn toevalligheden in je eigen gegevens, geen bewijs van oorzaak. Ze verschijnen pas bij minstens drie vastgelegde gebeurtenissen en acht metingen aan elke kant.
 Days with few measurements are unreliable; a day with a dot had none. Measurements taken while walking or in large movement are left out.	Dagen met weinig metingen zijn onbetrouwbaar; op een dag met een stip waren er geen. Metingen tijdens lopen of grote bewegingen zijn weggelaten.
 Pick at least two settings above and enter how many days are left.	Kies hierboven minstens twee instellingen en vul in hoeveel dagen er nog zijn.
@@ -509,7 +509,7 @@ This compares only the watch measurements. Side effects, speech, mood and how yo
 That picture could not be read.	Die foto kon niet worden gelezen.
 Photo of the programmer screen	Foto van het scherm van het programmeerapparaat
 Quicker than typing: photograph the screen of your programmer or remote that shows this setting. The photo is added to the report for your DBS programmer.	Sneller dan typen: fotografeer het scherm van je programmeerapparaat of afstandsbediening waarop deze instelling staat. De foto komt in het rapport voor je DBS-programmeur.
-Photo of the programmer screen for this setting	Foto van het programmeerscherm voor deze instelling
+Photo of the programmer screen for this setting	Foto van het scherm van het programmeerapparaat voor deze instelling
 No camera app was found.	Er is geen camera-app gevonden.
 Take photo	Foto maken
 No photo picker was found.	Er is geen fotokiezer gevonden.
@@ -622,15 +622,15 @@ The line marks the {}: {}.	De lijn geeft {} aan: {}.
 1 trial	1 proef
 {} trials	{} proeven
 nothing was measured.	er is niets gemeten.
-Checks by the watch	Controles door het horloge
+Checks by the watch	Metingen door het horloge
 On track	Op schema
 {} of planned	{} van wat gepland was
 Watch battery	Horlogebatterij
 After a few hours of measuring, this shows how fast the watch battery runs down.	Na een paar uur meten zie je hier hoe snel de horlogebatterij leegloopt.
 About {}% an hour, so a full charge lasts about {} hours.	Ongeveer {}% per uur, dus een volle batterij gaat ongeveer {} uur mee.
 {}% an hour	{}% per uur
-A check every {} min	Elke {} min een controle
-Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	Gemeten over {} uur los van de lader in de afgelopen twee weken. Dit is het hele horloge, niet alleen Tremolo; door de tempo's te vergelijken zie je wat meer controles kosten.
+A check every {} min	Elke {} min een meting
+Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	Gemeten over {} uur los van de lader in de afgelopen twee weken. Dit is het hele horloge, niet alleen Tremolo; door de tempo's te vergelijken zie je wat meer metingen kosten.
 Trial progress	Voortgang van de proef
 See what has been collected	Bekijk wat er verzameld is
 This shows how much has been collected, not what it found. Tremor results stay hidden until the trial ends, so they cannot influence you.	Hier zie je hoeveel er verzameld is, niet wat eruit kwam. De tremorresultaten blijven verborgen tot de proef voorbij is, zodat ze je niet kunnen beïnvloeden.
@@ -640,19 +640,19 @@ Day	Dag
 Started	Gestart
 Ended	Geëindigd
 Collected by the watch	Verzameld door het horloge
-Checks made	Gedane controles
+Checks made	Gedane metingen
 {} of about {} planned	{} van ongeveer {} gepland
 {} more usable measurements are needed before this setting can be compared with another.	Er zijn nog {} bruikbare metingen nodig voordat deze instelling met een andere vergeleken kan worden.
 Enough to compare this setting with another. More days still make the result firmer.	Genoeg om deze instelling met een andere te vergelijken. Meer dagen maken het resultaat nog steviger.
-Checks per day	Controles per dag
-checks	controles
+Checks per day	Metingen per dag
+checks	metingen
 plan for a full day	het plan voor een hele dag
 Logged by you	Door jou vastgelegd
 Daily ratings	Dagelijkse beoordelingen
 {} of {} days	{} van {} dagen
 Guided tests on the watch	Begeleide tests op het horloge
 Day by day	Dag voor dag
-{} checks	{} controles
+{} checks	{} metingen
 {} usable	{} bruikbaar
 rated	beoordeeld
 not rated	niet beoordeeld
@@ -676,14 +676,14 @@ Compared only within the same time of day and activity, there is still no differ
 Compared only within the same time of day and activity, the difference in time with tremor turns around. The circumstances may explain the result.	Als alleen binnen hetzelfde moment van de dag en dezelfde activiteit wordt vergeleken, keert het verschil in tijd met tremor om. De omstandigheden kunnen het resultaat verklaren.
 Compared only within the same time of day and activity, the difference in time with tremor shrinks from {} to {} percentage points. The circumstances may explain much of it.	Als alleen binnen hetzelfde moment van de dag en dezelfde activiteit wordt vergeleken, krimpt het verschil in tijd met tremor van {} naar {} procentpunten. De omstandigheden kunnen een groot deel ervan verklaren.
 Compared only within the same time of day and activity, the difference in time with tremor stays about the same ({} percentage points), so the circumstances probably do not explain it.	Als alleen binnen hetzelfde moment van de dag en dezelfde activiteit wordt vergeleken, blijft het verschil in tijd met tremor ongeveer gelijk ({} procentpunten), dus de omstandigheden verklaren het waarschijnlijk niet.
-The watch may skip half the checks until Tremolo is allowed to set alarms.	Het horloge kan de helft van de controles overslaan totdat Tremolo wekkers mag instellen.
+The watch may skip half the checks until Tremolo is allowed to set alarms.	Het horloge kan de helft van de metingen overslaan totdat Tremolo wekkers mag instellen.
 Allow alarms	Wekkers toestaan
 Open Settings, Apps, Special app access, Alarms and reminders, and allow Tremolo.	Open Instellingen, Apps, Speciale app-toegang, Wekkers en herinneringen, en sta Tremolo toe.
 For a suggestion, make at least {} labelled recordings with tremor and {} without.	Maak voor een suggestie minstens {} gelabelde opnamen met tremor en {} zonder.
 This level fits your labelled recordings best: it agrees with {} of {}.	Dit niveau past het best bij je gelabelde opnamen: het komt overeen met {} van de {}.
 Suggestion: "{}" agrees with {} of your {} labelled recordings, the current level with {}.	Suggestie: "{}" komt overeen met {} van je {} gelabelde opnamen, het huidige niveau met {}.
 Use the suggestion	Suggestie gebruiken
-Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	Je horloge staat Tremolo niet toe wekkers in te stellen, waardoor het veel geplande controles mist. Open Tremolo op het horloge en tik op "Wekkers toestaan".
+Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	Je horloge staat Tremolo niet toe wekkers in te stellen, waardoor het veel geplande metingen mist. Open Tremolo op het horloge en tik op "Wekkers toestaan".
 Example data	Voorbeeldgegevens
 Everything you see now is made up, to show what Tremolo looks like after a few trials. Your own data is safe and untouched, and your watch keeps measuring.	Alles wat je nu ziet is verzonnen, om te laten zien hoe Tremolo eruitziet na een paar proeven. Je eigen gegevens zijn veilig en onaangeroerd, en je horloge blijft meten.
 Back to my own data	Terug naar mijn eigen gegevens
@@ -700,7 +700,7 @@ Working at home	Thuiswerken
 Working away from home	Buitenshuis werken
 Day off	Vrije dag
 on days working at home	op thuiswerkdagen
-on days working away from home	op dagen buitenshuis werken
+on days working away from home	op dagen met werk buitenshuis
 on days off	op vrije dagen
 The kind of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	Het soort dag verschilt: {}% van de metingen van {} is {} gedaan, tegen {}% bij {}.
 By kind of day	Per soort dag
@@ -778,8 +778,8 @@ Trial started	Proef gestart
 Length	Duur
 Usable measurements	Bruikbare metingen
 Typical strength °/s	Typische sterkte °/s
-Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	Dagen zijn kalenderdagen; de eerste en laatste dag van een proef zijn meestal onvolledig. De soort dag is wat de patiënt heeft opgegeven.
-Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	Wordt nu gemeten. Heb je je stimulatie veranderd, kies dan Ik heb mijn DBS-instelling veranderd op het beginscherm.
+Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	Dagen zijn kalenderdagen; de eerste en laatste dag van een proef zijn meestal onvolledig. Het soort dag is wat de patiënt heeft opgegeven.
+Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	Wordt nu gemeten. Heb je je stimulatie veranderd, kies dan Ik heb mijn DBS-instelling veranderd op het startscherm.
 This setting cannot be deleted now: it is being measured or is part of a running plan.	Deze instelling kan nu niet worden verwijderd: ze wordt gemeten of hoort bij een lopend plan.
 Delete this setting	Deze instelling verwijderen
 Delete this setting?	Deze instelling verwijderen?
@@ -845,7 +845,7 @@ Continue with task {}	Verder met taak {}
 Start from the first task	Bij de eerste taak beginnen
 Begin	Beginnen
 Task {} of {}	Taak {} van {}
-After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	Nadat je op Opnemen tikt heb je {} seconden om de houding aan te nemen. Eén piep: de opname begint. Twee piepen: klaar.
+After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	Nadat je op Opnemen tikt, heb je {} seconden om de houding aan te nemen. Eén piep: de opname begint. Twee piepen: klaar.
 Record	Opnemen
 Skip this task	Deze taak overslaan
 Get into position: {}	Neem de houding aan: {}
@@ -878,3 +878,9 @@ Which hand do you write with?	Met welke hand schrijf je?
 The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.	De hand die je het meest gebruikt beweegt overdag meer, waardoor tremor moeilijker te meten is. Het rapport vermeldt dit.
  (dominant hand)	 (voorkeurshand)
  (non-dominant hand)	 (niet de voorkeurshand)
+Part of the day	Dagdeel
+Verdict	Oordeel
+too few days to judge	te weinig dagen om te oordelen
+clearly less tremor with {}	duidelijk minder tremor met {}
+no clear difference	geen duidelijk verschil
+Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	Percentage van de tijd met tremor, met het aantal metingen tussen haakjes. Een dagdeel krijgt alleen een oordeel bij minstens {} dagen op beide instellingen.

@@ -17,6 +17,9 @@ import app.tremolo.phone.ui.describeComparison
 import app.tremolo.shared.dsp.MovementContext
 import app.tremolo.shared.i18n.tr
 import app.tremolo.shared.stats.DayKind
+import app.tremolo.shared.stats.DayParts
+import app.tremolo.shared.stats.GroupSummary
+import app.tremolo.shared.stats.Verdict
 import kotlin.math.roundToInt
 import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.protocol.WindowKind
@@ -75,6 +78,7 @@ object ReportExporter {
                         fairness.concerns.forEach { pdf.text("Caution: $it", size = 9f) }
                         fairness.matchedNote?.let { pdf.text(it, size = 9f) }
                     }
+                    dayPartTable(pdf, best.samples, other.samples, best.label, other.label)
                 }
             }
             pdf.heading("How to read this")
@@ -370,6 +374,7 @@ object ReportExporter {
                         fairness.concerns.forEach { pdf.text("Caution: $it", size = 9f) }
                         fairness.matchedNote?.let { pdf.text(it, size = 9f) }
                     }
+                    dayPartTable(pdf, best.samples, other.samples, "A", letters[i + 1])
                 }
             }
 
@@ -407,6 +412,40 @@ object ReportExporter {
             File(exportDir(context), "tremolo-dbs-programming-report.pdf").also { pdf.writeTo(it) }
         }
         share(context, listOf(file), "application/pdf")
+    }
+
+    /**
+     * Time with tremor of two settings per part of the day. Tremor follows the clock, so a
+     * setting measured mostly in the evening looks better over the whole day than it is.
+     */
+    private fun dayPartTable(pdf: PdfBuilder, a: List<Sample>, b: List<Sample>, nameA: String, nameB: String) {
+        val parts = DayParts.compare(a, b, ZoneId.systemDefault())
+        if (parts.all { it.a == null || it.b == null }) return
+        fun cell(group: GroupSummary?) =
+            if (group == null || group.count < 5) "–" else "${Fmt.pct(group.tremorTimePct)} (${group.count})"
+        pdf.space(4f)
+        pdf.text("Time with tremor, by part of the day", size = 9f, bold = true)
+        pdf.table(
+            listOf("Part of the day", nameA, nameB, "Verdict"),
+            parts.map { row ->
+                listOf(
+                    row.part.title, cell(row.a), cell(row.b),
+                    when {
+                        row.tooFewDays -> "too few days to judge"
+                        row.verdict == Verdict.A_BETTER -> "clearly less tremor with $nameA"
+                        row.verdict == Verdict.B_BETTER -> "clearly less tremor with $nameB"
+                        row.verdict == Verdict.NO_CLEAR_DIFFERENCE -> "no clear difference"
+                        else -> "too few measurements"
+                    },
+                )
+            },
+            listOf(2.2f, 1.8f, 1.8f, 2.6f),
+        )
+        pdf.text(
+            "Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least ${DayParts.MIN_DAYS} days on both settings.",
+            size = 9f,
+        )
+        pdf.space(4f)
     }
 
     suspend fun shareCsv(context: Context, report: TrialReport) {
@@ -684,7 +723,8 @@ private class PdfBuilder {
             var count = paint.breakText(rest, true, width, null)
             if (count < rest.length) {
                 val lastSpace = rest.lastIndexOf(' ', count)
-                if (lastSpace > 0) count = lastSpace + 1
+                // Languages written without spaces break wherever the line is full.
+                if (lastSpace > count / 2) count = lastSpace + 1
             }
             lines += rest.substring(0, count).trimEnd()
             rest = rest.substring(count)
