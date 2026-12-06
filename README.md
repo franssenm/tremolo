@@ -17,7 +17,7 @@ free, and available in eleven languages.
 
 ## Screenshots
 
-These show the example data built into the app (Settings → Show an example), not a real person's results.
+The phone pictures show the example data built into the app (Settings → Show an example), not a real person's results.
 
 <p>
   <img src="docs/screenshots/home.png" width="19%" alt="Home screen with a running trial">
@@ -25,6 +25,13 @@ These show the example data built into the app (Settings → Show an example), n
   <img src="docs/screenshots/report.png" width="19%" alt="Report of a finished trial">
   <img src="docs/screenshots/report-by-hour.png" width="19%" alt="Tremor by hour of the day">
   <img src="docs/screenshots/compare.png" width="19%" alt="Comparison of two settings">
+</p>
+
+On the watch: the status with the buttons for logging an event from the wrist, and further down the guided tests.
+
+<p>
+  <img src="docs/screenshots/watch-home.png" width="19%" alt="Watch app: status and the first log button">
+  <img src="docs/screenshots/watch-log.png" width="19%" alt="Watch app: more log buttons and the guided tests">
 </p>
 
 ## Why
