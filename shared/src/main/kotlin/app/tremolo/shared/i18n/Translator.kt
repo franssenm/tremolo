@@ -109,7 +109,7 @@ class Translator(entries: Map<String, String>) {
 /** Loads the dictionaries packaged with the app and picks the one for the current language. */
 object Translations {
     /** Languages the app can show, English first. */
-    val languages = listOf("en", "nl")
+    val languages = listOf("en", "nl", "fr", "de", "es", "it", "pt", "ja", "ko", "zh", "ar")
 
     /** Set once at start-up in debug builds to log texts that still lack a translation. */
     @Volatile

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · 立即记录</string>
+    <string name="widget_description">轻点一下记录震颤情况</string>
+    <string name="widget_bad">震颤严重</string>
+    <string name="widget_good">震颤轻微</string>
+    <string name="widget_side_effect">副作用</string>
+    <string name="widget_rate">评价今天</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · jetzt notieren</string>
+    <string name="widget_description">Ein Tremor-Ereignis mit einem Tippen notieren</string>
+    <string name="widget_bad">Tremor stark</string>
+    <string name="widget_good">Tremor gering</string>
+    <string name="widget_side_effect">Nebenwirkung</string>
+    <string name="widget_rate">Heute bewerten</string>
+</resources>

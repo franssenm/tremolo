@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · 今すぐ記録</string>
+    <string name="widget_description">ワンタップで振戦の出来事を記録</string>
+    <string name="widget_bad">振戦が強い</string>
+    <string name="widget_good">振戦が弱い</string>
+    <string name="widget_side_effect">副作用</string>
+    <string name="widget_rate">今日を評価</string>
+</resources>

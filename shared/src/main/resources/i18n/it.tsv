@@ -1,0 +1,886 @@
+# English<TAB>translation. {} marks a value filled in by the app. \n is a line break.
+Tremor	Tremore
+Posture: dystonic pulling	Postura: trazione distonica
+Your tremor range is set to {}–{} Hz, from {} recordings.	Il suo intervallo del tremore è impostato su {}–{} Hz, in base a {} registrazioni.
+Tremor range not set: it needs at least {} recordings labelled as tremor in which tremor was found ({} so far).	Intervallo del tremore non impostato: servono almeno {} registrazioni etichettate come tremore in cui è stato trovato tremore ({} finora).
+Dystonic posture set from {} recording(s).	Postura distonica impostata in base a {} registrazione/i.
+Dystonic posture not set: record a "{}" sample first.	Postura distonica non impostata: faccia prima una registrazione "{}".
+Tremolo logged: {}	Tremolo ha annotato: {}
+Tremor bad	Tremore: va male
+Tremor good	Tremore: va bene
+Side effect	Effetto collaterale
+Reminders	Promemoria
+How was today?	Com'è andata oggi?
+Rate today's tremor, side effects and mood.	Valuti il tremore, gli effetti collaterali e l'umore di oggi.
+Trial finished	Prova conclusa
+Your tremor report is ready.	Il suo rapporto sul tremore è pronto.
+DBS appointment tomorrow	Appuntamento DBS domani
+Open Tremolo to share the report for your DBS programmer.	Apra Tremolo per condividere il rapporto per il suo specialista DBS.
+Reminder	Promemoria
+Medication	Farmaci
+Time for {}	È ora di: {}
+Tap Done when finished.	Tocchi Fatto quando ha finito.
+Tap Taken once you have taken it.	Tocchi Preso dopo averlo preso.
+Done	Fatto
+Taken	Preso
+Light	Leggero
+about 4 an hour	circa 4 all'ora
+Balanced	Equilibrato
+about 8 an hour	circa 8 all'ora
+Detailed	Dettagliato
+about 15 an hour	circa 15 all'ora
+contacts {}	contatti {}
+Left	Sinistra
+Right	Destra
+Tremolo is not a medical device. Tremor strength is wrist rotation speed in the 3–12 Hz band (degrees per second). Ranges in brackets are 95% confidence intervals. Discuss any change of stimulation with your clinician.	Tremolo non è un dispositivo medico. L'intensità del tremore è la velocità di rotazione del polso nella banda 3–12 Hz (gradi al secondo). Gli intervalli tra parentesi sono intervalli di confidenza al 95%. Discuta con il suo medico ogni modifica della stimolazione.
+Tremolo summary for clinician	Riepilogo Tremolo per il medico
+Generated {}. Settings are listed from least to most time with tremor. All finished trials of a setting are combined.	Generato: {}. Le impostazioni sono elencate dal minore al maggiore tempo con tremore. Tutte le prove concluse di un'impostazione sono riunite.
+Trials / measurements	Prove / misurazioni
+ (too few to rely on)	 (troppo poche per essere affidabili)
+Patient's own ratings, 0-10 (average)	Valutazioni del paziente, 0-10 (media)
+Best setting against each other one	Impostazione migliore rispetto a ciascuna delle altre
+time with tremor	tempo con tremore
+ percentage points	 punti percentuali
+How to read this	Come leggere questi dati
+Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	Le misurazioni sono registrazioni al polso di 20 secondi, effettuate da uno smartwatch in momenti casuali che il paziente non poteva prevedere, più volte per ogni ora di veglia. Le registrazioni fatte durante il cammino, durante movimenti ampi o nel sonno sono escluse. Il metodo non è stato validato clinicamente.
+Tremolo report for DBS programming	Rapporto Tremolo per la programmazione della DBS
+Generated {}. Data collected by the patient with a smartwatch and phone. Tremolo is not a medical device and the method has not been clinically validated; see "Method and limits" at the end.	Generato: {}. Dati raccolti dal paziente con uno smartwatch e un telefono. Tremolo non è un dispositivo medico e il metodo non è stato validato clinicamente; vedere "Metodo e limiti" alla fine.
+Watch worn on	Orologio portato al
+{} wrist	polso {}
+Watch	Orologio
+, {} Hz gyroscope	, giroscopio a {} Hz
+, no off-wrist sensor	, senza sensore che rileva se l'orologio è al polso
+Period covered	Periodo coperto
+Tremor band	Banda del tremore
+{}–{} Hz (calibrated to this patient)	{}–{} Hz (calibrata su questo paziente)
+3–12 Hz (not personally calibrated)	3–12 Hz (non calibrata su questo paziente)
+Smallest tremor counted	Tremore minimo conteggiato
+{} °/s RMS wrist rotation	{} °/s RMS di rotazione del polso
+Analysis version	Versione dell'analisi
+1. Settings tested	1. Impostazioni testate
+Listed from least to most time with tremor. Letters are used in the tables below.	Elencate dal minore al maggiore tempo con tremore. Le lettere sono usate nelle tabelle qui sotto.
+Side	Lato
+Amplitude (mA)	Ampiezza (mA)
+Pulse width (µs)	Durata dell'impulso (µs)
+Frequency (Hz)	Frequenza (Hz)
+Contacts	Contatti
+No stimulation parameters were entered for this setting.	Per questa impostazione non sono stati inseriti parametri di stimolazione.
+Patient's note: {}	Nota del paziente: {}
+Patient's photo of the programmer screen:	Foto dello schermo del programmatore scattata dal paziente:
+Data quality {} for the trial of {}: {}	Qualità dei dati {} per la prova del {}: {}
+Tested: {}	Testata: {}
+, {} wrist	, polso {}
+2. Tremor from hidden wrist measurements	2. Tremore dalle misurazioni nascoste al polso
+Time with tremor (95% CI)	Tempo con tremore (IC 95%)
+Typical strength °/s (95% CI)	Intensità tipica °/s (IC 95%)
+Top 10% above °/s	10% più alto sopra °/s
+Frequency Hz	Frequenza Hz
+* Fewer than {} measurements: too few to rely on.	* Meno di {} misurazioni: troppo poche per essere affidabili.
+3. Time with tremor by situation and time of day	3. Tempo con tremore per situazione e momento della giornata
+At rest	A riposo
+Hand in use	Mano in uso
+Percent of time with tremor, with the number of measurements in brackets. A dash means fewer than five.	Percentuale del tempo con tremore, con il numero di misurazioni tra parentesi. Un trattino indica meno di cinque.
+4. Tolerability and the patient's own view	4. Tollerabilità e giudizio del paziente
+Days rated	Giorni valutati
+Tremor 0–10	Tremore 0–10
+Side effects 0–10	Effetti collaterali 0–10
+Mood 0–10	Umore 0–10
+Side effects logged	Effetti collaterali annotati
+"Tremor bad" logged	"Tremore: va male" annotato
+Ratings: 0 = none (for mood: very good), 10 = worst.	Valutazioni: 0 = nessuno (per l'umore: molto buono), 10 = il peggiore.
+{}. {}, in the patient's words:	{}. {}, con le parole del paziente:
+{}. Function tests	{}. Test funzionali
+Rest test °/s	Test a riposo °/s
+Posture test °/s	Test posturale °/s
+Taps in 15 s	Tocchi in 15 s
+Spiral wobble %	Tremolio spirale %
+Voice wavering %	Fluttuazione voce %
+Averages, with the number of tests in brackets. Rest and posture tests are 30-second watch recordings the patient started knowingly (tremor-band wrist rotation). The others are done on the phone: alternate tapping of two targets, tracing a spiral (fast deviation from the line as % of its radius), syllable repetition rate, and 2–12 Hz loudness modulation of a held vowel.	Medie, con il numero di test tra parentesi. I test a riposo e posturali sono registrazioni dell'orologio di 30 secondi avviate consapevolmente dal paziente (rotazione del polso nella banda del tremore). Gli altri si svolgono sul telefono: tocco alternato di due bersagli, tracciamento di una spirale (deviazione rapida dalla linea in % del raggio), velocità di ripetizione delle sillabe e modulazione del volume a 2–12 Hz di una vocale tenuta.
+{}. Walking	{}. Cammino
+Measurements while walking	Misurazioni durante il cammino
+Pace (steps/min)	Cadenza (passi/min)
+Arm swing °/s	Oscillazione del braccio °/s
+Medians, for the arm wearing the watch. Reduced arm swing or slower pace can accompany some settings.	Mediane, per il braccio che porta l'orologio. Una minore oscillazione del braccio o una cadenza più lenta possono accompagnare alcune impostazioni.
+{}. Statistical comparison with setting A	{}. Confronto statistico con l'impostazione A
+Method and limits	Metodo e limiti
+Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resampled to 50 Hz, on the arm stated above. Watch models differ in sensor noise, so compare settings measured with the same watch.	Sensore: smartwatch Wear OS al polso, giroscopio e accelerometro a 3 assi, ricampionati a 50 Hz, sul braccio indicato sopra. I modelli di orologio differiscono nel rumore dei sensori; confrontare quindi impostazioni misurate con lo stesso orologio.
+Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	Campionamento: registrazioni di 20 secondi a intervalli casuali di circa 8–22 minuti durante le ore di veglia del paziente. Il paziente non può sapere quando avviene una registrazione e non vede risultati finché una prova (o un intero piano con più impostazioni) non è terminata.
+Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope signal. Strength is RMS angular velocity in that band. Rhythms explained by walking, harmonics of slower movement, impacts or broadband movement are rejected.	Tremore: un ritmo prolungato (3 s o più) e a banda stretta nella banda del tremore del segnale del giroscopio. L'intensità è la velocità angolare RMS in quella banda. I ritmi spiegati dal cammino, da armoniche di movimenti più lenti, da urti o da movimenti a banda larga vengono scartati.
+Excluded: recordings while walking or during large movement, and moments when the watch was off the wrist or charging.	Escluse: le registrazioni durante il cammino o durante movimenti ampi, e i momenti in cui l'orologio non era al polso o era in carica.
+Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	Sonno: le registrazioni durante il sonno sono escluse, perché il tremore cessa nel sonno e altrimenti diluirebbero il risultato. Il sonno è ricavato dal monitoraggio del sonno dell'orologio, se il paziente lo ha collegato; altrimenti da tre o più registrazioni consecutive senza alcun movimento del braccio, su un arco di almeno 45 minuti.
+Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in time are not independent, so true uncertainty is somewhat larger.	Incertezza: intervalli di confidenza al 95% tramite bootstrap sulle registrazioni. Le registrazioni vicine nel tempo non sono indipendenti, quindi l'incertezza reale è un po' maggiore.
+Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	Limiti: viene misurato un solo braccio; il tremore distonico irregolare (a scatti) può essere sottostimato; le soglie sono stime tecniche, non validate clinicamente; le impostazioni non sono state necessariamente testate in ordine casuale o nelle stesse condizioni quotidiane, a meno che il paziente non abbia usato un piano; è possibile un effetto di trascinamento tra impostazioni.
+Share report	Condividi rapporto
+Tremolo trial report	Rapporto di prova Tremolo
+Few measurements were collected, so these numbers are uncertain.	Sono state raccolte poche misurazioni, quindi questi numeri sono incerti.
+Results	Risultati
+Measurements	Misurazioni
+Data quality: {}	Qualità dei dati: {}
+By situation	Per situazione
+{} ({} checks)	{} ({} misurazioni)
+{} of time, {} °/s	{} del tempo, {} °/s
+Time with tremor by hour of day	Tempo con tremore per ora del giorno
+Time with tremor by day	Tempo con tremore per giorno
+Guided tests	Test guidati
+not analysable	non analizzabile
+{} °/s at {} Hz, {} of time	{} °/s a {} Hz, {} del tempo
+Hand tests on the phone	Test della mano sul telefono
+Daily ratings (0 = none, 10 = worst)	Valutazioni giornaliere (0 = nessuno, 10 = il peggiore)
+tremor {}, side effects {}, mood {}{}	tremore {}, effetti collaterali {}, umore {}{}
+Logged events	Eventi annotati
+whole trial {}{}	intera prova {}{}
+Pale bars rest on fewer than {} measurements.	Le barre chiare si basano su meno di {} misurazioni.
+A dot means nothing was measured.	Un punto indica che non è stato misurato nulla.
+Hidden checks used	Misurazioni nascoste utilizzate
+Left out: asleep	Escluse: nel sonno
+Left out: walking	Escluse: cammino
+Left out: other large movement	Escluse: altro movimento ampio
+Skipped: watch off the wrist	Saltate: orologio non al polso
+Skipped: watch charging	Saltate: orologio in carica
+Could not be analysed	Non analizzabili
+Only {} usable measurements; at least {} are needed to compare settings.	Solo {} misurazioni utilizzabili; ne servono almeno {} per confrontare le impostazioni.
+The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	Misurazioni effettuate dall'orologio: solo {} di quelle previste. Gli orologi rimandano le attività in background per risparmiare energia; una batteria quasi scarica o un orologio fuori dalla portata del telefono peggiorano la situazione. Una prova più lunga compensa.
+{} of the checks were skipped because the watch was off the wrist or charging.	Misurazioni saltate perché l'orologio non era al polso o era in carica: {}.
+{} of the waking measurements found the arm completely motionless. Either the arm was resting very often, or the watch was lying somewhere instead of being worn; these count as "no tremor".	Misurazioni in veglia in cui il braccio era del tutto immobile: {}. O il braccio era molto spesso a riposo, oppure l'orologio era appoggiato da qualche parte invece di essere indossato; queste contano come "nessun tremore".
+Covers less than two days, so day-to-day variation is not captured.	Copre meno di due giorni, quindi le variazioni da un giorno all'altro non sono rilevate.
+Good	Buona
+Fair	Discreta
+Thin	Scarsa
+Hours the watch was set to measure	Ore in cui l'orologio poteva misurare
+Checks planned / made	Misurazioni previste / effettuate
+Checks per hour	Misurazioni all'ora
+Days with measurements	Giorni con misurazioni
+Fewest usable on one day	Minimo di utilizzabili in un giorno
+Hours of the day covered	Ore del giorno coperte
+Awake with the arm completely motionless	In veglia con il braccio del tutto immobile
+Measured while asleep (left out)	Misurate nel sonno (escluse)
+{}, tremor {}	{}, tremore {}
+ of the time	 del tempo
+Time with tremor	Tempo con tremore
+Checks that found tremor	Misurazioni con tremore
+Typical tremor strength	Intensità tipica del tremore
+Strongest 10% of checks above	10% più forte delle misurazioni sopra
+Tremor frequency	Frequenza del tremore
+At rest in dystonic posture (experimental)	A riposo in postura distonica (sperimentale)
+Irregular movement at rest (experimental)	Movimento irregolare a riposo (sperimentale)
+Walking pace ({} checks)	Cadenza del cammino ({} misurazioni)
+{} steps/min	{} passi/min
+Arm swing while walking	Oscillazione del braccio durante il cammino
+Setting {}	Impostazione {}
+Unknown setting	Impostazione sconosciuta
+tremor {}, side effects {}, mood {} ({} days)	tremore {}, effetti collaterali {}, umore {} ({} giorni)
+ ({} wrist)	 (polso {})
+Medication taken	Farmaco preso
+{} h {} min	{} h {} min
+Rest test	Test a riposo
+Posture test	Test posturale
+Hidden check	Misurazione nascosta
+Debug capture	Registrazione tecnica
+Arm at rest	Braccio a riposo
+Arm in use	Braccio in uso
+Large movement	Movimento ampio
+Walking	Cammino
+No measurements to show yet.	Ancora nessuna misurazione da mostrare.
+Bar chart. {}	Grafico a barre. {}
+Tap a bar to read it.{}	Tocchi una barra per leggerla.{}
+ The line marks the {}: {}.	 La linea indica {}: {}.
+ Pale bars rest on fewer than {} measurements.	 Le barre chiare si basano su meno di {} misurazioni.
+ A dot means nothing was measured.	 Un punto indica che non è stato misurato nulla.
+{}: nothing was measured.	{}: non è stato misurato nulla.
+Hide the numbers	Nascondi i numeri
+Show the numbers	Mostra i numeri
+not measured	non misurato
+Back	Indietro
+Still, no tremor	Fermo, nessun tremore
+Tremor, hand resting	Tremore, mano a riposo
+Tremor, arms held out	Tremore, braccia tese
+Tremor while using hand	Tremore usando la mano
+Typing, no tremor	Digitare, nessun tremore
+Handshake or waving	Stretta di mano o saluto
+Eating or drinking, no tremor	Mangiare o bere, nessun tremore
+Brushing teeth	Lavarsi i denti
+Posture: relaxed	Postura: rilassata
+Calibrate	Calibra
+Every tremor is different. Here you show the watch what your tremor looks like, and what your everyday movements look like, so it can tell them apart. A few minutes here makes every later result more trustworthy.	Ogni tremore è diverso. Qui mostra all'orologio com'è il suo tremore e come sono i suoi movimenti quotidiani, così che possa distinguerli. Pochi minuti qui rendono più affidabile ogni risultato successivo.
+Best done before a trial rather than during one: these recordings show you results straight away, and changing the calibration re-scores measurements already taken.	Meglio farlo prima di una prova che durante: queste registrazioni mostrano subito i risultati, e cambiare la calibrazione fa rivalutare le misurazioni già effettuate.
+Your watch	Il suo orologio
+  ·  {} readings a second	  ·  {} letture al secondo
+This watch has everything Tremolo needs.	Questo orologio ha tutto ciò che serve a Tremolo.
+Teach and check the analysis	Addestrare e verificare l'analisi
+Pick what you are about to do, tap Record, then do exactly that for 20 seconds. Each recording is scored against what the analysis decided.	Scelga che cosa sta per fare, tocchi Registra, poi faccia esattamente quello per 20 secondi. Ogni registrazione viene confrontata con ciò che l'analisi ha deciso.
+Recording "{}" for 20 seconds…	Registrazione di "{}" per 20 secondi…
+Watch not reachable.	Orologio non raggiungibile.
+Record labelled sample	Registra campione etichettato
+Personal calibration	Calibrazione personale
+Learns your own tremor frequency from the recordings labelled as tremor, and your dystonic wrist posture from a posture recording. Everything stored is then re-analysed.	Apprende la sua frequenza del tremore dalle registrazioni etichettate come tremore, e la sua postura distonica del polso da una registrazione della postura. Poi tutto ciò che è memorizzato viene analizzato di nuovo.
+Tremor range now: {}–{} Hz	Intervallo del tremore attuale: {}–{} Hz
+Tremor range now: not calibrated (any 3–12 Hz rhythm can count)	Intervallo del tremore attuale: non calibrato (può contare qualsiasi ritmo di 3–12 Hz)
+Dystonic posture: set	Postura distonica: impostata
+Dystonic posture: not set	Postura distonica: non impostata
+Calibration cleared.	Calibrazione cancellata.
+Clear	Cancella
+Sensitivity	Sensibilità
+How faint a tremor still counts. If your labelled "no tremor" recordings are scored as tremor, lower it; if a tremor you can feel is missed, raise it.	Quanto debole può essere un tremore per contare ancora. Se le sue registrazioni etichettate "nessun tremore" vengono valutate come tremore, la abbassi; se un tremore che lei avverte non viene rilevato, la alzi.
+Only strong	Solo forte
+Normal	Normale
+Also faint	Anche debole
+Re-scoring…	Rivalutazione…
+Sensitivity set to "{}". Everything stored was re-scored.	Sensibilità impostata su "{}". Tutto ciò che è memorizzato è stato rivalutato.
+Other tools	Altri strumenti
+A trial is already running.	C'è già una prova in corso.
+Debug trial	Prova tecnica
+Started a 10-minute trial with a capture about every minute.	Avviata una prova di 10 minuti con una registrazione circa ogni minuto.
+10-min fast trial	Prova rapida di 10 min
+Checked the watch for pending data.	Verificata la presenza di dati in attesa sull'orologio.
+Fetch pending data	Recupera dati in attesa
+Latest recording: strength by frequency (1–20 Hz)	Ultima registrazione: intensità per frequenza (1–20 Hz)
+Recent recordings	Registrazioni recenti
+Nothing received yet.	Non è stato ancora ricevuto nulla.
+Timeline letters, one per second: T tremor-like, Q quiet, W walking, H harmonic of a slow rhythm, S tail of slow movement, B broadband jitter, I impact.	Lettere della sequenza, una al secondo: T simile a tremore, Q quiete, W cammino, H armonica di un ritmo lento, S coda di un movimento lento, B vibrazione a banda larga, I urto.
+No labelled recordings yet.	Ancora nessuna registrazione etichettata.
+Agreement: {} of {} recordings	Concordanza: {} registrazioni su {}
+{} of {} right	{} su {} corrette
+Disagreements	Discordanze
+{}: analysis said {}	{}: l'analisi ha indicato {}
+no tremor	nessun tremore
+Discard	Scarta
+Not analysable	Non analizzabile
+{}  ·  tremor {}	{}  ·  tremore {}
+No capture to show yet.	Ancora nessuna registrazione da mostrare.
+Shaded area is the 3–12 Hz tremor band. Peak at {} Hz.	L'area ombreggiata è la banda del tremore di 3–12 Hz. Picco a {} Hz.
+What Tremolo does	Che cosa fa Tremolo
+It measures the tremor in your arm with your watch while one DBS setting is active, so you and your clinician can see which setting really works best.	Misura il tremore del suo braccio con l'orologio mentre è attiva una sola impostazione DBS, così lei e il suo medico potete vedere quale impostazione funziona davvero meglio.
+The watch measures for 20 seconds at moments you cannot predict. Knowing you are being measured changes a tremor, so not knowing gives a truer picture.	L'orologio misura per 20 secondi in momenti che non può prevedere. Sapere di essere misurati cambia il tremore; non saperlo dà quindi un quadro più fedele.
+Before your first trial	Prima della sua prima prova
+Wear the watch on the arm with the tremor, snug enough that it does not slide.	Porti l'orologio sul braccio con il tremore, abbastanza stretto da non scivolare.
+Open Calibrate and make a few recordings of your tremor, and a few of everyday things without tremor such as eating or typing. Then tap Calibrate. This teaches the app what your tremor looks like.	Apra Calibra e faccia alcune registrazioni del suo tremore, e alcune di attività quotidiane senza tremore, come mangiare o digitare. Poi tocchi Calibra. Così l'app impara com'è il suo tremore.
+Add each DBS setting you want to test. A photo of the programmer screen is enough.	Aggiunga ogni impostazione DBS che vuole testare. Basta una foto dello schermo del programmatore.
+Testing one setting	Testare un'impostazione
+Switch your DBS to the setting, then start a trial. A week is a good length; a day is too short to trust.	Passi la DBS all'impostazione, poi avvii una prova. Una settimana è una buona durata; un giorno è troppo poco per fidarsi.
+If you only just switched, choose a settling-in time so the old setting can fade first.	Se ha appena cambiato, scelga un tempo di adattamento, così che l'effetto della vecchia impostazione possa prima svanire.
+While the trial runs you see no results. That is on purpose. Wear the watch as much as you can and charge it at a regular time.	Mentre la prova è in corso non vede risultati. È voluto. Porti l'orologio il più possibile e lo ricarichi a un orario fisso.
+Log what you notice: side effects, bad moments, medication. Rate each day in the evening.	Annoti ciò che nota: effetti collaterali, momenti difficili, farmaci. Valuti ogni giornata la sera.
+Comparing settings	Confrontare le impostazioni
+When trials of two settings are finished, Compare shows them side by side and says whether the difference is larger than chance.	Quando le prove di due impostazioni sono concluse, Confronta le mostra una accanto all'altra e dice se la differenza è maggiore di quanto ci si aspetterebbe dal caso.
+Better still, use a plan: it tests each setting more than once in a random order, which separates a real difference from a good or bad week.	Meglio ancora, usi un piano: testa ogni impostazione più di una volta in ordine casuale, e questo distingue una differenza reale da una settimana buona o cattiva.
+At your appointment	Al suo appuntamento
+From Compare, share the report for your DBS programmer. It lists each setting with its parameters, tremor, side effects and test results.	Da Confronta, condivida il rapporto per il suo specialista DBS. Elenca ogni impostazione con i suoi parametri, il tremore, gli effetti collaterali e i risultati dei test.
+Only change your stimulation in the ways your clinician has allowed.	Modifichi la stimolazione solo nei modi consentiti dal suo medico.
+Your data	I suoi dati
+Everything stays on your phone and watch. Nothing is sent anywhere unless you share a report or save a backup yourself.	Tutto resta sul suo telefono e sul suo orologio. Nulla viene inviato altrove, a meno che non sia lei a condividere un rapporto o a salvare un backup.
+Save a backup from Settings now and then, and before changing phones.	Salvi un backup da Impostazioni di tanto in tanto, e prima di cambiare telefono.
+How Tremolo works	Come funziona Tremolo
+Got it	Ho capito
+Finger tapping	Tocchi con il dito
+Spiral drawing	Disegno della spirale
+Hand and speech tests	Test della mano e della parola
+Short tests of hand control and speech. Settings can trade tremor against control, speed and clear speech, and these put a number on that. Do the hand tests with the hand that has the tremor. Tests done during a trial appear in its report.	Brevi test del controllo della mano e della parola. Le impostazioni possono ridurre il tremore a scapito del controllo, della velocità e della chiarezza della parola; questi test lo esprimono con un numero. Faccia i test della mano con la mano che ha il tremore. I test fatti durante una prova compaiono nel relativo rapporto.
+Finger tapping (15 seconds)	Tocchi con il dito (15 secondi)
+Draw a spiral	Disegni una spirale
+Speech test	Test della parola
+% wobble	% tremolio
+ per s	 al s
+% wavering	% fluttuazione
+{} over time	{} nel tempo
+Recent results	Risultati recenti
+{} taps in 15 s, rhythm variation {}%	{} tocchi in 15 s, variazione del ritmo {}%
+Finish	Fine
+With one finger of the hand that has the tremor, tap the two buttons in turn, as fast and evenly as you can. The clock starts on your first tap.	Con un dito della mano che ha il tremore, tocchi i due pulsanti a turno, il più velocemente e regolarmente possibile. Il tempo parte al primo tocco.
+15 seconds	15 secondi
+{} s left   ·   {} taps	Ancora {} s   ·   {} tocchi
+Tap	Tocchi
+With a finger of the hand that has the tremor, trace the spiral from the centre outwards in one go, without resting your hand on the phone.	Con un dito della mano che ha il tremore, segua la spirale dal centro verso l'esterno in un solo gesto, senza appoggiare la mano sul telefono.
+That was too short to score. Trace at least two full turns.	Troppo breve per essere valutato. Segua almeno due giri completi.
+wobble {}%, off the line {}%, {} s	tremolio {}%, fuori dalla linea {}%, {} s
+Wobble is the shaky part of the line; lower is steadier.	Il tremolio è la parte tremolante della linea; più basso significa più stabile.
+Setting	Impostazione
+Settings	Impostazioni
+No trial running	Nessuna prova in corso
+Switch your DBS to the setting you want to test, then start a trial. The watch measures your tremor at moments you cannot predict.	Passi la DBS all'impostazione che vuole testare, poi avvii una prova. L'orologio misura il suo tremore in momenti che non può prevedere.
+Start a trial	Avvia una prova
+Plan several settings	Pianifica più impostazioni
+DBS appointment today	Appuntamento DBS oggi
+DBS appointment in {} days	Appuntamento DBS tra {} giorni
+Reports to share	Rapporti da condividere
+Remove appointment	Rimuovi appuntamento
+Log event	Annota evento
+Rate today	Valuta oggi
+Medications	Farmaci
+Tests	Test
+Timeline	Cronologia
+Compare	Confronta
+Finished trials	Prove concluse
+Locked until the plan is finished	Non disponibile fino al termine del piano
+View report	Vedi rapporto
+No measurements have arrived from the watch for a while. Check that it is on your wrist, charged, and near the phone.	Da un po' di tempo non arrivano misurazioni dall'orologio. Controlli che sia al polso, carico e vicino al telefono.
+The watch has been off your wrist for much of the last day. The more you wear it, the more reliable the result.	Nell'ultimo giorno l'orologio non è stato al polso per gran parte del tempo. Più lo porta, più il risultato è affidabile.
+{}\n\nThe watch buzzes once when recording starts (in about 5 seconds) and twice when it ends, 30 seconds later.	{}\n\nL'orologio vibra una volta quando la registrazione inizia (tra circa 5 secondi) e due volte quando finisce, 30 secondi dopo.
+The watch is not reachable right now. Check that it is on and nearby.	L'orologio non è raggiungibile in questo momento. Controlli che sia acceso e vicino.
+Trial running	Prova in corso
+Settling in	Adattamento
+measuring starts in {}	la misurazione inizia tra {}
+Time left	Tempo rimanente
+Ends	Termina
+Connected	Connesso
+Not reachable	Non raggiungibile
+Checking…	Verifica…
+Results stay hidden until the trial ends, so they cannot influence you.	I risultati restano nascosti fino al termine della prova, così non possono influenzarla.
+Sit down and rest your hand in your lap.	Si sieda e appoggi la mano in grembo.
+Hold both arms straight out in front of you.	Tenga entrambe le braccia tese davanti a sé.
+End trial early	Termina la prova in anticipo
+End this trial now?	Terminare ora questa prova?
+Monitoring stops and the report is made from what was collected so far.	Il monitoraggio si ferma e il rapporto viene creato con quanto raccolto finora.
+End trial	Termina prova
+Keep running	Continua
+Guided test	Test guidato
+OK	OK
+Today: {}	Oggi: {}
+Your own impression of today. It is kept next to the watch measurements in the report.	La sua impressione di oggi. Nel rapporto viene riportata accanto alle misurazioni dell'orologio.
+Side effects	Effetti collaterali
+Mood	Umore
+very good	molto buono
+very bad	molto cattivo
+Note (optional)	Nota (facoltativa)
+Save	Salva
+Switched program	Cambio programma
+Caffeine	Caffeina
+Alcohol	Alcol
+Stress	Stress
+Exercise	Attività fisica
+Poor sleep	Dormito male
+Other	Altro
+ON	ON
+OFF	OFF
+Dyskinesia	Discinesia
+Freezing	Freezing
+Event log	Diario degli eventi
+Note things that can change your tremor. They are listed in the trial report.	Annoti ciò che può modificare il suo tremore. Viene elencato nel rapporto di prova.
+Speak the note instead of typing	Detti la nota invece di scriverla
+Log it now	Annota ora
+Recent	Recenti
+Delete	Elimina
+Backup saved.	Backup salvato.
+The backup could not be saved.	Non è stato possibile salvare il backup.
+That file is not a Tremolo backup. Nothing was changed.	Quel file non è un backup di Tremolo. Non è stato modificato nulla.
+Welcome to Tremolo	Le diamo il benvenuto in Tremolo
+Tremolo measures your tremor with your watch while you test a DBS setting, at moments you cannot predict, and reports the result when the trial ends.	Tremolo misura il suo tremore con l'orologio mentre lei testa un'impostazione DBS, in momenti che non può prevedere, e mostra il risultato al termine della prova.
+What is your DBS for?	Per che cosa ha la DBS?
+Dystonia	Distonia
+Parkinson's	Parkinson
+Essential tremor	Tremore essenziale
+Dystonia can take days to respond to a new setting, so trials default to a week with a day of settling-in first. You can change both for every trial.	La distonia può impiegare giorni a rispondere a una nuova impostazione; per questo le prove durano di norma una settimana, con prima un giorno di adattamento. Può modificare entrambi per ogni prova.
+Used only to suggest how long a trial and its settling-in time should be. You can change both for every trial.	Serve solo a suggerire quanto devono durare una prova e il suo tempo di adattamento. Può modificare entrambi per ogni prova.
+Which wrist wears the watch?	A quale polso porta l'orologio?
+Wear it on the arm with the tremor.	Lo porti sul braccio con il tremore.
+Waking hours	Ore di veglia
+The watch only measures between these times.	L'orologio misura solo tra questi orari.
+Wake up	Sveglia
+Go to bed	A letto
+Measure at night too (uses more watch battery)	Misurare anche di notte (consuma più batteria dell'orologio)
+How often to measure	Quanto spesso misurare
+{}: {}, each 20 seconds long, at moments you cannot predict. More checks give firmer results in fewer days but use more watch battery. To protect the battery the watch halves the pace below 30% charge and quarters it below 15%. A trial that is already running keeps the pace it started with.	{}: {}, di 20 secondi ciascuna, in momenti che non può prevedere. Più misurazioni danno risultati più solidi in meno giorni, ma consumano più batteria dell'orologio. Per proteggere la batteria, l'orologio dimezza il ritmo sotto il 30% di carica e lo riduce a un quarto sotto il 15%. Una prova già in corso mantiene il ritmo con cui è iniziata.
+Everyday monitoring	Monitoraggio quotidiano
+Also measure on days without a trial, to build your tremor timeline	Misurare anche nei giorni senza prova, per costruire la cronologia del tremore
+During a trial the timeline is hidden, so it cannot influence you.	Durante una prova la cronologia è nascosta, così non può influenzarla.
+End-of-day rating reminder	Promemoria per la valutazione di fine giornata
+Remind me at	Promemoria alle
+Changes to waking hours apply to the next trial you start.	Le modifiche alle ore di veglia valgono per la prossima prova che avvia.
+Backup	Backup
+Save everything (trials, measurements, log, settings) to one file, for example before changing phones.	Salvi tutto (prove, misurazioni, diario, impostazioni) in un unico file, per esempio prima di cambiare telefono.
+Save a backup file	Salva un file di backup
+Restore from a backup file	Ripristina da un file di backup
+Replace everything with the backup?	Sostituire tutto con il backup?
+All data now in the app is replaced by what is in the backup file. This cannot be undone.	Tutti i dati ora presenti nell'app vengono sostituiti da quelli del file di backup. L'operazione non può essere annullata.
+Choose backup file	Scegli file di backup
+Cancel	Annulla
+Only change programs or settings within what your clinician has allowed. All data stays on this phone unless you export a report.	Cambi programma o impostazione solo entro quanto consentito dal suo medico. Tutti i dati restano su questo telefono, a meno che lei non esporti un rapporto.
+Get started	Inizia
+Medications and reminders	Farmaci e promemoria
+Taken doses are added to your event log and shown in trial reports. Reminders also appear on your watch, where you can tap Taken.	Le dosi prese vengono aggiunte al suo diario degli eventi e mostrate nei rapporti di prova. I promemoria compaiono anche sull'orologio, dove può toccare Preso.
+No set times	Nessun orario fisso
+Reminders at {}	Promemoria alle ore {}
+Taken at {}	Da prendere alle ore {}
+ (reminders off)	 (promemoria disattivati)
+Logged {} at {}	{} annotato alle ore {}
+Done now	Fatto ora
+Taken now	Preso ora
+Edit	Modifica
+Add a medication or reminder	Aggiungi un farmaco o un promemoria
+Add medication	Aggiungi farmaco
+Edit medication	Modifica farmaco
+Name	Nome
+Dose, e.g. 100 mg (optional)	Dose, ad es. 100 mg (facoltativa)
+This is not a medication (e.g. recharge my DBS)	Non è un farmaco (ad es. ricaricare la mia DBS)
+Times of day	Orari
+Dose {}	Dose {}
+Remove	Rimuovi
+Add a time	Aggiungi un orario
+Remind me at these times	Promemoria a questi orari
+Reminders can arrive a few minutes late when the phone is idle.	I promemoria possono arrivare con qualche minuto di ritardo quando il telefono è inattivo.
+Delete this medication	Elimina questo farmaco
+Tremor timeline	Cronologia del tremore
+{} days	{} giorni
+A trial or plan is running, so everything since {} stays hidden until it ends.	È in corso una prova o un piano, quindi tutto ciò che è successivo a {} resta nascosto fino al termine.
+No measurements in this period yet. They come from trials, and from everyday monitoring if you switch it on in Settings.	Ancora nessuna misurazione in questo periodo. Provengono dalle prove, e dal monitoraggio quotidiano se lo attiva in Impostazioni.
+Measurements used	Misurazioni utilizzate
+whole period	intero periodo
+Tremor strength by day	Intensità del tremore per giorno
+Typical day: time with tremor by hour	Giorno tipico: tempo con tremore per ora
+Sleep the night before	Sonno della notte precedente
+After nights shorter than {} h ({} nights)	Dopo notti più brevi di {} h ({} notti)
+{} of time with tremor	{} del tempo con tremore
+After longer nights ({} nights)	Dopo notti più lunghe ({} notti)
+Time with tremor by hours since a medication dose	Tempo con tremore per ore trascorse da una dose di farmaco
+{} after a dose	{} dopo una dose
+Patterns in your log	Andamenti nel suo diario
+In the 2 hours after "{}" ({} times)	Nelle 2 ore dopo "{}" ({} volte)
+{} of time with tremor, against {} otherwise	{} del tempo con tremore, contro {} negli altri momenti
+These are coincidences in your own data, not proof of cause. They need at least three logged events and eight measurements on each side to show up.	Sono coincidenze nei suoi dati, non la prova di una causa. Per comparire richiedono almeno tre eventi annotati e otto misurazioni per ciascun lato.
+Days with few measurements are unreliable; a day with a dot had none. Measurements taken while walking or in large movement are left out.	I giorni con poche misurazioni sono poco affidabili; un giorno con un punto non ne ha avute. Le misurazioni fatte durante il cammino o durante movimenti ampi sono escluse.
+Pick at least two settings above and enter how many days are left.	Scelga almeno due impostazioni qui sopra e inserisca quanti giorni restano.
+There is too little time to test {} settings with {} h of settling-in each. Choose fewer settings or a shorter settling-in time.	C'è troppo poco tempo per testare {} impostazioni con {} h di adattamento ciascuna. Scelga meno impostazioni o un tempo di adattamento più breve.
+With more time each setting could be tested twice, which is more reliable. 	Con più tempo ogni impostazione potrebbe essere testata due volte, il che è più affidabile. 
+You will get a reminder the evening before.	Riceverà un promemoria la sera prima.
+A plan tests each setting more than once, in a random order. Repeating is what separates a real difference from a good or bad week. Results stay locked until the whole plan is finished.	Un piano testa ogni impostazione più di una volta, in ordine casuale. È la ripetizione a distinguere una differenza reale da una settimana buona o cattiva. I risultati restano non disponibili fino al termine dell'intero piano.
+1. Settings to compare (pick at least two)	1. Impostazioni da confrontare (ne scelga almeno due)
+Add a setting	Aggiungi un'impostazione
+2. How many times each?	2. Quante volte ciascuna?
+Once	Una volta
+{} times	{} volte
+3. Length of each block	3. Durata di ogni blocco
+Hours	Ore
+Days	Giorni
+4. Settling-in time after each switch	4. Tempo di adattamento dopo ogni cambio
+Nothing is measured during this time, so the previous setting's effect can fade. Ask your clinician how long your settings take to settle.	In questo tempo non viene misurato nulla, così l'effetto dell'impostazione precedente può svanire. Chieda al suo medico quanto tempo richiedono le sue impostazioni per stabilizzarsi.
+None	Nessuno
+Fit to an appointment (optional)	Adeguare a un appuntamento (facoltativo)
+If you see your DBS programmer soon, enter the days until then and the plan is sized to finish in time, with the report ready to share.	Se vede presto il suo specialista DBS, inserisca i giorni che mancano: il piano viene dimensionato per finire in tempo, con il rapporto pronto da condividere.
+Days left	Giorni rimasti
+Fit the plan	Adegua il piano
+5. Blinding	5. Mascheramento
+A helper switches the settings, and the app hides their names from me	Un aiutante cambia le impostazioni e l'app me ne nasconde i nomi
+{} blocks, about {}	{} blocchi, circa {}
+ in total.	 in totale.
+Create plan	Crea piano
+the next setting	l'impostazione successiva
+Plan in progress	Piano in corso
+Block {} of {} is running	Blocco {} di {} in corso
+{} of {} blocks done	{} blocchi su {} completati
+Ask your helper to switch your DBS to the next setting, without telling you which.	Chieda al suo aiutante di passare la DBS all'impostazione successiva, senza dirle quale.
+Helper: show the next setting	Aiutante: mostra l'impostazione successiva
+Next: switch your DBS to	Ora: passi la DBS a
+Switched: start the next block	Cambiata: avvia il blocco successivo
+Results stay locked until the plan is finished.	I risultati restano non disponibili fino al termine del piano.
+Stop this plan	Interrompi questo piano
+For the helper only	Solo per l'aiutante
+Switch the DBS to:\n\n{}\n\nDo not say which one it is, then close this.	Passi la DBS a:\n\n{}\n\nNon dica qual è, poi chiuda questa finestra.
+Close	Chiudi
+Stop this plan?	Interrompere questo piano?
+The blocks already finished become normal trials and their results unlock.	I blocchi già conclusi diventano prove normali e i loro risultati diventano disponibili.
+Stop plan	Interrompi piano
+Keep going	Prosegui
+Trial report	Rapporto di prova
+This trial could not be found.	Questa prova non è stata trovata.
+This trial is still running. The report unlocks when it ends.	Questa prova è ancora in corso. Il rapporto diventa disponibile al termine.
+This trial is part of a plan that is still running. Its results unlock when the whole plan is finished, so earlier blocks cannot influence later ones.	Questa prova fa parte di un piano ancora in corso. I suoi risultati diventano disponibili al termine dell'intero piano, così i blocchi precedenti non possono influenzare quelli successivi.
+Share PDF	Condividi PDF
+Export CSV	Esporta CSV
+Only {} usable measurements were collected. Treat these numbers as a rough impression; at least {} are needed for a comparison.	Sono state raccolte solo {} misurazioni utilizzabili. Consideri questi numeri come un'impressione approssimativa; per un confronto ne servono almeno {}.
+Enough measurements, spread well over the trial.	Misurazioni sufficienti, ben distribuite nel corso della prova.
+whole trial	intera prova
+Your daily ratings (0 = none, 10 = worst)	Le sue valutazioni giornaliere (0 = nessuno, 10 = il peggiore)
+Tremor {}, side effects {}, mood {}{}	Tremore {}, effetti collaterali {}, umore {}{}
+Compare settings	Confronta impostazioni
+Finish trials of at least two different settings to compare them. Trials inside a running plan stay locked until the plan ends.	Concluda prove di almeno due impostazioni diverse per confrontarle. Le prove all'interno di un piano in corso restano non disponibili fino al termine del piano.
+Report for my DBS programmer	Rapporto per il mio specialista DBS
+Settings are listed from least to most time with tremor. All finished trials of the same setting are combined. Pick two to compare.	Le impostazioni sono elencate dal minore al maggiore tempo con tremore. Tutte le prove concluse della stessa impostazione sono riunite. Ne scelga due da confrontare.
+{} trial(s)  ·  {} measurements	{} prova/e  ·  {} misurazioni
+Your ratings (average)	Le sue valutazioni (media)
+Compare as A	Confronta come A
+Compare as B	Confronta come B
+Share summary for my clinician	Condividi riepilogo per il mio medico
+The summary is a short overview in plain language. The programmer report is the technical version: stimulation parameters, tables with confidence intervals, side effects, function tests and the method.	Il riepilogo è una breve panoramica in linguaggio semplice. Il rapporto per lo specialista DBS è la versione tecnica: parametri di stimolazione, tabelle con intervalli di confidenza, effetti collaterali, test funzionali e metodo.
+Not enough measurements to compare {} (each setting needs at least {}).	Misurazioni insufficienti per un confronto in termini di {} (ogni impostazione ne richiede almeno {}).
+No clear difference in {}.	Nessuna differenza chiara in termini di {}.
+{} had less {}: {}{} lower (likely between {} and {}{}).	{} ha avuto meno {}: {}{} in meno (probabilmente tra {} e {}{}).
+A: {}  vs  B: {}	A: {}  vs  B: {}
+tremor strength	intensità del tremore
+This compares only the watch measurements. Side effects, speech, mood and how you felt matter too; check your ratings above.	Questo confronta solo le misurazioni dell'orologio. Contano anche gli effetti collaterali, la parola, l'umore e come si sentiva; controlli le sue valutazioni qui sopra.
+That picture could not be read.	Non è stato possibile leggere quell'immagine.
+Photo of the programmer screen	Foto dello schermo del programmatore
+Quicker than typing: photograph the screen of your programmer or remote that shows this setting. The photo is added to the report for your DBS programmer.	Più rapido che scrivere: fotografi lo schermo del programmatore o del telecomando che mostra questa impostazione. La foto viene aggiunta al rapporto per il suo specialista DBS.
+Photo of the programmer screen for this setting	Foto dello schermo del programmatore per questa impostazione
+No camera app was found.	Non è stata trovata nessuna app fotocamera.
+Take photo	Scatta foto
+No photo picker was found.	Non è stato trovato nessun selettore di foto.
+Choose photo	Scegli foto
+Remove photo	Rimuovi foto
+Sleep	Sonno
+Tremor is often worse after a short night. If your watch's sleep tracking is shared with Health Connect (for a Pixel Watch: Fitbit app, then Health Connect in its settings), the timeline can compare tremor after shorter and longer nights. Tremolo only reads sleep times, and they stay on this phone.	Il tremore è spesso peggiore dopo una notte breve. Se il monitoraggio del sonno del suo orologio è condiviso con Health Connect (per un Pixel Watch: app Fitbit, poi Health Connect nelle sue impostazioni), la cronologia può confrontare il tremore dopo notti più brevi e più lunghe. Tremolo legge solo gli orari del sonno, che restano su questo telefono.
+Health Connect is not available on this phone.	Health Connect non è disponibile su questo telefono.
+Sleep data is linked.	I dati del sonno sono collegati.
+Link sleep data	Collega i dati del sonno
+Speech: pa-ta-ka	Parola: pa-ta-ka
+Speech: held note	Parola: nota tenuta
+The microphone could not be used. Close other apps that are recording and try again.	Non è stato possibile usare il microfono. Chiuda le altre app che stanno registrando e riprovi.
+{} syllables a second, rhythm variation {}%	{} sillabe al secondo, variazione del ritmo {}%
+held {} s, loudness wavering {}% at {} Hz	tenuta {} s, fluttuazione del volume {}% a {} Hz
+That was too quiet or too short to measure. Hold the phone about a hand's width from your mouth, in a quiet room, and try again.	Troppo debole o troppo breve per essere misurato. Tenga il telefono a circa un palmo dalla bocca, in una stanza silenziosa, e riprovi.
+Two short voice tasks of {} seconds each. Do them in a quiet room with the phone about a hand's width from your mouth, the same way every time.	Due brevi compiti vocali di {} secondi ciascuno. Li svolga in una stanza silenziosa, con il telefono a circa un palmo dalla bocca, ogni volta allo stesso modo.
+Only loudness over time is measured. The sound itself is never saved and never leaves the phone.	Viene misurato solo il volume nel tempo. Il suono in sé non viene mai salvato e non lascia mai il telefono.
+Allow the microphone	Consenti il microfono
+Recording… {} s left	Registrazione… ancora {} s
+Keep going: pa-ta-ka-pa-ta-ka…	Continui: pa-ta-ka-pa-ta-ka…
+Keep the note going: aaah…	Mantenga la nota: aaah…
+1. Pa-ta-ka	1. Pa-ta-ka
+Tap the button, then say "pa-ta-ka" over and over, as fast and as clearly as you can, until it stops.	Tocchi il pulsante, poi dica "pa-ta-ka" più e più volte, il più velocemente e chiaramente possibile, finché non si ferma.
+Start pa-ta-ka	Avvia pa-ta-ka
+2. Held note	2. Nota tenuta
+Tap the button, take a breath and say "aaah" at a steady, comfortable loudness for as long as you can.	Tocchi il pulsante, prenda fiato e dica "aaah" a un volume costante e confortevole, il più a lungo possibile.
+Start held note	Avvia nota tenuta
+Faster and more even pa-ta-ka is better. Less loudness wavering means a steadier voice.	Un pa-ta-ka più veloce e più regolare è meglio. Meno fluttuazione del volume significa una voce più stabile.
+New trial	Nuova prova
+1. Which DBS setting are you testing?	1. Quale impostazione DBS sta testando?
+Add the setting you are about to test, for example "Program B".	Aggiunga l'impostazione che sta per testare, per esempio "Programma B".
+2. How long should the trial run?	2. Quanto deve durare la prova?
+Longer trials give more reliable results. Tremor changes from day to day, so a week shows much more than a day, and a comparison needs at least 30 measurements.	Le prove più lunghe danno risultati più affidabili. Il tremore cambia da un giorno all'altro, quindi una settimana mostra molto più di un giorno, e un confronto richiede almeno 30 misurazioni.
+3. Settling-in time	3. Tempo di adattamento
+If you have only just switched to this setting, let it settle before measuring starts. Choose None if you have been on it for a while already.	Se ha adottato questa impostazione da poco, la lasci stabilizzare prima che inizi la misurazione. Scelga Nessuno se la usa già da un po'.
+4. Before you start	4. Prima di iniziare
+Make sure your DBS is already on this setting, and wear the watch as much as you can during the trial. Which wrist is the watch on?	Si assicuri che la DBS sia già su questa impostazione, e porti l'orologio il più possibile durante la prova. A quale polso porta l'orologio?
+Left wrist	Polso sinistro
+Right wrist	Polso destro
+Results from different wrists are kept apart, so you can test each arm in turn.	I risultati di polsi diversi sono tenuti separati, così può testare un braccio alla volta.
+Start trial	Avvia prova
+Add setting	Aggiungi impostazione
+Edit setting	Modifica impostazione
+Name, e.g. Program B	Nome, ad es. Programma B
+Everything below is optional. A photo of the programmer screen is the quickest; typed details also appear in the tables of the reports.	Tutto ciò che segue è facoltativo. Una foto dello schermo del programmatore è il modo più rapido; i dati digitati compaiono anche nelle tabelle dei rapporti.
+Left side of the brain	Lato sinistro del cervello
+Right side of the brain	Lato destro del cervello
+Notes	Note
+left	sinistro
+right	destro
+left wrist	polso sinistro
+right wrist	polso destro
+tremor	tremore
+Tremolo trial	Prova Tremolo
+Tremolo is active	Tremolo è attivo
+Tap to resume monitoring	Tocchi per riprendere il monitoraggio
+Note	Nota
+Logged note: {}	Nota annotata: {}
+Logged: {}	Annotato: {}
+Could not log. Try again.	Annotazione non riuscita. Riprovi.
+Log now	Annota ora
+Voice input is not available on this watch.	L'inserimento vocale non è disponibile su questo orologio.
+Voice note	Nota vocale
+Rest your hand in your lap. Recording runs from the buzz to the double buzz.	Appoggi la mano in grembo. La registrazione va dalla vibrazione alla doppia vibrazione.
+Hold both arms straight out. Recording runs from the buzz to the double buzz.	Tenga entrambe le braccia tese. La registrazione va dalla vibrazione alla doppia vibrazione.
+Not monitoring. Start a trial from the phone app.	Nessun monitoraggio. Avvii una prova dall'app sul telefono.
+Everyday monitoring is on.	Il monitoraggio quotidiano è attivo.
+Trial running until {}	Prova in corso. Fine: {}
+Stressed	Sotto stress
+Tired	Stanchezza
+Logged at {}	Annotato alle ore {}
+Med taken	Farm. preso
+Log a tremor event	Annota un evento di tremore
+Log	Annota
+This watch has no gyroscope (rotation sensor), which Tremolo needs. It cannot measure tremor.	Questo orologio non ha un giroscopio (sensore di rotazione), necessario a Tremolo. Non può misurare il tremore.
+This watch has no accelerometer, which Tremolo needs.	Questo orologio non ha un accelerometro, necessario a Tremolo.
+This watch delivers only {} rotation readings a second; at least {} are needed to see tremor up to 12 Hz. Results will be unreliable.	Questo orologio fornisce solo {} letture di rotazione al secondo; ne servono almeno {} per vedere il tremore fino a 12 Hz. I risultati saranno poco affidabili.
+This watch delivers {} readings a second instead of {}. That is enough, but fast tremor is measured a little less precisely.	Questo orologio fornisce {} letture al secondo invece di {}. È sufficiente, ma il tremore rapido viene misurato con un po' meno precisione.
+This watch cannot tell when it is taken off. Tremolo leaves out recordings in which the watch lay perfectly still instead, which is a rougher check.	Questo orologio non rileva quando viene tolto. In alternativa, Tremolo esclude le registrazioni in cui l'orologio era perfettamente fermo: è un controllo più approssimativo.
+{} blocks, about {} in total.	{} blocchi, circa {} in totale.
+Tap a bar to read it.	Tocchi una barra per leggerla.
+Data quality: Good	Qualità dei dati: Buona
+Data quality: Fair	Qualità dei dati: Discreta
+Data quality: Thin	Qualità dei dati: Scarsa
+yes	sì
+no	no
+Language	Lingua
+Choose the language of the app	Scelga la lingua dell'app
+The app follows your phone's language where a translation exists. Translations are new and have not been checked by a native-speaking clinician.	L'app segue la lingua del telefono quando esiste una traduzione. Le traduzioni sono nuove e non sono state verificate da un medico madrelingua.
+average	la media
+Tremolo · log now	Tremolo · annota ora
+0 = none, 10 = worst	0 = nessuno, 10 = il peggiore
+0 = very good, 10 = very bad	0 = molto buono, 10 = molto cattivo
+Mood: {}	Umore: {}
+Side effects: {}	Effetti collaterali: {}
+Tremor: {}	Tremore: {}
+{}  ·  {} readings a second	{}  ·  {} letture al secondo
+Left: {}  ·  Right: {}	Sinistra: {}  ·  Destra: {}
+Left: {}	Sinistra: {}
+Right: {}	Destra: {}
+1 measurement	1 misurazione
+{} measurements	{} misurazioni
+{} hours	{} ore
+twice	due volte
+once	una volta
+Fitted: each setting {}, {} per block, finishing the day before.	Piano adeguato: ogni impostazione {}, {} per blocco, con fine il giorno prima.
+With more time each setting could be tested twice, which is more reliable.	Con più tempo ogni impostazione potrebbe essere testata due volte, il che è più affidabile.
+The line marks the {}: {}.	La linea indica {}: {}.
+1 trial	1 prova
+{} trials	{} prove
+nothing was measured.	non è stato misurato nulla.
+Checks by the watch	Misurazioni dell'orologio
+On track	Come previsto
+{} of planned	{} del previsto
+Watch battery	Batteria dell'orologio
+After a few hours of measuring, this shows how fast the watch battery runs down.	Dopo qualche ora di misurazione, qui si vede quanto velocemente si scarica la batteria dell'orologio.
+About {}% an hour, so a full charge lasts about {} hours.	Circa {}% all'ora: una carica completa dura quindi circa {} ore.
+{}% an hour	{}% all'ora
+A check every {} min	Una misurazione ogni {} min
+Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	Misurato su {} ore lontano dal caricabatterie nelle ultime due settimane. Riguarda l'intero orologio, non solo Tremolo; confrontando i ritmi si vede quanto costano più misurazioni.
+Trial progress	Avanzamento della prova
+See what has been collected	Vedi che cosa è stato raccolto
+This shows how much has been collected, not what it found. Tremor results stay hidden until the trial ends, so they cannot influence you.	Qui si vede quanto è stato raccolto, non che cosa è emerso. I risultati sul tremore restano nascosti fino al termine della prova, così non possono influenzarla.
+Time	Tempo
+Day	Giorno
+{} of {}	{} di {}
+Started	Iniziata
+Ended	Terminata
+Collected by the watch	Raccolto dall'orologio
+Checks made	Misurazioni effettuate
+{} of about {} planned	{} su circa {} previste
+{} more usable measurements are needed before this setting can be compared with another.	Servono ancora {} misurazioni utilizzabili prima che questa impostazione possa essere confrontata con un'altra.
+Enough to compare this setting with another. More days still make the result firmer.	Sufficienti per confrontare questa impostazione con un'altra. Altri giorni rendono comunque il risultato più solido.
+Checks per day	Misurazioni al giorno
+checks	misurazioni
+plan for a full day	il piano per un giorno intero
+Logged by you	Annotato da lei
+Daily ratings	Valutazioni giornaliere
+{} of {} days	{} giorni su {}
+Guided tests on the watch	Test guidati sull'orologio
+Day by day	Giorno per giorno
+{} checks	{} misurazioni
+{} usable	{} utilizzabili
+rated	valutato
+not rated	non valutato
+{} events	{} eventi
+{} tests	{} test
+Events	Eventi
+Check your watch	Controlli l'orologio
+Is this a fair comparison?	È un confronto equo?
+Yes, as far as the app can tell: both settings were measured at similar times of day, with similar activity, over enough days.	Sì, per quanto l'app può stabilire: entrambe le impostazioni sono state misurate in momenti simili della giornata, con un'attività simile e per un numero sufficiente di giorni.
+Caution: {}	Attenzione: {}
+The time of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	Il momento della giornata è diverso: {}% delle misurazioni di {} è stato effettuato {}, contro {}% per {}.
+at night	di notte
+in the morning	di mattina
+in the afternoon	di pomeriggio
+in the evening	di sera
+The activity differs: with {} the arm was at rest in {}% of the measurements, against {}% with {}.	L'attività è diversa: con {} il braccio era a riposo in {}% delle misurazioni, contro {}% con {}.
+{} was measured on only 1 day, so an unusual day can explain a difference.	{} è stata misurata in 1 solo giorno, quindi un giorno insolito può spiegare una differenza.
+{} was measured on only {} days, so an unusual day can explain a difference.	{} è stata misurata in soli {} giorni, quindi un giorno insolito può spiegare una differenza.
+The circumstances overlap too little to correct for this, so treat the comparison with caution.	Le circostanze coincidono troppo poco per correggere questo aspetto; consideri quindi il confronto con cautela.
+Compared only within the same time of day and activity, there is still no difference in time with tremor.	Confrontando solo all'interno dello stesso momento della giornata e della stessa attività, continua a non esserci differenza nel tempo con tremore.
+Compared only within the same time of day and activity, the difference in time with tremor turns around. The circumstances may explain the result.	Confrontando solo all'interno dello stesso momento della giornata e della stessa attività, la differenza nel tempo con tremore si inverte. Le circostanze possono spiegare il risultato.
+Compared only within the same time of day and activity, the difference in time with tremor shrinks from {} to {} percentage points. The circumstances may explain much of it.	Confrontando solo all'interno dello stesso momento della giornata e della stessa attività, la differenza nel tempo con tremore si riduce da {} a {} punti percentuali. Le circostanze possono spiegarne gran parte.
+Compared only within the same time of day and activity, the difference in time with tremor stays about the same ({} percentage points), so the circumstances probably do not explain it.	Confrontando solo all'interno dello stesso momento della giornata e della stessa attività, la differenza nel tempo con tremore resta più o meno uguale ({} punti percentuali); probabilmente quindi le circostanze non la spiegano.
+The watch may skip half the checks until Tremolo is allowed to set alarms.	L'orologio può saltare metà delle misurazioni finché Tremolo non è autorizzato a impostare sveglie.
+Allow alarms	Consenti le sveglie
+Open Settings, Apps, Special app access, Alarms and reminders, and allow Tremolo.	Apra Impostazioni, App, Accesso speciale per le app, Sveglie e promemoria, e autorizzi Tremolo.
+For a suggestion, make at least {} labelled recordings with tremor and {} without.	Per un suggerimento, faccia almeno {} registrazioni etichettate con tremore e {} senza.
+This level fits your labelled recordings best: it agrees with {} of {}.	Questo livello è quello che meglio corrisponde alle sue registrazioni etichettate: concorda con {} su {}.
+Suggestion: "{}" agrees with {} of your {} labelled recordings, the current level with {}.	Suggerimento: "{}" concorda con {} delle sue {} registrazioni etichettate, il livello attuale con {}.
+Use the suggestion	Usa il suggerimento
+Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	Il suo orologio non consente a Tremolo di impostare sveglie, quindi perderà molte delle misurazioni previste. Apra Tremolo sull'orologio e tocchi "Consenti le sveglie".
+Example data	Dati di esempio
+Everything you see now is made up, to show what Tremolo looks like after a few trials. Your own data is safe and untouched, and your watch keeps measuring.	Tutto ciò che vede ora è inventato, per mostrare l'aspetto di Tremolo dopo alcune prove. I suoi dati sono al sicuro e intatti, e il suo orologio continua a misurare.
+Back to my own data	Torna ai miei dati
+Curious what the results look like? Open an example with made-up trials. Your own data stays as it is, and you can go back at any time.	Vuole vedere che aspetto hanno i risultati? Apra un esempio con prove inventate. I suoi dati restano come sono, e può tornare indietro in qualsiasi momento.
+Preparing the example…	Preparazione dell'esempio…
+Show an example	Mostra un esempio
+Example	Esempio
+You are looking at example data. Go to the home screen to return to your own.	Sta guardando dati di esempio. Vada alla schermata iniziale per tornare ai suoi.
+Delete this trial	Elimina questa prova
+Delete this trial?	Eliminare questa prova?
+The trial and all its measurements are removed for good, and it no longer counts in comparisons. Your daily ratings and events are kept.	La prova e tutte le sue misurazioni vengono eliminate definitivamente, e la prova non conta più nei confronti. Le sue valutazioni giornaliere e i suoi eventi vengono conservati.
+Keep	Conserva
+Working at home	Lavoro a casa
+Working away from home	Lavoro fuori casa
+Day off	Giorno libero
+on days working at home	nei giorni di lavoro a casa
+on days working away from home	nei giorni di lavoro fuori casa
+on days off	nei giorni liberi
+The kind of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	Il tipo di giornata è diverso: {}% delle misurazioni di {} è stato effettuato {}, contro {}% per {}.
+By kind of day	Per tipo di giornata
+What kind of day is today?	Che tipo di giornata è oggi?
+And yesterday?	E ieri?
+Tremor often differs between kinds of days. The report shows them apart, and warns when two settings were measured on different kinds of days.	Il tremore è spesso diverso a seconda del tipo di giornata. Il rapporto li mostra separatamente e avvisa quando due impostazioni sono state misurate in tipi di giornata diversi.
+Single trials	Prove singole
+Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	Ogni prova conclusa è elencata separatamente, la più recente per prima. Ne scelga due da confrontare, per esempio due prove della stessa impostazione in tipi di giornata diversi.
+This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	Questa prova misura giorno e notte, e non sono collegati dati del sonno. Tremolo stimerà quando ha dormito in base a quanto era fermo il braccio, ed escluderà quelle misurazioni. Collegare i dati del sonno o impostare le ore di veglia, entrambi in Impostazioni, è più affidabile.
+Set the kind of day for earlier days	Imposta il tipo di giornata per i giorni precedenti
+Kind of day	Tipo di giornata
+Set what kind of day each day was. Reports and comparisons use it right away.	Imposti che tipo di giornata è stato ciascun giorno. Rapporti e confronti lo usano subito.
+A trial is running.	C'è una prova in corso.
+Keep measuring when no trial is running	Continuare a misurare quando non c'è una prova in corso
+Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	Tra una prova e l'altra l'orologio continua allora a fare misurazioni nascoste, e la sua notifica dice "Il monitoraggio quotidiano è attivo". Queste misurazioni compaiono solo nella Cronologia, dove mostrano come evolve il suo tremore nel corso delle settimane. Non contano mai per una prova. È utile quando ha smesso di testare impostazioni, e aggiunge poco finché esegue una prova dopo l'altra. Consuma batteria dell'orologio.
+Everyday monitoring is on, so the watch keeps measuring for your timeline. These measurements do not count towards any trial. You can switch this off in Settings.	Il monitoraggio quotidiano è attivo, quindi l'orologio continua a misurare per la sua cronologia. Queste misurazioni non contano per nessuna prova. Può disattivarlo in Impostazioni.
+Your own symptoms	I suoi sintomi
+The watch measures tremor only. Add other things you want to follow, such as a neck pull or restless legs. The daily rating then asks for a score for each, and reports and comparisons show them next to the tremor.	L'orologio misura solo il tremore. Aggiunga altri aspetti che vuole seguire, come una trazione al collo o gambe irrequiete. La valutazione giornaliera chiede allora un punteggio per ciascuno, e rapporti e confronti li mostrano accanto al tremore.
+Symptom	Sintomo
+Add	Aggiungi
+Removing a symptom keeps the scores already given; they stay in the reports.	Se rimuove un sintomo, i punteggi già dati vengono conservati; restano nei rapporti.
+A remote control usually names the sides after the body. The left side of the brain steers the right side of the body, and the other way round.	Di solito un telecomando indica i lati in base al corpo. Il lato sinistro del cervello controlla il lato destro del corpo, e viceversa.
+Left side of the brain (right side of the body)	Lato sinistro del cervello (lato destro del corpo)
+Right side of the brain (left side of the body)	Lato destro del cervello (lato sinistro del corpo)
+Save as a new setting	Salva come nuova impostazione
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results.	Sta testando lo stesso programma con un'altra ampiezza? Modifichi l'ampiezza qui sopra e salvi come nuova impostazione. L'originale resta com'era, e ciascuna ottiene i propri risultati.
+Tap what fits, or describe it yourself below.	Tocchi ciò che corrisponde, o lo descriva lei qui sotto.
+Tightness or pulling in face, hand or arm	Tensione o trazione al viso, alla mano o al braccio
+Slurred speech	Parola impastata
+Flashes of light	Lampi di luce
+Slow or clumsy hand	Mano lenta o impacciata
+Tingling	Formicolio
+Balance or walking worse	Equilibrio o cammino peggiorati
+Export all finished trials	Esporta tutte le prove concluse
+One file with the measurements, ratings and events of every finished trial, and the setting each was measured on. For your own analysis or to hand to someone who helps you; it cannot be restored into the app.	Un unico file con le misurazioni, le valutazioni e gli eventi di ogni prova conclusa, e l'impostazione con cui ciascuna è stata misurata. Per una sua analisi o da consegnare a qualcuno che la aiuta; non può essere ripristinato nell'app.
+Exported trials: {}	Prove esportate: {}
+The export could not be saved.	Non è stato possibile salvare l'esportazione.
+body	corpo
+Body left (right brain)	Corpo: sinistra (cervello: destra)
+Body right (left brain)	Corpo: destra (cervello: sinistra)
+Left brain (right body)	Cervello: sinistra (corpo: destra)
+Right brain (left body)	Cervello: destra (corpo: sinistra)
+Type the values as your remote shows them: by side of the body.	Digiti i valori come li mostra il suo telecomando: per lato del corpo.
+Left side of your body	Lato sinistro del suo corpo
+Right side of your body	Lato destro del suo corpo
+Shown as L on most remotes. Your DBS programmer calls this the right side of the brain.	Indicato come L sulla maggior parte dei telecomandi. Il suo specialista DBS lo chiama lato destro del cervello.
+Shown as R on most remotes. Your DBS programmer calls this the left side of the brain.	Indicato come R sulla maggior parte dei telecomandi. Il suo specialista DBS lo chiama lato sinistro del cervello.
+Your DBS settings	Le sue impostazioni DBS
+The programs and amplitudes you want to compare. Add new ones here whenever you get them, also while a trial is running.	I programmi e le ampiezze che vuole confrontare. Ne aggiunga di nuovi qui ogni volta che li riceve, anche mentre è in corso una prova.
+No settings yet.	Ancora nessuna impostazione.
+Tap the photo to enlarge it and zoom in.	Tocchi la foto per ingrandirla e fare zoom.
+Enlarge the photo	Ingrandisci la foto
+Pinch to zoom, or tap twice.	Pizzichi per fare zoom, o tocchi due volte.
+Read the values from the photo	Leggi i valori dalla foto
+Reading the photo…	Lettura della foto…
+The values could not be read from this photo.	Non è stato possibile leggere i valori da questa foto.
+Found on the photo	Trovato nella foto
+Left side of your body (right side of the brain)	Lato sinistro del suo corpo (lato destro del cervello)
+Right side of your body (left side of the brain)	Lato destro del suo corpo (lato sinistro del cervello)
+Check every value against the photo. The photo shows the setting as it was programmed; if you changed the amplitude with your remote since, type the current one.	Controlli ogni valore confrontandolo con la foto. La foto mostra l'impostazione così come è stata programmata; se da allora ha cambiato l'ampiezza con il telecomando, digiti quella attuale.
+Fill in	Compila
+Nothing found.	Non è stato trovato nulla.
+{} and {} each cover only about one day, so an unusual day can explain a difference.	{} e {} coprono ciascuna solo un giorno circa, quindi un giorno insolito può spiegare una differenza.
+{} covers only about one day, so an unusual day can explain a difference.	{} copre solo un giorno circa, quindi un giorno insolito può spiegare una differenza.
+Walking pace (1 check)	Cadenza del cammino (1 misurazione)
+tremor {}, side effects {}, mood {} (1 day)	tremore {}, effetti collaterali {}, umore {} (1 giorno)
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results. Finished trials always keep the values they were measured on.	Sta testando lo stesso programma con un'altra ampiezza? Modifichi l'ampiezza qui sopra e salvi come nuova impostazione. L'originale resta com'era, e ciascuna ottiene i propri risultati. Le prove concluse mantengono sempre i valori con cui sono state misurate.
+{} has too few usable measurements ({}) to say whether the comparison is fair.	{} ha troppo poche misurazioni utilizzabili ({}) per dire se il confronto è equo.
+Compared only within the same time of day and activity, a difference in time with tremor of {} percentage points appears. The circumstances may have hidden it.	Confrontando solo all'interno dello stesso momento della giornata e della stessa attività, compare una differenza nel tempo con tremore di {} punti percentuali. Le circostanze possono averla nascosta.
+Compared only within the same time of day and activity, the difference in time with tremor grows from {} to {} percentage points. The circumstances may have hidden part of it.	Confrontando solo all'interno dello stesso momento della giornata e della stessa attività, la differenza nel tempo con tremore aumenta da {} a {} punti percentuali. Le circostanze possono averne nascosto una parte.
+Uncertainty: 95% confidence intervals by a two-stage bootstrap: whole days are resampled first, then recordings within each day, so that differences between days widen the interval. With only one or two days measured, the spread between days is poorly known and true uncertainty is larger.	Incertezza: intervalli di confidenza al 95% tramite un bootstrap in due fasi: prima vengono ricampionati giorni interi, poi le registrazioni all'interno di ogni giorno, così che le differenze tra giorni allarghino l'intervallo. Con solo uno o due giorni misurati, la variabilità tra giorni è poco nota e l'incertezza reale è maggiore.
+Sampling: 20-second recordings at random intervals of roughly {} to {} minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	Campionamento: registrazioni di 20 secondi a intervalli casuali di circa {}–{} minuti durante le ore di veglia del paziente. Il paziente non può sapere quando avviene una registrazione e non vede risultati finché una prova (o un intero piano con più impostazioni) non è terminata.
+Patient's photo of the programmer screen, as the setting was programmed. If the amplitude differs from the table above, the patient changed it with the remote; the table shows what was in use during the trials.	Foto dello schermo del programmatore scattata dal paziente, con l'impostazione così come è stata programmata. Se l'ampiezza differisce dalla tabella qui sopra, il paziente l'ha modificata con il telecomando; la tabella mostra ciò che era in uso durante le prove.
+Trial started	Inizio della prova
+Length	Durata
+Usable measurements	Misurazioni utilizzabili
+Typical strength °/s	Intensità tipica °/s
+Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	I giorni sono giorni di calendario; il primo e l'ultimo giorno di una prova sono di solito parziali. Il tipo di giornata è quello indicato dal paziente.
+Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	In misurazione ora. Se ha cambiato la stimolazione, usi Ho cambiato l'impostazione DBS nella schermata iniziale.
+This setting cannot be deleted now: it is being measured or is part of a running plan.	Questa impostazione non può essere eliminata ora: è in misurazione o fa parte di un piano in corso.
+Delete this setting	Elimina questa impostazione
+Delete this setting?	Eliminare questa impostazione?
+It is removed from your list of settings.	Viene rimossa dal suo elenco di impostazioni.
+It is removed from your list of settings. Its trial stays in your results, with the values it was measured on.	Viene rimossa dal suo elenco di impostazioni. La sua prova resta nei risultati, con i valori con cui è stata misurata.
+It is removed from your list of settings. Its {} trials stay in your results, with the values they were measured on.	Viene rimossa dal suo elenco di impostazioni. Le sue {} prove restano nei risultati, con i valori con cui sono state misurate.
+Changed DBS setting	Impostazione DBS cambiata
+There is no running trial to record a switch for.	Non c'è una prova in corso per cui annotare un cambio.
+the setting you were on	l'impostazione che aveva
+Use this when you changed your stimulation while this trial runs. The trial is split at the moment of the switch, so what was measured before it stays with the setting you were on.	Usi questa funzione se ha cambiato la stimolazione mentre questa prova è in corso. La prova viene divisa nel momento del cambio, così ciò che è stato misurato prima resta attribuito all'impostazione che aveva allora.
+Trial running on	Prova in corso con
+1. Which setting are you on now?	1. Quale impostazione ha ora?
+Same program at other values, such as a new amplitude? Open the setting you were on, change the values and choose Save as a new setting. It then appears in this list.	Stesso programma con altri valori, per esempio una nuova ampiezza? Apra l'impostazione che aveva, modifichi i valori e scelga Salva come nuova impostazione. Comparirà poi in questo elenco.
+Open the setting I was on	Apri l'impostazione che avevo
+2. When did you switch?	2. Quando ha cambiato?
+Time of the switch	Ora del cambio
+That is before this trial started measuring ({}). Choose a later time.	È prima che questa prova iniziasse a misurare ({}). Scelga un momento successivo.
+Time after the switch that is left out, to let the new setting settle. Choose None for a small change.	Tempo dopo il cambio che viene escluso, per lasciare stabilizzare la nuova impostazione. Scelga Nessuno per un cambiamento piccolo.
+With this settling-in time nothing is left to measure before the trial ends.	Con questo tempo di adattamento non resta nulla da misurare prima del termine della prova.
+Measurements up to {} stay with {}. From then on they count for {}.	Le misurazioni fino a {} continuano a valere per {}. Da quel momento contano per {}.
+Measurements up to {} stay with {}. After settling in, from {}, they count for {}.	Le misurazioni fino a {} continuano a valere per {}. Dopo l'adattamento, da {}, contano per {}.
+Trial ends	Fine della prova
+Record the switch	Annota il cambio
+I changed my DBS setting	Ho cambiato l'impostazione DBS
+Hand resting in lap	Mano appoggiata in grembo
+Sit down. Rest the hand with the watch in your lap, relaxed, and look away from it.	Si sieda. Appoggi in grembo la mano con l'orologio, rilassata, e non la guardi.
+Arm hanging	Braccio lungo il fianco
+Stand up. Let the arm with the watch hang relaxed by your side.	Si alzi in piedi. Lasci pendere rilassato lungo il fianco il braccio con l'orologio.
+Arms held out	Braccia tese in avanti
+Hold both arms straight out in front of you, palms down.	Tenga entrambe le braccia tese davanti a sé, con i palmi verso il basso.
+Elbows bent, hands at chest	Gomiti piegati, mani al petto
+Lift your elbows sideways and hold your hands in front of your chest, fingertips almost touching.	Sollevi i gomiti di lato e tenga le mani davanti al petto, con le punte delle dita che quasi si toccano.
+Position that brings it out most	Posizione in cui si manifesta di più
+Hold the arm in the position in which your tremor or pulling is usually worst.	Tenga il braccio nella posizione in cui il tremore o la trazione sono di solito peggiori.
+Finger to nose	Dito al naso
+Touch your nose, then stretch the arm out fully. Repeat slowly for the whole recording.	Si tocchi il naso, poi distenda completamente il braccio. Ripeta lentamente per tutta la registrazione.
+Pouring	Versare
+Pour water from one cup into another and back, with the hand wearing the watch.	Versi dell'acqua da un bicchiere all'altro e viceversa, con la mano che porta l'orologio.
+Drinking	Bere
+Lift a cup of water to your mouth and put it down again. Repeat.	Porti un bicchiere d'acqua alla bocca e lo riappoggi. Ripeta.
+Spoon	Cucchiaio
+Bring a spoon from a bowl to your mouth and back. Repeat.	Porti un cucchiaio da una ciotola alla bocca e ritorno. Ripeta.
+Writing	Scrivere
+Write a sentence or draw a large spiral with the hand wearing the watch.	Scriva una frase o disegni una grande spirale con la mano che porta l'orologio.
+Typing	Digitare
+Type on a keyboard as you normally do.	Digiti su una tastiera come fa di solito.
+Holding the phone	Tenere il telefono
+Hold this phone in the hand wearing the watch, as if you were reading it.	Tenga questo telefono nella mano che porta l'orologio, come se lo stesse leggendo.
+Brush your teeth, or make that movement, with the hand wearing the watch.	Si lavi i denti, o faccia quel movimento, con la mano che porta l'orologio.
+Stirring	Mescolare
+Stir in a cup or a pan with the hand wearing the watch.	Mescoli in una tazza o in una pentola con la mano che porta l'orologio.
+Walk around at your normal pace with your arms loose.	Cammini al suo passo normale, con le braccia sciolte.
+Waving or shaking hands	Salutare o stringere la mano
+Wave, or shake hands with someone, for the whole recording.	Saluti con la mano, o stringa la mano a qualcuno, per tutta la registrazione.
+Guided session	Sessione guidata
+About fifteen minutes of short tasks, each recorded by the watch and scored by you. These scored recordings are what the analysis is checked against.	Circa quindici minuti di brevi compiti, ciascuno registrato dall'orologio e a cui lei dà un punteggio. L'analisi viene verificata rispetto a queste registrazioni con punteggio.
+Start a guided session	Avvia una sessione guidata
+You do {} short tasks. The watch records each for 20 seconds, and afterwards you say how strong the tremor was. It takes about fifteen minutes.	Svolge {} brevi compiti. L'orologio registra ciascuno per 20 secondi, e poi lei indica quanto era forte il tremore. Richiede circa quindici minuti.
+Have ready: two cups with some water, a spoon and a bowl, pen and paper, a keyboard and a toothbrush. Skip any task you cannot do.	Tenga pronti: due bicchieri con un po' d'acqua, un cucchiaio e una ciotola, carta e penna, una tastiera e uno spazzolino da denti. Salti i compiti che non riesce a svolgere.
+Some tasks are everyday movements without tremor. Score those honestly too: they show whether the analysis keeps quiet when it should.	Alcuni compiti sono movimenti quotidiani senza tremore. Dia un punteggio sincero anche a quelli: mostrano se l'analisi tace quando deve.
+Scored recordings so far	Registrazioni con punteggio finora
+Continue with task {}	Continua con il compito {}
+Start from the first task	Inizia dal primo compito
+Begin	Inizia
+Task {} of {}	Compito {} di {}
+After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	Dopo aver toccato Registra ha {} secondi per mettersi in posizione. Un bip: la registrazione inizia. Due bip: è finita.
+Record	Registra
+Skip this task	Salta questo compito
+Get into position: {}	Si metta in posizione: {}
+Recording: {}	Registrazione in corso: {}
+How strong was the tremor in that hand?	Quanto era forte il tremore in quella mano?
+Slight: barely visible. Mild: clearly visible. Moderate: it got in the way. Severe: the task was hardly possible.	Minimo: appena visibile. Lieve: chiaramente visibile. Moderato: era d'intralcio. Grave: il compito era quasi impossibile.
+0 None	0 Nessuno
+1 Slight	1 Minimo
+2 Mild	2 Lieve
+3 Moderate	3 Moderato
+4 Severe	4 Grave
+Was it jerky or irregular?	Era a scatti o irregolare?
+Save and go on	Salva e prosegui
+It went wrong, record again	Qualcosa è andato storto, registra di nuovo
+Session finished	Sessione conclusa
+You scored {} recordings this time. Thank you: every session makes the check of the analysis firmer.	Questa volta ha dato un punteggio a {} registrazioni. Grazie: ogni sessione rende più solida la verifica dell'analisi.
+Sessions on different days, and on different DBS settings, are worth more than one long one.	Sessioni in giorni diversi, e con impostazioni DBS diverse, valgono più di un'unica sessione lunga.
+Yes	Sì
+No	No
+Time with tremor, by part of the day	Tempo con tremore, per parte della giornata
+Morning (8–12)	Mattina (8–12)
+Afternoon (12–17)	Pomeriggio (12–17)
+Early evening (17–20)	Prima serata (17–20)
+Late evening (20–24)	Tarda serata (20–24)
+too few measurements	troppo poche misurazioni
+No part of the day shows a clear difference.	Nessuna parte della giornata mostra una differenza chiara.
+{}: {} had clearly less tremor.	{}: {} ha avuto chiaramente meno tremore.
+* Fewer than {} days on one of the two: too few days to judge.	* Meno di {} giorni per una delle due: troppo pochi giorni per giudicare.
+Which hand do you write with?	Con quale mano scrive?
+The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.	La mano che usa di più si muove di più durante il giorno, e questo rende il tremore più difficile da misurare. Il rapporto lo indica.
+ (dominant hand)	 (mano dominante)
+ (non-dominant hand)	 (mano non dominante)
+Part of the day	Parte della giornata
+Verdict	Giudizio
+too few days to judge	troppo pochi giorni per giudicare
+clearly less tremor with {}	chiaramente meno tremore con {}
+no clear difference	nessuna differenza chiara
+Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	Percentuale del tempo con tremore, con il numero di misurazioni tra parentesi. Una parte della giornata riceve un giudizio solo con almeno {} giorni per entrambe le impostazioni.

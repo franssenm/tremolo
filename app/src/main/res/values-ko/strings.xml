@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · 지금 기록</string>
+    <string name="widget_description">한 번 눌러 떨림 사건 기록</string>
+    <string name="widget_bad">떨림 심함</string>
+    <string name="widget_good">떨림 약함</string>
+    <string name="widget_side_effect">부작용</string>
+    <string name="widget_rate">오늘 평가</string>
+</resources>

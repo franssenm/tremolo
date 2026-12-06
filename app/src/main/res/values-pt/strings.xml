@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · anotar agora</string>
+    <string name="widget_description">Anote um evento de tremor com um toque</string>
+    <string name="widget_bad">Tremor forte</string>
+    <string name="widget_good">Tremor leve</string>
+    <string name="widget_side_effect">Efeito colateral</string>
+    <string name="widget_rate">Avaliar hoje</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · noter maintenant</string>
+    <string name="widget_description">"Notez un événement lié au tremblement d'un seul geste"</string>
+    <string name="widget_bad">Tremblement fort</string>
+    <string name="widget_good">Tremblement faible</string>
+    <string name="widget_side_effect">Effet indésirable</string>
+    <string name="widget_rate">"Évaluer aujourd'hui"</string>
+</resources>

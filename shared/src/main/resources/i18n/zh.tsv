@@ -1,0 +1,886 @@
+# English<TAB>translation. {} marks a value filled in by the app. \n is a line break.
+Tremor	震颤
+Posture: dystonic pulling	姿势：肌张力障碍性牵拉
+Your tremor range is set to {}–{} Hz, from {} recordings.	您的震颤频率范围已设为 {}–{} Hz，依据 {} 条记录。
+Tremor range not set: it needs at least {} recordings labelled as tremor in which tremor was found ({} so far).	尚未设定震颤频率范围：至少需要 {} 条标记为震颤且检测到震颤的记录（目前 {} 条）。
+Dystonic posture set from {} recording(s).	肌张力障碍姿势已根据 {} 条记录设定。
+Dystonic posture not set: record a "{}" sample first.	尚未设定肌张力障碍姿势：请先记录一条“{}”样本。
+Tremolo logged: {}	Tremolo 已记下：{}
+Tremor bad	震颤严重
+Tremor good	震颤轻微
+Side effect	副作用
+Reminders	提醒
+How was today?	今天怎么样？
+Rate today's tremor, side effects and mood.	请为今天的震颤、副作用和情绪评分。
+Trial finished	测试期已结束
+Your tremor report is ready.	您的震颤报告已生成。
+DBS appointment tomorrow	明天有 DBS 复诊
+Open Tremolo to share the report for your DBS programmer.	请打开 Tremolo，把报告分享给您的 DBS 程控医生。
+Reminder	提醒
+Medication	药物
+Time for {}	到时间了：{}
+Tap Done when finished.	完成后请点按“完成”。
+Tap Taken once you have taken it.	服用后请点按“已服用”。
+Done	完成
+Taken	已服用
+Light	轻量
+about 4 an hour	每小时约 4 次
+Balanced	均衡
+about 8 an hour	每小时约 8 次
+Detailed	详细
+about 15 an hour	每小时约 15 次
+contacts {}	触点 {}
+Left	左侧
+Right	右侧
+Tremolo is not a medical device. Tremor strength is wrist rotation speed in the 3–12 Hz band (degrees per second). Ranges in brackets are 95% confidence intervals. Discuss any change of stimulation with your clinician.	Tremolo 不是医疗器械。震颤强度是指手腕在 3–12 Hz 频段内的转动速度（度/秒）。括号中的范围为 95% 置信区间。对刺激的任何调整，请与您的医生讨论。
+Tremolo summary for clinician	Tremolo 摘要（供医生参考）
+Generated {}. Settings are listed from least to most time with tremor. All finished trials of a setting are combined.	生成于 {}。各设置按有震颤的时间从少到多排列。同一设置的所有已完成测试期已合并。
+Trials / measurements	测试期 / 测量
+ (too few to rely on)	（数量太少，不可靠）
+Patient's own ratings, 0-10 (average)	患者自评，0-10（平均）
+Best setting against each other one	最佳设置与其他各设置的比较
+time with tremor	有震颤的时间
+ percentage points	 个百分点
+How to read this	如何解读
+Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	测量是由智能手表在患者无法预知的随机时刻进行的 20 秒手腕记录，清醒时每小时数次。行走、大幅度运动或睡眠期间的记录不计入。该方法尚未经过临床验证。
+Tremolo report for DBS programming	Tremolo 报告（供 DBS 程控参考）
+Generated {}. Data collected by the patient with a smartwatch and phone. Tremolo is not a medical device and the method has not been clinically validated; see "Method and limits" at the end.	生成于 {}。数据由患者使用智能手表和手机采集。Tremolo 不是医疗器械，该方法尚未经过临床验证；见文末“方法与局限”。
+Watch worn on	手表佩戴于
+{} wrist	{}手腕
+Watch	手表
+, {} Hz gyroscope	，{} Hz 陀螺仪
+, no off-wrist sensor	，无离腕检测传感器
+Period covered	涵盖时段
+Tremor band	震颤频段
+{}–{} Hz (calibrated to this patient)	{}–{} Hz（已针对该患者校准）
+3–12 Hz (not personally calibrated)	3–12 Hz（未做个人校准）
+Smallest tremor counted	计入的最小震颤
+{} °/s RMS wrist rotation	手腕转动 {} °/s（RMS）
+Analysis version	分析版本
+1. Settings tested	1. 已测试的设置
+Listed from least to most time with tremor. Letters are used in the tables below.	按有震颤的时间从少到多排列。字母用于下方各表。
+Side	侧别
+Amplitude (mA)	幅度（mA）
+Pulse width (µs)	脉宽（µs）
+Frequency (Hz)	频率（Hz）
+Contacts	触点
+No stimulation parameters were entered for this setting.	此设置未填写刺激参数。
+Patient's note: {}	患者备注：{}
+Patient's photo of the programmer screen:	患者拍摄的程控仪屏幕照片：
+Data quality {} for the trial of {}: {}	{2} 的测试期数据质量为“{1}”：{3}
+Tested: {}	已测试：{}
+, {} wrist	，{}手腕
+2. Tremor from hidden wrist measurements	2. 隐藏手腕测量得到的震颤
+Time with tremor (95% CI)	有震颤的时间（95% CI）
+Typical strength °/s (95% CI)	典型强度 °/s（95% CI）
+Top 10% above °/s	最强 10% 高于 °/s
+Frequency Hz	频率 Hz
+* Fewer than {} measurements: too few to rely on.	* 少于 {} 次测量：数量太少，不可靠。
+3. Time with tremor by situation and time of day	3. 按情境和一天中时段划分的有震颤的时间
+At rest	静止时
+Hand in use	手在使用时
+Percent of time with tremor, with the number of measurements in brackets. A dash means fewer than five.	有震颤的时间所占百分比，括号内为测量次数。短横线表示少于五次。
+4. Tolerability and the patient's own view	4. 耐受性与患者自己的看法
+Days rated	已评分天数
+Tremor 0–10	震颤 0–10
+Side effects 0–10	副作用 0–10
+Mood 0–10	情绪 0–10
+Side effects logged	已记下的副作用
+"Tremor bad" logged	已记下的“震颤严重”
+Ratings: 0 = none (for mood: very good), 10 = worst.	评分：0 = 无（情绪：非常好），10 = 最严重。
+{}. {}, in the patient's words:	{}. {}（患者原话）：
+{}. Function tests	{}. 功能测试
+Rest test °/s	静止测试 °/s
+Posture test °/s	姿势测试 °/s
+Taps in 15 s	15 秒内点按次数
+Spiral wobble %	螺旋线抖动 %
+Voice wavering %	嗓音波动 %
+Averages, with the number of tests in brackets. Rest and posture tests are 30-second watch recordings the patient started knowingly (tremor-band wrist rotation). The others are done on the phone: alternate tapping of two targets, tracing a spiral (fast deviation from the line as % of its radius), syllable repetition rate, and 2–12 Hz loudness modulation of a held vowel.	均为平均值，括号内为测试次数。静止测试和姿势测试是患者知情并主动开始的 30 秒手表记录（震颤频段内的手腕转动）。其余测试在手机上完成：交替点按两个目标、描画螺旋线（快速偏离线条的幅度，以螺旋半径的百分比表示）、音节重复速率，以及持续发元音时 2–12 Hz 的响度调制。
+{}. Walking	{}. 行走
+Measurements while walking	行走时的测量
+Pace (steps/min)	步频（步/分钟）
+Arm swing °/s	摆臂 °/s
+Medians, for the arm wearing the watch. Reduced arm swing or slower pace can accompany some settings.	均为中位数，针对佩戴手表的手臂。某些设置下可能出现摆臂减少或步频变慢。
+{}. Statistical comparison with setting A	{}. 与设置 A 的统计比较
+Method and limits	方法与局限
+Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resampled to 50 Hz, on the arm stated above. Watch models differ in sensor noise, so compare settings measured with the same watch.	传感器：佩戴在手腕上的 Wear OS 智能手表，三轴陀螺仪和加速度计，重采样至 50 Hz，佩戴于上文所述的手臂。不同型号手表的传感器噪声不同，因此请比较用同一块手表测得的设置。
+Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	采样：在患者清醒时段内，以大约 8 至 22 分钟的随机间隔进行 20 秒记录。患者无法得知何时在记录，并且在测试期（或包含多种设置的整个计划）结束之前看不到任何结果。
+Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope signal. Strength is RMS angular velocity in that band. Rhythms explained by walking, harmonics of slower movement, impacts or broadband movement are rejected.	震颤：陀螺仪信号的震颤频段内持续（3 秒或更长）的窄带节律。强度为该频段内的 RMS 角速度。可由行走、较慢运动的谐波、撞击或宽带运动解释的节律会被排除。
+Excluded: recordings while walking or during large movement, and moments when the watch was off the wrist or charging.	排除：行走或大幅度运动期间的记录，以及手表未戴在手腕上或正在充电的时刻。
+Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	睡眠：睡眠期间的记录被排除，因为震颤在睡眠中会停止，否则这些记录会稀释结果。如果患者已关联手表的睡眠监测，睡眠时间取自该数据；否则取自连续三次或更多次没有任何手臂运动、且跨度至少 45 分钟的记录。
+Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in time are not independent, so true uncertainty is somewhat larger.	不确定性：95% 置信区间通过对记录进行自助法（bootstrap）重采样得到。时间相近的记录并非相互独立，因此真实的不确定性会略大一些。
+Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	局限：只测量一侧手臂；不规则（抽动样）的肌张力障碍性震颤可能被低估；阈值为工程估计值，未经临床验证；除非患者使用了计划，否则各设置不一定按随机顺序或在相同的日常条件下测试；设置之间可能存在延续效应。
+Share report	分享报告
+Tremolo trial report	Tremolo 测试期报告
+Few measurements were collected, so these numbers are uncertain.	收集到的测量较少，因此这些数字不太确定。
+Results	结果
+Measurements	测量
+Data quality: {}	数据质量：{}
+By situation	按情境
+{} ({} checks)	{}（{} 次测量）
+{} of time, {} °/s	{} 的时间，{} °/s
+Time with tremor by hour of day	一天中各小时有震颤的时间
+Time with tremor by day	各天有震颤的时间
+Guided tests	引导测试
+not analysable	无法分析
+{} °/s at {} Hz, {} of time	{} °/s，频率 {} Hz，{} 的时间
+Hand tests on the phone	手机上的手部测试
+Daily ratings (0 = none, 10 = worst)	每日评分（0 = 无，10 = 最严重）
+tremor {}, side effects {}, mood {}{}	震颤 {}，副作用 {}，情绪 {}{}
+Logged events	已记下的事件
+whole trial {}{}	整个测试期 {}{}
+Pale bars rest on fewer than {} measurements.	浅色柱形所依据的测量少于 {} 次。
+A dot means nothing was measured.	圆点表示没有测量数据。
+Hidden checks used	已使用的隐藏测量
+Left out: asleep	未计入：睡眠中
+Left out: walking	未计入：行走
+Left out: other large movement	未计入：其他大幅度运动
+Skipped: watch off the wrist	已跳过：手表未戴在手腕上
+Skipped: watch charging	已跳过：手表在充电
+Could not be analysed	无法分析
+Only {} usable measurements; at least {} are needed to compare settings.	仅有 {} 次可用测量；比较不同设置至少需要 {} 次。
+The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	手表只完成了计划测量的 {}。手表为了省电会推迟后台工作，电量低或手表离手机太远会使情况更明显。延长测试期可以弥补。
+{} of the checks were skipped because the watch was off the wrist or charging.	有 {} 的测量因手表未戴在手腕上或正在充电而被跳过。
+{} of the waking measurements found the arm completely motionless. Either the arm was resting very often, or the watch was lying somewhere instead of being worn; these count as "no tremor".	在清醒时的测量中，有 {} 显示手臂完全不动。可能是手臂经常处于静止，也可能是手表被放在某处而没有佩戴；这些都计为“无震颤”。
+Covers less than two days, so day-to-day variation is not captured.	涵盖不足两天，因此无法反映每天之间的差异。
+Good	良好
+Fair	一般
+Thin	不足
+Hours the watch was set to measure	设定手表测量的小时数
+Checks planned / made	测量：计划 / 完成
+Checks per hour	每小时测量次数
+Days with measurements	有测量的天数
+Fewest usable on one day	单日最少可用测量
+Hours of the day covered	一天中涵盖的小时数
+Awake with the arm completely motionless	清醒且手臂完全不动
+Measured while asleep (left out)	睡眠中测得（未计入）
+{}, tremor {}	{}，震颤 {}
+ of the time	 的时间
+Time with tremor	有震颤的时间
+Checks that found tremor	发现震颤的测量
+Typical tremor strength	典型震颤强度
+Strongest 10% of checks above	最强的 10% 测量高于
+Tremor frequency	震颤频率
+At rest in dystonic posture (experimental)	静止时处于肌张力障碍姿势（实验性）
+Irregular movement at rest (experimental)	静止时的不规则运动（实验性）
+Walking pace ({} checks)	行走步频（{} 次测量）
+{} steps/min	{} 步/分钟
+Arm swing while walking	行走时的摆臂
+Setting {}	设置 {}
+Unknown setting	未知设置
+tremor {}, side effects {}, mood {} ({} days)	震颤 {}，副作用 {}，情绪 {}（{} 天）
+ ({} wrist)	（{}手腕）
+Medication taken	已服用药物
+{} h {} min	{} 小时 {} 分钟
+Rest test	静止测试
+Posture test	姿势测试
+Hidden check	隐藏测量
+Debug capture	调试记录
+Arm at rest	手臂静止
+Arm in use	手臂在使用
+Large movement	大幅度运动
+Walking	行走
+No measurements to show yet.	暂无可显示的测量。
+Bar chart. {}	柱状图。{}
+Tap a bar to read it.{}	点按柱形可查看数值。{}
+ The line marks the {}: {}.	横线表示{}：{}。
+ Pale bars rest on fewer than {} measurements.	浅色柱形所依据的测量少于 {} 次。
+ A dot means nothing was measured.	圆点表示没有测量数据。
+{}: nothing was measured.	{}：没有测量数据。
+Hide the numbers	隐藏数字
+Show the numbers	显示数字
+not measured	未测量
+Back	返回
+Still, no tremor	静止，无震颤
+Tremor, hand resting	震颤，手静止时
+Tremor, arms held out	震颤，双臂平举
+Tremor while using hand	用手时震颤
+Typing, no tremor	打字，无震颤
+Handshake or waving	握手或挥手
+Eating or drinking, no tremor	吃饭或喝水，无震颤
+Brushing teeth	刷牙
+Posture: relaxed	姿势：放松
+Calibrate	校准
+Every tremor is different. Here you show the watch what your tremor looks like, and what your everyday movements look like, so it can tell them apart. A few minutes here makes every later result more trustworthy.	每个人的震颤都不一样。在这里，您让手表了解您的震颤是什么样子，以及您的日常动作是什么样子，这样它才能把两者区分开。在这里花几分钟，会让以后的每个结果都更可信。
+Best done before a trial rather than during one: these recordings show you results straight away, and changing the calibration re-scores measurements already taken.	最好在测试期开始之前完成，而不是在测试期中：这些记录会立刻向您显示结果，而且更改校准会对已完成的测量重新判定。
+Your watch	您的手表
+  ·  {} readings a second	  ·  每秒 {} 次读数
+This watch has everything Tremolo needs.	这款手表具备 Tremolo 所需的一切。
+Teach and check the analysis	训练并检验分析
+Pick what you are about to do, tap Record, then do exactly that for 20 seconds. Each recording is scored against what the analysis decided.	选择您接下来要做的动作，点按“记录”，然后在 20 秒内只做这个动作。每条记录都会与分析的判定结果进行对照。
+Recording "{}" for 20 seconds…	正在记录“{}”，共 20 秒…
+Watch not reachable.	无法连接手表。
+Record labelled sample	记录带标记的样本
+Personal calibration	个人校准
+Learns your own tremor frequency from the recordings labelled as tremor, and your dystonic wrist posture from a posture recording. Everything stored is then re-analysed.	从标记为震颤的记录中学习您自己的震颤频率，并从一条姿势记录中学习您的肌张力障碍手腕姿势。之后，所有已保存的数据都会重新分析。
+Tremor range now: {}–{} Hz	当前震颤频率范围：{}–{} Hz
+Tremor range now: not calibrated (any 3–12 Hz rhythm can count)	当前震颤频率范围：未校准（任何 3–12 Hz 的节律都可能被计入）
+Dystonic posture: set	肌张力障碍姿势：已设定
+Dystonic posture: not set	肌张力障碍姿势：未设定
+Calibration cleared.	校准已清除。
+Clear	清除
+Sensitivity	灵敏度
+How faint a tremor still counts. If your labelled "no tremor" recordings are scored as tremor, lower it; if a tremor you can feel is missed, raise it.	决定多微弱的震颤仍会被计入。如果您标记为“无震颤”的记录被判定为震颤，请调低；如果您能感觉到的震颤被漏掉，请调高。
+Only strong	仅强震颤
+Normal	正常
+Also faint	包括微弱震颤
+Re-scoring…	正在重新判定…
+Sensitivity set to "{}". Everything stored was re-scored.	灵敏度已设为“{}”。所有已保存的数据都已重新判定。
+Other tools	其他工具
+A trial is already running.	已有测试期在进行。
+Debug trial	调试测试期
+Started a 10-minute trial with a capture about every minute.	已开始一个 10 分钟的测试期，大约每分钟记录一次。
+10-min fast trial	10 分钟快速测试期
+Checked the watch for pending data.	已检查手表上待传输的数据。
+Fetch pending data	获取待传输的数据
+Latest recording: strength by frequency (1–20 Hz)	最近一条记录：各频率的强度（1–20 Hz）
+Recent recordings	最近的记录
+Nothing received yet.	尚未收到任何数据。
+Timeline letters, one per second: T tremor-like, Q quiet, W walking, H harmonic of a slow rhythm, S tail of slow movement, B broadband jitter, I impact.	时间线字母，每秒一个：T 类似震颤，Q 安静，W 行走，H 慢节律的谐波，S 慢动作的尾部，B 宽带抖动，I 撞击。
+No labelled recordings yet.	暂无带标记的记录。
+Agreement: {} of {} recordings	一致：{}/{} 条记录
+{} of {} right	{}/{} 正确
+Disagreements	不一致
+{}: analysis said {}	{}：分析结果为 {}
+no tremor	无震颤
+Discard	丢弃
+Not analysable	无法分析
+{}  ·  tremor {}	{}  ·  震颤 {}
+No capture to show yet.	暂无可显示的记录。
+Shaded area is the 3–12 Hz tremor band. Peak at {} Hz.	阴影区域为 3–12 Hz 震颤频段。峰值在 {} Hz。
+What Tremolo does	Tremolo 的作用
+It measures the tremor in your arm with your watch while one DBS setting is active, so you and your clinician can see which setting really works best.	在某一种 DBS 设置生效期间，它用您的手表测量您手臂的震颤，让您和您的医生看到哪种设置确实效果最好。
+The watch measures for 20 seconds at moments you cannot predict. Knowing you are being measured changes a tremor, so not knowing gives a truer picture.	手表会在您无法预知的时刻测量 20 秒。知道自己正在被测量会改变震颤，所以不知道时得到的情况更真实。
+Before your first trial	第一个测试期之前
+Wear the watch on the arm with the tremor, snug enough that it does not slide.	把手表戴在有震颤的那只手臂上，松紧以不滑动为宜。
+Open Calibrate and make a few recordings of your tremor, and a few of everyday things without tremor such as eating or typing. Then tap Calibrate. This teaches the app what your tremor looks like.	打开“校准”，记录几次您的震颤，再记录几次没有震颤的日常动作，例如吃饭或打字。然后点按“校准”。这样应用就能了解您的震颤是什么样子。
+Add each DBS setting you want to test. A photo of the programmer screen is enough.	添加您想测试的每一种 DBS 设置。拍一张程控仪屏幕的照片就够了。
+Testing one setting	测试一种设置
+Switch your DBS to the setting, then start a trial. A week is a good length; a day is too short to trust.	把您的 DBS 切换到该设置，然后开始一个测试期。一周是合适的长度；一天太短，结果不可靠。
+If you only just switched, choose a settling-in time so the old setting can fade first.	如果您刚刚切换，请选择一段适应时间，让原设置的作用先消退。
+While the trial runs you see no results. That is on purpose. Wear the watch as much as you can and charge it at a regular time.	测试期进行期间您看不到结果。这是有意安排的。请尽量多佩戴手表，并在固定时间充电。
+Log what you notice: side effects, bad moments, medication. Rate each day in the evening.	记下您注意到的情况：副作用、状态不好的时刻、用药。每天晚上为当天评分。
+Comparing settings	比较设置
+When trials of two settings are finished, Compare shows them side by side and says whether the difference is larger than chance.	当两种设置的测试期都结束后，“比较”会把它们并排显示，并说明差异是否大于偶然波动。
+Better still, use a plan: it tests each setting more than once in a random order, which separates a real difference from a good or bad week.	更好的做法是使用计划：它按随机顺序把每种设置测试不止一次，从而把真实的差异与某一周状态好坏区分开。
+At your appointment	复诊时
+From Compare, share the report for your DBS programmer. It lists each setting with its parameters, tremor, side effects and test results.	请在“比较”中分享供 DBS 程控医生使用的报告。报告列出每种设置及其参数、震颤、副作用和测试结果。
+Only change your stimulation in the ways your clinician has allowed.	只能按您的医生允许的方式调整刺激。
+Your data	您的数据
+Everything stays on your phone and watch. Nothing is sent anywhere unless you share a report or save a backup yourself.	所有数据都保存在您的手机和手表上。除非您自己分享报告或保存备份，否则不会发送到任何地方。
+Save a backup from Settings now and then, and before changing phones.	请不时在“设置”中保存备份，更换手机前也请保存。
+How Tremolo works	Tremolo 的工作方式
+Got it	知道了
+Finger tapping	手指点按
+Spiral drawing	画螺旋线
+Hand and speech tests	手部和言语测试
+Short tests of hand control and speech. Settings can trade tremor against control, speed and clear speech, and these put a number on that. Do the hand tests with the hand that has the tremor. Tests done during a trial appear in its report.	针对手部控制和言语的简短测试。不同设置可能需要在震颤与控制力、速度和言语清晰度之间有所取舍，这些测试把这一点用数字表示出来。手部测试请用有震颤的那只手完成。测试期内完成的测试会出现在该测试期的报告中。
+Finger tapping (15 seconds)	手指点按（15 秒）
+Draw a spiral	画一条螺旋线
+Speech test	言语测试
+% wobble	% 抖动
+ per s	/秒
+% wavering	% 波动
+{} over time	{}随时间的变化
+Recent results	最近的结果
+{} taps in 15 s, rhythm variation {}%	15 秒内点按 {} 次，节奏变异 {}%
+Finish	结束
+With one finger of the hand that has the tremor, tap the two buttons in turn, as fast and evenly as you can. The clock starts on your first tap.	用有震颤的那只手的一根手指，轮流点按两个按钮，尽量快而均匀。计时从您第一次点按开始。
+15 seconds	15 秒
+{} s left   ·   {} taps	剩余 {} 秒   ·   {} 次点按
+Tap	点按
+With a finger of the hand that has the tremor, trace the spiral from the centre outwards in one go, without resting your hand on the phone.	用有震颤的那只手的一根手指，从中心向外一笔描完螺旋线，手不要靠在手机上。
+That was too short to score. Trace at least two full turns.	太短，无法评分。请至少描满两整圈。
+wobble {}%, off the line {}%, {} s	抖动 {}%，偏离线条 {}%，{} 秒
+Wobble is the shaky part of the line; lower is steadier.	抖动是线条中发颤的部分；数值越低越稳。
+Setting	设置
+Settings	设置
+No trial running	没有进行中的测试期
+Switch your DBS to the setting you want to test, then start a trial. The watch measures your tremor at moments you cannot predict.	把您的 DBS 切换到想测试的设置，然后开始一个测试期。手表会在您无法预知的时刻测量您的震颤。
+Start a trial	开始测试期
+Plan several settings	计划测试多种设置
+DBS appointment today	今天有 DBS 复诊
+DBS appointment in {} days	{} 天后有 DBS 复诊
+Reports to share	可分享的报告
+Remove appointment	删除复诊
+Log event	记下事件
+Rate today	为今天评分
+Medications	药物
+Tests	测试
+Timeline	时间线
+Compare	比较
+Finished trials	已完成的测试期
+Locked until the plan is finished	计划完成前保持锁定
+View report	查看报告
+No measurements have arrived from the watch for a while. Check that it is on your wrist, charged, and near the phone.	已有一段时间没有收到手表的测量数据。请检查手表是否戴在手腕上、电量充足并且在手机附近。
+The watch has been off your wrist for much of the last day. The more you wear it, the more reliable the result.	过去一天里，手表有很长时间没有戴在手腕上。佩戴得越多，结果越可靠。
+{}\n\nThe watch buzzes once when recording starts (in about 5 seconds) and twice when it ends, 30 seconds later.	{}\n\n记录开始时（大约 5 秒后）手表振动一次，30 秒后结束时振动两次。
+The watch is not reachable right now. Check that it is on and nearby.	目前无法连接手表。请检查手表是否已开机并在附近。
+Trial running	测试期进行中
+Settling in	适应中
+measuring starts in {}	{} 后开始测量
+Time left	剩余时间
+Ends	结束时间
+Connected	已连接
+Not reachable	无法连接
+Checking…	正在检查…
+Results stay hidden until the trial ends, so they cannot influence you.	测试期结束前结果保持隐藏，以免影响您。
+Sit down and rest your hand in your lap.	请坐下，把手放在腿上休息。
+Hold both arms straight out in front of you.	双臂向前伸直平举。
+End trial early	提前结束测试期
+End this trial now?	现在结束这个测试期吗？
+Monitoring stops and the report is made from what was collected so far.	监测将停止，并根据目前已收集的数据生成报告。
+End trial	结束测试期
+Keep running	继续进行
+Guided test	引导测试
+OK	确定
+Today: {}	今天：{}
+Your own impression of today. It is kept next to the watch measurements in the report.	您自己对今天的印象。它会在报告中与手表测量结果并列显示。
+Side effects	副作用
+Mood	情绪
+very good	非常好
+very bad	非常差
+Note (optional)	备注（可选）
+Save	保存
+Switched program	已切换程序
+Caffeine	咖啡因
+Alcohol	饮酒
+Stress	压力
+Exercise	运动
+Poor sleep	睡眠不佳
+Other	其他
+ON	“开”期
+OFF	“关”期
+Dyskinesia	异动症
+Freezing	冻结
+Event log	事件日志
+Note things that can change your tremor. They are listed in the trial report.	记下可能改变震颤的事情。它们会列在测试期报告中。
+Speak the note instead of typing	用语音说出备注，不必打字
+Log it now	立即记下
+Recent	最近
+Delete	删除
+Backup saved.	备份已保存。
+The backup could not be saved.	无法保存备份。
+That file is not a Tremolo backup. Nothing was changed.	该文件不是 Tremolo 备份。未做任何更改。
+Welcome to Tremolo	欢迎使用 Tremolo
+Tremolo measures your tremor with your watch while you test a DBS setting, at moments you cannot predict, and reports the result when the trial ends.	在您测试某种 DBS 设置期间，Tremolo 用您的手表在您无法预知的时刻测量震颤，并在测试期结束时报告结果。
+What is your DBS for?	您因什么疾病使用 DBS？
+Dystonia	肌张力障碍
+Parkinson's	帕金森病
+Essential tremor	特发性震颤
+Dystonia can take days to respond to a new setting, so trials default to a week with a day of settling-in first. You can change both for every trial.	肌张力障碍对新设置的反应可能需要数天，因此测试期默认为一周，并先有一天适应时间。每个测试期您都可以更改这两项。
+Used only to suggest how long a trial and its settling-in time should be. You can change both for every trial.	仅用于建议测试期及其适应时间的长度。每个测试期您都可以更改这两项。
+Which wrist wears the watch?	手表戴在哪只手腕上？
+Wear it on the arm with the tremor.	请戴在有震颤的那只手臂上。
+Waking hours	清醒时段
+The watch only measures between these times.	手表只在这两个时间之间测量。
+Wake up	起床
+Go to bed	就寝
+Measure at night too (uses more watch battery)	夜间也测量（更耗手表电量）
+How often to measure	测量频率
+{}: {}, each 20 seconds long, at moments you cannot predict. More checks give firmer results in fewer days but use more watch battery. To protect the battery the watch halves the pace below 30% charge and quarters it below 15%. A trial that is already running keeps the pace it started with.	{}：{}，每次 20 秒，在您无法预知的时刻进行。测量越多，用更少的天数就能得到更可靠的结果，但更耗手表电量。为保护电池，电量低于 30% 时手表会把测量频率减半，低于 15% 时减至四分之一。已在进行的测试期保持开始时的频率。
+Everyday monitoring	日常监测
+Also measure on days without a trial, to build your tremor timeline	在没有测试期的日子也测量，以建立您的震颤时间线
+During a trial the timeline is hidden, so it cannot influence you.	测试期内时间线会隐藏，以免影响您。
+End-of-day rating reminder	每日评分提醒
+Remind me at	提醒时间
+Changes to waking hours apply to the next trial you start.	清醒时段的更改将用于您开始的下一个测试期。
+Backup	备份
+Save everything (trials, measurements, log, settings) to one file, for example before changing phones.	把所有内容（测试期、测量、日志、设置）保存到一个文件中，例如在更换手机之前。
+Save a backup file	保存备份文件
+Restore from a backup file	从备份文件恢复
+Replace everything with the backup?	用备份替换所有内容吗？
+All data now in the app is replaced by what is in the backup file. This cannot be undone.	应用中现有的所有数据将被备份文件中的内容替换。此操作无法撤销。
+Choose backup file	选择备份文件
+Cancel	取消
+Only change programs or settings within what your clinician has allowed. All data stays on this phone unless you export a report.	只能在您的医生允许的范围内更换程序或设置。除非您导出报告，否则所有数据都保留在这部手机上。
+Get started	开始使用
+Medications and reminders	药物和提醒
+Taken doses are added to your event log and shown in trial reports. Reminders also appear on your watch, where you can tap Taken.	每次服药都会记入您的事件日志，并显示在测试期报告中。提醒也会出现在手表上，您可以在手表上点按“已服用”。
+No set times	无固定时间
+Reminders at {}	提醒时间：{}
+Taken at {}	服用时间：{}
+ (reminders off)	（提醒已关闭）
+Logged {} at {}	已记下 {}（{}）
+Done now	刚刚完成
+Taken now	刚刚服用
+Edit	编辑
+Add a medication or reminder	添加药物或提醒
+Add medication	添加药物
+Edit medication	编辑药物
+Name	名称
+Dose, e.g. 100 mg (optional)	剂量，例如 100 mg（可选）
+This is not a medication (e.g. recharge my DBS)	这不是药物（例如给我的 DBS 充电）
+Times of day	每日时间
+Dose {}	剂量 {}
+Remove	移除
+Add a time	添加时间
+Remind me at these times	在这些时间提醒我
+Reminders can arrive a few minutes late when the phone is idle.	手机闲置时，提醒可能会晚几分钟。
+Delete this medication	删除此药物
+Tremor timeline	震颤时间线
+{} days	{} 天
+A trial or plan is running, so everything since {} stays hidden until it ends.	有测试期或计划正在进行，因此 {} 之后的所有内容在其结束前保持隐藏。
+No measurements in this period yet. They come from trials, and from everyday monitoring if you switch it on in Settings.	这段时间内还没有测量。测量来自测试期；如果您在“设置”中开启日常监测，也来自日常监测。
+Measurements used	已使用的测量
+whole period	整个时段
+Tremor strength by day	各天的震颤强度
+Typical day: time with tremor by hour	典型的一天：各小时有震颤的时间
+Sleep the night before	前一晚的睡眠
+After nights shorter than {} h ({} nights)	睡眠不足 {} 小时的夜晚之后（{} 晚）
+{} of time with tremor	{} 的时间有震颤
+After longer nights ({} nights)	睡眠较长的夜晚之后（{} 晚）
+Time with tremor by hours since a medication dose	按服药后小时数划分的有震颤的时间
+{} after a dose	服药后 {}
+Patterns in your log	日志中的规律
+In the 2 hours after "{}" ({} times)	“{}”之后的 2 小时内（{} 次）
+{} of time with tremor, against {} otherwise	有震颤的时间占 {}，其他时候为 {}
+These are coincidences in your own data, not proof of cause. They need at least three logged events and eight measurements on each side to show up.	这些只是您自己数据中的巧合，并不能证明因果关系。至少要有三次已记下的事件，并且两边各有八次测量，才会显示。
+Days with few measurements are unreliable; a day with a dot had none. Measurements taken while walking or in large movement are left out.	测量较少的日子不可靠；带圆点的日子没有测量。行走或大幅度运动时的测量未计入。
+Pick at least two settings above and enter how many days are left.	请在上方至少选择两种设置，并填写还剩多少天。
+There is too little time to test {} settings with {} h of settling-in each. Choose fewer settings or a shorter settling-in time.	时间不够测试 {} 种设置（每种 {} 小时适应时间）。请减少设置数量或缩短适应时间。
+With more time each setting could be tested twice, which is more reliable. 	如果时间更充裕，每种设置可以测试两次，这样更可靠。
+You will get a reminder the evening before.	前一天晚上您会收到提醒。
+A plan tests each setting more than once, in a random order. Repeating is what separates a real difference from a good or bad week. Results stay locked until the whole plan is finished.	计划会按随机顺序把每种设置测试不止一次。正是重复测试，才能把真实的差异与某一周状态好坏区分开。整个计划完成之前，结果保持锁定。
+1. Settings to compare (pick at least two)	1. 要比较的设置（至少选两种）
+Add a setting	添加设置
+2. How many times each?	2. 每种测试几次？
+Once	一次
+{} times	{} 次
+3. Length of each block	3. 每个阶段的长度
+Hours	小时
+Days	天
+4. Settling-in time after each switch	4. 每次切换后的适应时间
+Nothing is measured during this time, so the previous setting's effect can fade. Ask your clinician how long your settings take to settle.	这段时间内不进行测量，让上一种设置的作用得以消退。请向您的医生询问您的设置需要多长时间才能稳定。
+None	无
+Fit to an appointment (optional)	配合复诊安排（可选）
+If you see your DBS programmer soon, enter the days until then and the plan is sized to finish in time, with the report ready to share.	如果您不久后要见 DBS 程控医生，请填写距离复诊的天数，计划会据此安排，以便按时完成，并准备好可分享的报告。
+Days left	剩余天数
+Fit the plan	调整计划
+5. Blinding	5. 设盲
+A helper switches the settings, and the app hides their names from me	由协助者切换设置，应用对我隐藏设置名称
+{} blocks, about {}	{} 个阶段，约 {}
+ in total.	（合计）。
+Create plan	创建计划
+the next setting	下一种设置
+Plan in progress	计划进行中
+Block {} of {} is running	正在进行第 {} 个阶段，共 {} 个
+{} of {} blocks done	已完成 {}/{} 个阶段
+Ask your helper to switch your DBS to the next setting, without telling you which.	请您的协助者把 DBS 切换到下一种设置，不要告诉您是哪一种。
+Helper: show the next setting	协助者：显示下一种设置
+Next: switch your DBS to	下一步：把您的 DBS 切换到
+Switched: start the next block	已切换：开始下一个阶段
+Results stay locked until the plan is finished.	计划完成之前，结果保持锁定。
+Stop this plan	停止此计划
+For the helper only	仅供协助者查看
+Switch the DBS to:\n\n{}\n\nDo not say which one it is, then close this.	请把 DBS 切换到：\n\n{}\n\n不要说出是哪一种，然后关闭此窗口。
+Close	关闭
+Stop this plan?	停止此计划吗？
+The blocks already finished become normal trials and their results unlock.	已完成的阶段会变为普通测试期，其结果将解锁。
+Stop plan	停止计划
+Keep going	继续
+Trial report	测试期报告
+This trial could not be found.	找不到这个测试期。
+This trial is still running. The report unlocks when it ends.	这个测试期仍在进行。结束后报告才会解锁。
+This trial is part of a plan that is still running. Its results unlock when the whole plan is finished, so earlier blocks cannot influence later ones.	这个测试期属于一个仍在进行的计划。整个计划完成后其结果才会解锁，以免前面的阶段影响后面的阶段。
+Share PDF	分享 PDF
+Export CSV	导出 CSV
+Only {} usable measurements were collected. Treat these numbers as a rough impression; at least {} are needed for a comparison.	只收集到 {} 次可用测量。请把这些数字看作粗略印象；进行比较至少需要 {} 次。
+Enough measurements, spread well over the trial.	测量次数足够，并且在测试期内分布均匀。
+whole trial	整个测试期
+Your daily ratings (0 = none, 10 = worst)	您的每日评分（0 = 无，10 = 最严重）
+Tremor {}, side effects {}, mood {}{}	震颤 {}，副作用 {}，情绪 {}{}
+Compare settings	比较设置
+Finish trials of at least two different settings to compare them. Trials inside a running plan stay locked until the plan ends.	至少完成两种不同设置的测试期后才能比较。进行中的计划内的测试期在计划结束前保持锁定。
+Report for my DBS programmer	给我的 DBS 程控医生的报告
+Settings are listed from least to most time with tremor. All finished trials of the same setting are combined. Pick two to compare.	各设置按有震颤的时间从少到多排列。同一设置的所有已完成测试期已合并。请选择两种进行比较。
+{} trial(s)  ·  {} measurements	{} 个测试期  ·  {} 次测量
+Your ratings (average)	您的评分（平均）
+Compare as A	作为 A 比较
+Compare as B	作为 B 比较
+Share summary for my clinician	分享供我的医生参考的摘要
+The summary is a short overview in plain language. The programmer report is the technical version: stimulation parameters, tables with confidence intervals, side effects, function tests and the method.	摘要是用通俗语言写的简短概览。程控报告是技术版本：刺激参数、带置信区间的表格、副作用、功能测试和方法。
+Not enough measurements to compare {} (each setting needs at least {}).	测量次数不足，无法比较{}（每种设置至少需要 {} 次）。
+No clear difference in {}.	在{}上没有明显差异。
+{} had less {}: {}{} lower (likely between {} and {}{}).	{} 的{}数值更低：低 {}{}（很可能在 {} 到 {}{} 之间）。
+A: {}  vs  B: {}	A：{}  对比  B：{}
+tremor strength	震颤强度
+This compares only the watch measurements. Side effects, speech, mood and how you felt matter too; check your ratings above.	这里只比较手表测量结果。副作用、言语、情绪和您的感受同样重要；请查看上方您的评分。
+That picture could not be read.	无法读取这张图片。
+Photo of the programmer screen	程控仪屏幕照片
+Quicker than typing: photograph the screen of your programmer or remote that shows this setting. The photo is added to the report for your DBS programmer.	比打字更快：给显示此设置的程控仪或遥控器屏幕拍照。照片会加入给 DBS 程控医生的报告。
+Photo of the programmer screen for this setting	此设置的程控仪屏幕照片
+No camera app was found.	未找到相机应用。
+Take photo	拍照
+No photo picker was found.	未找到照片选择器。
+Choose photo	选择照片
+Remove photo	删除照片
+Sleep	睡眠
+Tremor is often worse after a short night. If your watch's sleep tracking is shared with Health Connect (for a Pixel Watch: Fitbit app, then Health Connect in its settings), the timeline can compare tremor after shorter and longer nights. Tremolo only reads sleep times, and they stay on this phone.	睡眠时间短的夜晚之后，震颤往往更重。如果您手表的睡眠监测已与 Health Connect 共享（Pixel Watch：先打开 Fitbit 应用，再在其设置中找到 Health Connect），时间线就可以比较睡眠较短和较长的夜晚之后的震颤。Tremolo 只读取睡眠时间，这些数据保留在这部手机上。
+Health Connect is not available on this phone.	这部手机无法使用 Health Connect。
+Sleep data is linked.	睡眠数据已关联。
+Link sleep data	关联睡眠数据
+Speech: pa-ta-ka	言语：pa-ta-ka
+Speech: held note	言语：持续发音
+The microphone could not be used. Close other apps that are recording and try again.	无法使用麦克风。请关闭其他正在录音的应用后重试。
+{} syllables a second, rhythm variation {}%	每秒 {} 个音节，节奏变异 {}%
+held {} s, loudness wavering {}% at {} Hz	持续 {} 秒，响度波动 {}%，频率 {} Hz
+That was too quiet or too short to measure. Hold the phone about a hand's width from your mouth, in a quiet room, and try again.	声音太小或时间太短，无法测量。请在安静的房间里，把手机放在离嘴约一掌宽的位置，然后重试。
+Two short voice tasks of {} seconds each. Do them in a quiet room with the phone about a hand's width from your mouth, the same way every time.	两项简短的发声任务，每项 {} 秒。请在安静的房间里完成，手机离嘴约一掌宽，每次都用同样的方式。
+Only loudness over time is measured. The sound itself is never saved and never leaves the phone.	只测量响度随时间的变化。声音本身从不保存，也从不离开手机。
+Allow the microphone	允许使用麦克风
+Recording… {} s left	正在记录… 剩余 {} 秒
+Keep going: pa-ta-ka-pa-ta-ka…	继续：pa-ta-ka-pa-ta-ka…
+Keep the note going: aaah…	保持发音：啊——…
+1. Pa-ta-ka	1. Pa-ta-ka
+Tap the button, then say "pa-ta-ka" over and over, as fast and as clearly as you can, until it stops.	点按按钮，然后反复说“pa-ta-ka”，尽量快而清晰，直到停止为止。
+Start pa-ta-ka	开始 pa-ta-ka
+2. Held note	2. 持续发音
+Tap the button, take a breath and say "aaah" at a steady, comfortable loudness for as long as you can.	点按按钮，吸一口气，然后以平稳、舒适的音量说“啊——”，尽量持续久一些。
+Start held note	开始持续发音
+Faster and more even pa-ta-ka is better. Less loudness wavering means a steadier voice.	pa-ta-ka 越快越均匀越好。响度波动越小，说明嗓音越稳。
+New trial	新测试期
+1. Which DBS setting are you testing?	1. 您要测试哪种 DBS 设置？
+Add the setting you are about to test, for example "Program B".	添加您要测试的设置，例如“程序 B”。
+2. How long should the trial run?	2. 测试期应持续多久？
+Longer trials give more reliable results. Tremor changes from day to day, so a week shows much more than a day, and a comparison needs at least 30 measurements.	测试期越长，结果越可靠。震颤每天都有变化，所以一周比一天能说明的多得多，而且进行比较至少需要 30 次测量。
+3. Settling-in time	3. 适应时间
+If you have only just switched to this setting, let it settle before measuring starts. Choose None if you have been on it for a while already.	如果您刚刚切换到这种设置，请在开始测量前先让它稳定下来。如果您已经使用了一段时间，请选择“无”。
+4. Before you start	4. 开始之前
+Make sure your DBS is already on this setting, and wear the watch as much as you can during the trial. Which wrist is the watch on?	请确认您的 DBS 已处于这种设置，并在测试期内尽量多佩戴手表。手表戴在哪只手腕上？
+Left wrist	左手腕
+Right wrist	右手腕
+Results from different wrists are kept apart, so you can test each arm in turn.	不同手腕的结果分开保存，这样您可以轮流测试每只手臂。
+Start trial	开始测试期
+Add setting	添加设置
+Edit setting	编辑设置
+Name, e.g. Program B	名称，例如“程序 B”
+Everything below is optional. A photo of the programmer screen is the quickest; typed details also appear in the tables of the reports.	以下各项均为可选。拍一张程控仪屏幕的照片最快；手动输入的详细信息还会出现在报告的表格中。
+Left side of the brain	左侧大脑
+Right side of the brain	右侧大脑
+Notes	备注
+left	左
+right	右
+left wrist	左手腕
+right wrist	右手腕
+tremor	震颤
+Tremolo trial	Tremolo 测试期
+Tremolo is active	Tremolo 正在运行
+Tap to resume monitoring	点按以恢复监测
+Note	备注
+Logged note: {}	已记下备注：{}
+Logged: {}	已记下：{}
+Could not log. Try again.	未能记下。请重试。
+Log now	立即记下
+Voice input is not available on this watch.	这款手表无法使用语音输入。
+Voice note	语音备注
+Rest your hand in your lap. Recording runs from the buzz to the double buzz.	把手放在腿上休息。记录从一次振动开始，到连续两次振动结束。
+Hold both arms straight out. Recording runs from the buzz to the double buzz.	双臂向前伸直平举。记录从一次振动开始，到连续两次振动结束。
+Not monitoring. Start a trial from the phone app.	未在监测。请在手机应用中开始一个测试期。
+Everyday monitoring is on.	日常监测已开启。
+Trial running until {}	测试期进行至 {}
+Stressed	有压力
+Tired	疲劳
+Logged at {}	已于 {} 记下
+Med taken	已服药
+Log a tremor event	记下一次震颤事件
+Log	记下
+This watch has no gyroscope (rotation sensor), which Tremolo needs. It cannot measure tremor.	这款手表没有陀螺仪（转动传感器），而 Tremolo 需要它。这款手表无法测量震颤。
+This watch has no accelerometer, which Tremolo needs.	这款手表没有加速度计，而 Tremolo 需要它。
+This watch delivers only {} rotation readings a second; at least {} are needed to see tremor up to 12 Hz. Results will be unreliable.	这款手表每秒只提供 {} 次转动读数；要看到最高 12 Hz 的震颤，至少需要 {} 次。结果将不可靠。
+This watch delivers {} readings a second instead of {}. That is enough, but fast tremor is measured a little less precisely.	这款手表每秒提供 {} 次读数，而不是 {} 次。这已经够用，但对快速震颤的测量精度会略低。
+This watch cannot tell when it is taken off. Tremolo leaves out recordings in which the watch lay perfectly still instead, which is a rougher check.	这款手表无法判断自己何时被摘下。作为替代，Tremolo 会排除手表完全静止不动的记录，这是一种较粗略的检查。
+{} blocks, about {} in total.	{} 个阶段，总共约 {}。
+Tap a bar to read it.	点按柱形可查看数值。
+Data quality: Good	数据质量：良好
+Data quality: Fair	数据质量：一般
+Data quality: Thin	数据质量：不足
+yes	是
+no	否
+Language	语言
+Choose the language of the app	选择应用的语言
+The app follows your phone's language where a translation exists. Translations are new and have not been checked by a native-speaking clinician.	如果有相应的翻译，应用会跟随您手机的语言。翻译是新增的，尚未经过以该语言为母语的医生审核。
+average	平均值
+Tremolo · log now	Tremolo · 立即记下
+0 = none, 10 = worst	0 = 无，10 = 最严重
+0 = very good, 10 = very bad	0 = 非常好，10 = 非常差
+Mood: {}	情绪：{}
+Side effects: {}	副作用：{}
+Tremor: {}	震颤：{}
+{}  ·  {} readings a second	{}  ·  每秒 {} 次读数
+Left: {}  ·  Right: {}	左侧：{}  ·  右侧：{}
+Left: {}	左侧：{}
+Right: {}	右侧：{}
+1 measurement	1 次测量
+{} measurements	{} 次测量
+{} hours	{} 小时
+twice	两次
+once	一次
+Fitted: each setting {}, {} per block, finishing the day before.	已调整：每种设置测试{}，每个阶段 {}，在复诊前一天完成。
+With more time each setting could be tested twice, which is more reliable.	如果时间更充裕，每种设置可以测试两次，这样更可靠。
+The line marks the {}: {}.	横线表示{}：{}。
+1 trial	1 个测试期
+{} trials	{} 个测试期
+nothing was measured.	没有测量数据。
+Checks by the watch	手表的测量
+On track	进度正常
+{} of planned	计划的 {}
+Watch battery	手表电量
+After a few hours of measuring, this shows how fast the watch battery runs down.	测量几小时后，这里会显示手表电量消耗的速度。
+About {}% an hour, so a full charge lasts about {} hours.	每小时约 {}%，因此充满电后可用约 {} 小时。
+{}% an hour	每小时 {}%
+A check every {} min	每 {} 分钟测量一次
+Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	根据最近两周内未充电的 {} 小时测得。这是整块手表的耗电，不只是 Tremolo；比较不同的测量频率，可以看出更多测量要多耗多少电。
+Trial progress	测试期进度
+See what has been collected	查看已收集的数据
+This shows how much has been collected, not what it found. Tremor results stay hidden until the trial ends, so they cannot influence you.	这里显示已收集了多少数据，而不是数据的结果。测试期结束前震颤结果保持隐藏，以免影响您。
+Time	时间
+Day	天
+{} of {}	{} / {}
+Started	已开始
+Ended	已结束
+Collected by the watch	手表已收集
+Checks made	已完成的测量
+{} of about {} planned	{} 次，计划约 {} 次
+{} more usable measurements are needed before this setting can be compared with another.	还需要 {} 次可用测量，才能把这种设置与另一种进行比较。
+Enough to compare this setting with another. More days still make the result firmer.	已足够把这种设置与另一种进行比较。再多测几天，结果会更可靠。
+Checks per day	每天测量次数
+checks	次测量
+plan for a full day	一整天的计划
+Logged by you	您记下的内容
+Daily ratings	每日评分
+{} of {} days	{}/{} 天
+Guided tests on the watch	手表上的引导测试
+Day by day	逐日
+{} checks	{} 次测量
+{} usable	{} 次可用
+rated	已评分
+not rated	未评分
+{} events	{} 个事件
+{} tests	{} 次测试
+Events	事件
+Check your watch	请检查您的手表
+Is this a fair comparison?	这样比较公平吗？
+Yes, as far as the app can tell: both settings were measured at similar times of day, with similar activity, over enough days.	就应用所能判断的而言，是公平的：两种设置的测量时段相近、活动情况相近，并且天数足够。
+Caution: {}	请注意：{}
+The time of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	一天中的时段不同：{2} 的测量中有 {1}% 是在{3}进行的，而 {5} 为 {4}%。
+at night	夜间
+in the morning	上午
+in the afternoon	下午
+in the evening	晚上
+The activity differs: with {} the arm was at rest in {}% of the measurements, against {}% with {}.	活动情况不同：{1} 的测量中有 {2}% 手臂处于静止，而 {4} 为 {3}%。
+{} was measured on only 1 day, so an unusual day can explain a difference.	{} 只在 1 天内测量过，因此某一天的异常情况就可能造成差异。
+{} was measured on only {} days, so an unusual day can explain a difference.	{} 只在 {} 天内测量过，因此某一天的异常情况就可能造成差异。
+The circumstances overlap too little to correct for this, so treat the comparison with caution.	两者的情况重叠太少，无法对此进行校正，因此请谨慎看待这一比较。
+Compared only within the same time of day and activity, there is still no difference in time with tremor.	只在相同时段和相同活动情况下比较时，有震颤的时间仍然没有差异。
+Compared only within the same time of day and activity, the difference in time with tremor turns around. The circumstances may explain the result.	只在相同时段和相同活动情况下比较时，有震颤的时间的差异发生了反转。结果可能是由这些情况造成的。
+Compared only within the same time of day and activity, the difference in time with tremor shrinks from {} to {} percentage points. The circumstances may explain much of it.	只在相同时段和相同活动情况下比较时，有震颤的时间的差异从 {} 缩小到 {} 个百分点。差异的很大一部分可能是由这些情况造成的。
+Compared only within the same time of day and activity, the difference in time with tremor stays about the same ({} percentage points), so the circumstances probably do not explain it.	只在相同时段和相同活动情况下比较时，有震颤的时间的差异基本不变（{} 个百分点），因此这些情况很可能不是原因。
+The watch may skip half the checks until Tremolo is allowed to set alarms.	在允许 Tremolo 设置闹钟之前，手表可能会跳过一半的测量。
+Allow alarms	允许设置闹钟
+Open Settings, Apps, Special app access, Alarms and reminders, and allow Tremolo.	依次打开“设置”、“应用”、“特殊应用权限”、“闹钟和提醒”，然后允许 Tremolo。
+For a suggestion, make at least {} labelled recordings with tremor and {} without.	要获得建议，请至少记录 {} 条标记为有震颤的记录和 {} 条无震颤的记录。
+This level fits your labelled recordings best: it agrees with {} of {}.	这一级别与您已标记的记录最吻合：与 {2} 条中的 {1} 条一致。
+Suggestion: "{}" agrees with {} of your {} labelled recordings, the current level with {}.	建议：“{1}”与您 {3} 条已标记记录中的 {2} 条一致，当前级别为 {4} 条。
+Use the suggestion	采用建议
+Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	您的手表不允许 Tremolo 设置闹钟，因此会错过许多计划内的测量。请在手表上打开 Tremolo，并点按“允许设置闹钟”。
+Example data	示例数据
+Everything you see now is made up, to show what Tremolo looks like after a few trials. Your own data is safe and untouched, and your watch keeps measuring.	您现在看到的一切都是虚构的，用来展示完成几个测试期后 Tremolo 的样子。您自己的数据安全无损，手表也会继续测量。
+Back to my own data	返回我自己的数据
+Curious what the results look like? Open an example with made-up trials. Your own data stays as it is, and you can go back at any time.	想知道结果是什么样子吗？打开一个包含虚构测试期的示例。您自己的数据保持不变，您可以随时返回。
+Preparing the example…	正在准备示例…
+Show an example	显示示例
+Example	示例
+You are looking at example data. Go to the home screen to return to your own.	您正在查看示例数据。前往首页即可返回您自己的数据。
+Delete this trial	删除此测试期
+Delete this trial?	删除此测试期吗？
+The trial and all its measurements are removed for good, and it no longer counts in comparisons. Your daily ratings and events are kept.	该测试期及其所有测量将被永久删除，并且不再计入比较。您的每日评分和事件会保留。
+Keep	保留
+Working at home	居家工作
+Working away from home	外出工作
+Day off	休息日
+on days working at home	居家工作日
+on days working away from home	外出工作日
+on days off	休息日
+The kind of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	日子类型不同：{2} 的测量中有 {1}% 是在{3}进行的，而 {5} 为 {4}%。
+By kind of day	按日子类型
+What kind of day is today?	今天是哪种日子？
+And yesterday?	昨天呢？
+Tremor often differs between kinds of days. The report shows them apart, and warns when two settings were measured on different kinds of days.	不同类型的日子里，震颤往往不同。报告会把它们分开显示，并在两种设置是在不同类型的日子里测量时给出提示。
+Single trials	单个测试期
+Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	每个已完成的测试期单独列出，最新的在前。请选择两个进行比较，例如同一设置在不同类型日子里的两个测试期。
+This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	这个测试期昼夜都测量，而且没有关联睡眠数据。Tremolo 会根据您手臂静止的程度估计您何时在睡觉，并排除这些测量。关联睡眠数据或设定清醒时段（都在“设置”中）更可靠。
+Set the kind of day for earlier days	为之前的日子设定日子类型
+Kind of day	日子类型
+Set what kind of day each day was. Reports and comparisons use it right away.	设定每一天是哪种日子。报告和比较会立即采用。
+A trial is running.	有测试期正在进行。
+Keep measuring when no trial is running	没有测试期时继续测量
+Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	这样，在两个测试期之间手表会继续进行隐藏测量，其通知会显示“日常监测已开启”。这些测量只出现在“时间线”中，显示您的震颤在数周内的变化。它们从不计入任何测试期。当您不再测试设置时，这很有用；如果您一个接一个地进行测试期，则帮助不大。它会消耗手表电量。
+Everyday monitoring is on, so the watch keeps measuring for your timeline. These measurements do not count towards any trial. You can switch this off in Settings.	日常监测已开启，因此手表会继续为您的时间线测量。这些测量不计入任何测试期。您可以在“设置”中关闭它。
+Your own symptoms	您自己的症状
+The watch measures tremor only. Add other things you want to follow, such as a neck pull or restless legs. The daily rating then asks for a score for each, and reports and comparisons show them next to the tremor.	手表只测量震颤。您可以添加其他想跟踪的情况，例如颈部牵拉感或不宁腿。之后每日评分会请您为每一项打分，报告和比较会把它们显示在震颤旁边。
+Symptom	症状
+Add	添加
+Removing a symptom keeps the scores already given; they stay in the reports.	删除某个症状后，已给出的分数会保留；它们仍在报告中。
+A remote control usually names the sides after the body. The left side of the brain steers the right side of the body, and the other way round.	遥控器通常按身体的左右来命名两侧。左侧大脑控制右侧身体，反之亦然。
+Left side of the brain (right side of the body)	左侧大脑（身体右侧）
+Right side of the brain (left side of the body)	右侧大脑（身体左侧）
+Save as a new setting	另存为新设置
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results.	要用另一个幅度测试同一程序吗？请在上方更改幅度，然后另存为新设置。原设置保持不变，两者各有自己的结果。
+Tap what fits, or describe it yourself below.	点按符合的选项，或在下方自行描述。
+Tightness or pulling in face, hand or arm	面部、手或手臂发紧或牵拉
+Slurred speech	言语含糊
+Flashes of light	闪光感
+Slow or clumsy hand	手部动作迟缓或笨拙
+Tingling	麻刺感
+Balance or walking worse	平衡或行走变差
+Export all finished trials	导出所有已完成的测试期
+One file with the measurements, ratings and events of every finished trial, and the setting each was measured on. For your own analysis or to hand to someone who helps you; it cannot be restored into the app.	一个文件，包含每个已完成测试期的测量、评分和事件，以及各测试期所用的设置。可用于您自己的分析，或交给帮助您的人；它不能恢复到应用中。
+Exported trials: {}	已导出的测试期：{}
+The export could not be saved.	无法保存导出文件。
+body	身体
+Body left (right brain)	身体左侧（右侧大脑）
+Body right (left brain)	身体右侧（左侧大脑）
+Left brain (right body)	左侧大脑（身体右侧）
+Right brain (left body)	右侧大脑（身体左侧）
+Type the values as your remote shows them: by side of the body.	请按遥控器显示的方式输入数值：按身体的左右侧。
+Left side of your body	您身体的左侧
+Right side of your body	您身体的右侧
+Shown as L on most remotes. Your DBS programmer calls this the right side of the brain.	在大多数遥控器上显示为 L。您的 DBS 程控医生称之为右侧大脑。
+Shown as R on most remotes. Your DBS programmer calls this the left side of the brain.	在大多数遥控器上显示为 R。您的 DBS 程控医生称之为左侧大脑。
+Your DBS settings	您的 DBS 设置
+The programs and amplitudes you want to compare. Add new ones here whenever you get them, also while a trial is running.	您想比较的程序和幅度。拿到新的设置时可随时在这里添加，测试期进行期间也可以。
+No settings yet.	暂无设置。
+Tap the photo to enlarge it and zoom in.	点按照片可放大并缩放。
+Enlarge the photo	放大照片
+Pinch to zoom, or tap twice.	双指张合可缩放，或点按两次。
+Read the values from the photo	从照片读取数值
+Reading the photo…	正在读取照片…
+The values could not be read from this photo.	无法从这张照片读取数值。
+Found on the photo	在照片中找到
+Left side of your body (right side of the brain)	您身体的左侧（右侧大脑）
+Right side of your body (left side of the brain)	您身体的右侧（左侧大脑）
+Check every value against the photo. The photo shows the setting as it was programmed; if you changed the amplitude with your remote since, type the current one.	请对照照片核对每一个数值。照片显示的是程控时的设置；如果此后您用遥控器改过幅度，请输入当前的幅度。
+Fill in	填入
+Nothing found.	未找到任何内容。
+{} and {} each cover only about one day, so an unusual day can explain a difference.	{} 和 {} 各自只涵盖大约一天，因此某一天的异常情况就可能造成差异。
+{} covers only about one day, so an unusual day can explain a difference.	{} 只涵盖大约一天，因此某一天的异常情况就可能造成差异。
+Walking pace (1 check)	行走步频（1 次测量）
+tremor {}, side effects {}, mood {} (1 day)	震颤 {}，副作用 {}，情绪 {}（1 天）
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results. Finished trials always keep the values they were measured on.	要用另一个幅度测试同一程序吗？请在上方更改幅度，然后另存为新设置。原设置保持不变，两者各有自己的结果。已完成的测试期始终保留测量时所用的数值。
+{} has too few usable measurements ({}) to say whether the comparison is fair.	{} 的可用测量太少（{} 次），无法判断比较是否公平。
+Compared only within the same time of day and activity, a difference in time with tremor of {} percentage points appears. The circumstances may have hidden it.	只在相同时段和相同活动情况下比较时，有震颤的时间出现了 {} 个百分点的差异。这些情况可能掩盖了它。
+Compared only within the same time of day and activity, the difference in time with tremor grows from {} to {} percentage points. The circumstances may have hidden part of it.	只在相同时段和相同活动情况下比较时，有震颤的时间的差异从 {} 扩大到 {} 个百分点。这些情况可能掩盖了其中一部分。
+Uncertainty: 95% confidence intervals by a two-stage bootstrap: whole days are resampled first, then recordings within each day, so that differences between days widen the interval. With only one or two days measured, the spread between days is poorly known and true uncertainty is larger.	不确定性：95% 置信区间通过两阶段自助法（bootstrap）得到：先对整天重采样，再对每天内的记录重采样，使各天之间的差异体现为更宽的区间。如果只测量了一两天，各天之间的离散程度难以确定，真实的不确定性会更大。
+Sampling: 20-second recordings at random intervals of roughly {} to {} minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	采样：在患者清醒时段内，以大约 {} 至 {} 分钟的随机间隔进行 20 秒记录。患者无法得知何时在记录，并且在测试期（或包含多种设置的整个计划）结束之前看不到任何结果。
+Patient's photo of the programmer screen, as the setting was programmed. If the amplitude differs from the table above, the patient changed it with the remote; the table shows what was in use during the trials.	患者拍摄的程控仪屏幕照片，显示程控时的设置。如果幅度与上表不同，说明患者用遥控器做了更改；上表显示的是测试期内实际使用的数值。
+Trial started	测试期开始
+Length	时长
+Usable measurements	可用测量
+Typical strength °/s	典型强度 °/s
+Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	天指日历日；测试期的第一天和最后一天通常不完整。日子类型由患者自行填报。
+Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	正在测量中。如果您更改了刺激，请使用首页上的“我更改了 DBS 设置”。
+This setting cannot be deleted now: it is being measured or is part of a running plan.	此设置现在无法删除：它正在被测量，或属于一个进行中的计划。
+Delete this setting	删除此设置
+Delete this setting?	删除此设置吗？
+It is removed from your list of settings.	它将从您的设置列表中移除。
+It is removed from your list of settings. Its trial stays in your results, with the values it was measured on.	它将从您的设置列表中移除。它的测试期仍保留在您的结果中，并带有测量时所用的数值。
+It is removed from your list of settings. Its {} trials stay in your results, with the values they were measured on.	它将从您的设置列表中移除。它的 {} 个测试期仍保留在您的结果中，并带有测量时所用的数值。
+Changed DBS setting	已更改 DBS 设置
+There is no running trial to record a switch for.	没有进行中的测试期可用于记下切换。
+the setting you were on	您之前使用的设置
+Use this when you changed your stimulation while this trial runs. The trial is split at the moment of the switch, so what was measured before it stays with the setting you were on.	如果您在这个测试期进行期间更改了刺激，请使用此功能。测试期会在切换的时刻分开，这样此前的测量仍归于您之前使用的设置。
+Trial running on	测试期所用设置
+1. Which setting are you on now?	1. 您现在使用哪种设置？
+Same program at other values, such as a new amplitude? Open the setting you were on, change the values and choose Save as a new setting. It then appears in this list.	同一程序但数值不同，例如新的幅度？请打开您之前使用的设置，更改数值，然后选择“另存为新设置”。之后它会出现在此列表中。
+Open the setting I was on	打开我之前使用的设置
+2. When did you switch?	2. 您是什么时候切换的？
+Time of the switch	切换时间
+That is before this trial started measuring ({}). Choose a later time.	这早于本测试期开始测量的时间（{}）。请选择更晚的时间。
+Time after the switch that is left out, to let the new setting settle. Choose None for a small change.	切换后不计入的时间，让新设置得以稳定。变动较小时请选择“无”。
+With this settling-in time nothing is left to measure before the trial ends.	按这个适应时间，测试期结束前就没有可测量的时间了。
+Measurements up to {} stay with {}. From then on they count for {}.	{} 之前的测量仍归于 {}。此后的测量计入 {}。
+Measurements up to {} stay with {}. After settling in, from {}, they count for {}.	{} 之前的测量仍归于 {}。适应之后，从 {} 起，测量计入 {}。
+Trial ends	测试期结束时间
+Record the switch	记下切换
+I changed my DBS setting	我更改了 DBS 设置
+Hand resting in lap	手放在腿上休息
+Sit down. Rest the hand with the watch in your lap, relaxed, and look away from it.	请坐下。把戴手表的手放松地放在腿上，眼睛不要看它。
+Arm hanging	手臂下垂
+Stand up. Let the arm with the watch hang relaxed by your side.	请站起来。让戴手表的手臂放松地垂在身体一侧。
+Arms held out	双臂平举
+Hold both arms straight out in front of you, palms down.	双臂向前伸直平举，掌心向下。
+Elbows bent, hands at chest	屈肘，双手置于胸前
+Lift your elbows sideways and hold your hands in front of your chest, fingertips almost touching.	向两侧抬起肘部，双手放在胸前，指尖几乎相碰。
+Position that brings it out most	最容易诱发的姿势
+Hold the arm in the position in which your tremor or pulling is usually worst.	把手臂保持在您的震颤或牵拉通常最严重的姿势。
+Finger to nose	指鼻
+Touch your nose, then stretch the arm out fully. Repeat slowly for the whole recording.	触碰鼻子，然后把手臂完全伸直。在整个记录过程中缓慢重复。
+Pouring	倒水
+Pour water from one cup into another and back, with the hand wearing the watch.	用戴手表的手，把水从一个杯子倒进另一个杯子，再倒回来。
+Drinking	喝水
+Lift a cup of water to your mouth and put it down again. Repeat.	把一杯水举到嘴边，再放下。重复进行。
+Spoon	用勺子
+Bring a spoon from a bowl to your mouth and back. Repeat.	把勺子从碗里送到嘴边，再放回去。重复进行。
+Writing	写字
+Write a sentence or draw a large spiral with the hand wearing the watch.	用戴手表的手写一句话，或画一条大的螺旋线。
+Typing	打字
+Type on a keyboard as you normally do.	像平时一样在键盘上打字。
+Holding the phone	拿手机
+Hold this phone in the hand wearing the watch, as if you were reading it.	用戴手表的手拿着这部手机，就像在看手机一样。
+Brush your teeth, or make that movement, with the hand wearing the watch.	用戴手表的手刷牙，或做刷牙的动作。
+Stirring	搅拌
+Stir in a cup or a pan with the hand wearing the watch.	用戴手表的手在杯子或锅里搅拌。
+Walk around at your normal pace with your arms loose.	双臂自然放松，按平常的速度四处走动。
+Waving or shaking hands	挥手或握手
+Wave, or shake hands with someone, for the whole recording.	在整个记录过程中挥手，或与人握手。
+Guided session	引导测评
+About fifteen minutes of short tasks, each recorded by the watch and scored by you. These scored recordings are what the analysis is checked against.	大约十五分钟的简短任务，每项任务由手表记录，并由您打分。分析结果正是用这些已打分的记录来检验的。
+Start a guided session	开始引导测评
+You do {} short tasks. The watch records each for 20 seconds, and afterwards you say how strong the tremor was. It takes about fifteen minutes.	您将完成 {} 项简短任务。手表为每项任务记录 20 秒，之后请您说明震颤有多强。大约需要十五分钟。
+Have ready: two cups with some water, a spoon and a bowl, pen and paper, a keyboard and a toothbrush. Skip any task you cannot do.	请准备好：两个装有少量水的杯子、一把勺子和一个碗、纸和笔、一个键盘和一把牙刷。做不了的任务可以跳过。
+Some tasks are everyday movements without tremor. Score those honestly too: they show whether the analysis keeps quiet when it should.	有些任务是没有震颤的日常动作。这些也请如实打分：它们能显示分析在不该报出震颤时是否确实没有报出。
+Scored recordings so far	目前已打分的记录
+Continue with task {}	继续第 {} 项任务
+Start from the first task	从第一项任务开始
+Begin	开始
+Task {} of {}	第 {} 项任务，共 {} 项
+After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	点按“记录”后，您有 {} 秒时间摆好姿势。一声提示音：记录开始。两声提示音：记录结束。
+Record	记录
+Skip this task	跳过此任务
+Get into position: {}	请摆好姿势：{}
+Recording: {}	正在记录：{}
+How strong was the tremor in that hand?	那只手的震颤有多强？
+Slight: barely visible. Mild: clearly visible. Moderate: it got in the way. Severe: the task was hardly possible.	轻微：几乎看不出。轻度：明显可见。中度：造成妨碍。重度：任务几乎无法完成。
+0 None	0 无
+1 Slight	1 轻微
+2 Mild	2 轻度
+3 Moderate	3 中度
+4 Severe	4 重度
+Was it jerky or irregular?	是否呈抽动样或不规则？
+Save and go on	保存并继续
+It went wrong, record again	出错了，重新记录
+Session finished	测评已完成
+You scored {} recordings this time. Thank you: every session makes the check of the analysis firmer.	您这次为 {} 条记录打了分。谢谢您：每一次测评都让对分析的检验更可靠。
+Sessions on different days, and on different DBS settings, are worth more than one long one.	在不同日子、不同 DBS 设置下进行的多次测评，比一次长时间的测评更有价值。
+Yes	是
+No	否
+Time with tremor, by part of the day	有震颤的时间，按一天中的时段
+Morning (8–12)	上午（8–12）
+Afternoon (12–17)	下午（12–17）
+Early evening (17–20)	傍晚（17–20）
+Late evening (20–24)	晚间（20–24）
+too few measurements	测量太少
+No part of the day shows a clear difference.	没有哪个时段显示出明显差异。
+{}: {} had clearly less tremor.	{}：{} 的震颤明显更少。
+* Fewer than {} days on one of the two: too few days to judge.	* 两者之一少于 {} 天：天数太少，无法判断。
+Which hand do you write with?	您用哪只手写字？
+The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.	您最常用的那只手白天活动更多，这使震颤更难测量。报告中会注明这一点。
+ (dominant hand)	（惯用手）
+ (non-dominant hand)	（非惯用手）
+Part of the day	时段
+Verdict	结论
+too few days to judge	天数太少，无法判断
+clearly less tremor with {}	{} 的震颤明显更少
+no clear difference	没有明显差异
+Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	有震颤的时间所占百分比，括号内为测量次数。只有两种设置都至少有 {} 天时，该时段才会给出结论。

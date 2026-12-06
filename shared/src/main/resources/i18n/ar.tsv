@@ -1,0 +1,886 @@
+# English<TAB>translation. {} marks a value filled in by the app. \n is a line break.
+Tremor	رعاش
+Posture: dystonic pulling	الوضعية: شدّ بسبب خلل التوتر العضلي
+Your tremor range is set to {}–{} Hz, from {} recordings.	تم ضبط نطاق الرعاش لديكم على {}–{} Hz، استنادًا إلى {} من التسجيلات.
+Tremor range not set: it needs at least {} recordings labelled as tremor in which tremor was found ({} so far).	لم يُضبط نطاق الرعاش: يلزم على الأقل {} من التسجيلات المصنّفة كرعاش والتي وُجد فيها رعاش (حتى الآن: {}).
+Dystonic posture set from {} recording(s).	تم ضبط وضعية خلل التوتر العضلي استنادًا إلى التسجيلات (العدد: {}).
+Dystonic posture not set: record a "{}" sample first.	لم تُضبط وضعية خلل التوتر العضلي: سجّلوا أولًا عيّنة "{}".
+Tremolo logged: {}	دوّن Tremolo: {}
+Tremor bad	الرعاش سيئ
+Tremor good	الرعاش جيد
+Side effect	أثر جانبي
+Reminders	التذكيرات
+How was today?	كيف كان اليوم؟
+Rate today's tremor, side effects and mood.	قيّموا رعاش اليوم والآثار الجانبية والمزاج.
+Trial finished	انتهت فترة القياس
+Your tremor report is ready.	تقرير الرعاش جاهز.
+DBS appointment tomorrow	موعد DBS غدًا
+Open Tremolo to share the report for your DBS programmer.	افتحوا Tremolo لمشاركة التقرير الموجّه لمختص برمجة DBS.
+Reminder	تذكير
+Medication	الدواء
+Time for {}	حان وقت {}
+Tap Done when finished.	اضغطوا على «تم» عند الانتهاء.
+Tap Taken once you have taken it.	اضغطوا على «تم التناول» بعد تناوله.
+Done	تم
+Taken	تم التناول
+Light	خفيف
+about 4 an hour	نحو 4 في الساعة
+Balanced	متوازن
+about 8 an hour	نحو 8 في الساعة
+Detailed	مفصّل
+about 15 an hour	نحو 15 في الساعة
+contacts {}	الأقطاب {}
+Left	الأيسر
+Right	الأيمن
+Tremolo is not a medical device. Tremor strength is wrist rotation speed in the 3–12 Hz band (degrees per second). Ranges in brackets are 95% confidence intervals. Discuss any change of stimulation with your clinician.	Tremolo ليس جهازًا طبيًا. شدة الرعاش هي سرعة دوران المعصم في الحزمة من 3 إلى 12 Hz (درجة في الثانية). النطاقات بين قوسين هي فواصل ثقة 95%. ناقشوا أي تغيير في التحفيز مع طبيبكم المعالج.
+Tremolo summary for clinician	ملخص Tremolo للطبيب المعالج
+Generated {}. Settings are listed from least to most time with tremor. All finished trials of a setting are combined.	أُنشئ في {}. الإعدادات مرتبة من الأقل إلى الأكثر وقتًا مع الرعاش. جُمعت كل فترات القياس المنتهية للإعداد الواحد معًا.
+Trials / measurements	فترات القياس / القياسات
+ (too few to rely on)	 (أقل من أن يُعتمد عليه)
+Patient's own ratings, 0-10 (average)	تقييمات المريض نفسه، 0-10 (المتوسط)
+Best setting against each other one	أفضل إعداد مقابل كل إعداد آخر
+time with tremor	الوقت مع الرعاش
+ percentage points	 نقطة مئوية
+How to read this	كيف تُقرأ هذه النتائج
+Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	القياسات هي تسجيلات للمعصم مدتها 20 ثانية، تأخذها ساعة ذكية في لحظات عشوائية لا يستطيع المريض توقعها، عدة مرات في كل ساعة يقظة. تُستبعد التسجيلات المأخوذة أثناء المشي أو الحركة الكبيرة أو النوم. لم يجرِ التحقق من هذه الطريقة سريريًا.
+Tremolo report for DBS programming	تقرير Tremolo لبرمجة DBS
+Generated {}. Data collected by the patient with a smartwatch and phone. Tremolo is not a medical device and the method has not been clinically validated; see "Method and limits" at the end.	أُنشئ في {}. جمع المريض البيانات بساعة ذكية وهاتف. Tremolo ليس جهازًا طبيًا ولم يجرِ التحقق من الطريقة سريريًا؛ انظر "الطريقة والحدود" في النهاية.
+Watch worn on	الساعة على
+{} wrist	المعصم {}
+Watch	الساعة
+, {} Hz gyroscope	، جيروسكوب {} Hz
+, no off-wrist sensor	، بلا مستشعر لخلع الساعة
+Period covered	الفترة المشمولة
+Tremor band	حزمة الرعاش
+{}–{} Hz (calibrated to this patient)	{}–{} Hz (معايَرة لهذا المريض)
+3–12 Hz (not personally calibrated)	3–12 Hz (بلا معايرة شخصية)
+Smallest tremor counted	أصغر رعاش يُحتسب
+{} °/s RMS wrist rotation	دوران المعصم {} °/s RMS
+Analysis version	إصدار التحليل
+1. Settings tested	1. الإعدادات المختبَرة
+Listed from least to most time with tremor. Letters are used in the tables below.	مرتبة من الأقل إلى الأكثر وقتًا مع الرعاش. تُستخدم الأحرف في الجداول أدناه.
+Side	الجانب
+Amplitude (mA)	السعة (mA)
+Pulse width (µs)	عرض النبضة (µs)
+Frequency (Hz)	التردد (Hz)
+Contacts	الأقطاب
+No stimulation parameters were entered for this setting.	لم تُدخل معايير تحفيز لهذا الإعداد.
+Patient's note: {}	ملاحظة المريض: {}
+Patient's photo of the programmer screen:	صورة التقطها المريض لشاشة جهاز البرمجة:
+Data quality {} for the trial of {}: {}	جودة البيانات {} لفترة القياس ({}): {}
+Tested: {}	تم اختباره: {}
+, {} wrist	، المعصم {}
+2. Tremor from hidden wrist measurements	2. الرعاش من قياسات المعصم المخفية
+Time with tremor (95% CI)	الوقت مع الرعاش (فاصل ثقة 95%)
+Typical strength °/s (95% CI)	الشدة المعتادة °/s (فاصل ثقة 95%)
+Top 10% above °/s	أعلى 10% فوق °/s
+Frequency Hz	التردد Hz
+* Fewer than {} measurements: too few to rely on.	* أقل من {} من القياسات: أقل من أن يُعتمد عليه.
+3. Time with tremor by situation and time of day	3. الوقت مع الرعاش حسب الحالة ووقت اليوم
+At rest	عند الراحة
+Hand in use	اليد قيد الاستخدام
+Percent of time with tremor, with the number of measurements in brackets. A dash means fewer than five.	النسبة المئوية للوقت مع الرعاش، مع عدد القياسات بين قوسين. الشرطة تعني أقل من خمسة.
+4. Tolerability and the patient's own view	4. التحمّل ورأي المريض نفسه
+Days rated	الأيام المقيَّمة
+Tremor 0–10	الرعاش 0–10
+Side effects 0–10	الآثار الجانبية 0–10
+Mood 0–10	المزاج 0–10
+Side effects logged	الآثار الجانبية المدوَّنة
+"Tremor bad" logged	مرات تدوين "الرعاش سيئ"
+Ratings: 0 = none (for mood: very good), 10 = worst.	التقييمات: 0 = لا شيء (للمزاج: جيد جدًا)، 10 = الأسوأ.
+{}. {}, in the patient's words:	{}. {}، بكلمات المريض:
+{}. Function tests	{}. اختبارات الوظيفة
+Rest test °/s	اختبار الراحة °/s
+Posture test °/s	اختبار الوضعية °/s
+Taps in 15 s	النقرات في 15 ث
+Spiral wobble %	اهتزاز اللولب %
+Voice wavering %	تذبذب الصوت %
+Averages, with the number of tests in brackets. Rest and posture tests are 30-second watch recordings the patient started knowingly (tremor-band wrist rotation). The others are done on the phone: alternate tapping of two targets, tracing a spiral (fast deviation from the line as % of its radius), syllable repetition rate, and 2–12 Hz loudness modulation of a held vowel.	متوسطات، مع عدد الاختبارات بين قوسين. اختبارا الراحة والوضعية تسجيلان بالساعة مدة كل منهما 30 ثانية يبدؤهما المريض عن علم (دوران المعصم في حزمة الرعاش). أما البقية فتُجرى على الهاتف: النقر بالتناوب على هدفين، وتتبّع لولب (الانحراف السريع عن الخط كنسبة % من نصف قطره)، ومعدل تكرار المقاطع الصوتية، وتغيّر شدة الصوت بتردد 2–12 Hz عند مدّ حرف علة.
+{}. Walking	{}. المشي
+Measurements while walking	القياسات أثناء المشي
+Pace (steps/min)	السرعة (خطوة/دقيقة)
+Arm swing °/s	تأرجح الذراع °/s
+Medians, for the arm wearing the watch. Reduced arm swing or slower pace can accompany some settings.	قيم وسيطة، للذراع التي عليها الساعة. قد يصاحب بعض الإعدادات تأرجح أقل للذراع أو سرعة مشي أبطأ.
+{}. Statistical comparison with setting A	{}. مقارنة إحصائية مع الإعداد A
+Method and limits	الطريقة والحدود
+Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resampled to 50 Hz, on the arm stated above. Watch models differ in sensor noise, so compare settings measured with the same watch.	المستشعر: ساعة ذكية بنظام Wear OS على المعصم، جيروسكوب ومقياس تسارع ثلاثيا المحاور، مع إعادة أخذ العينات إلى 50 Hz، على الذراع المذكورة أعلاه. تختلف طرازات الساعات في ضجيج المستشعر، لذا قارنوا بين إعدادات قيست بالساعة نفسها.
+Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	أخذ العينات: تسجيلات مدتها 20 ثانية على فترات عشوائية تتراوح تقريبًا بين 8 و22 دقيقة خلال ساعات يقظة المريض. لا يستطيع المريض معرفة وقت التسجيل ولا يرى أي نتائج حتى تنتهي فترة القياس (أو تنتهي خطة كاملة متعددة الإعدادات).
+Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope signal. Strength is RMS angular velocity in that band. Rhythms explained by walking, harmonics of slower movement, impacts or broadband movement are rejected.	الرعاش: إيقاع مستمر (3 ثوانٍ أو أكثر) ضيق النطاق في حزمة الرعاش من إشارة الجيروسكوب. الشدة هي السرعة الزاوية RMS في تلك الحزمة. تُرفض الإيقاعات التي يفسّرها المشي أو توافقيات حركة أبطأ أو الصدمات أو الحركة عريضة النطاق.
+Excluded: recordings while walking or during large movement, and moments when the watch was off the wrist or charging.	المستبعد: التسجيلات أثناء المشي أو الحركة الكبيرة، واللحظات التي كانت فيها الساعة خارج المعصم أو قيد الشحن.
+Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	النوم: تُستبعد التسجيلات أثناء النوم، لأن الرعاش يتوقف في النوم ولأنها كانت ستُضعف النتيجة. يؤخذ النوم من تتبع النوم في الساعة إذا ربطه المريض، وإلا فمن ثلاثة تسجيلات متتالية أو أكثر بلا أي حركة للذراع تمتد 45 دقيقة على الأقل.
+Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in time are not independent, so true uncertainty is somewhat larger.	عدم اليقين: فواصل ثقة 95% بطريقة bootstrap على التسجيلات. التسجيلات المتقاربة زمنيًا ليست مستقلة، لذا فعدم اليقين الحقيقي أكبر قليلًا.
+Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	الحدود: تُقاس ذراع واحدة فقط؛ قد يُحتسب الرعاش غير المنتظم (المتقطع) المرتبط بخلل التوتر العضلي بأقل من حقيقته؛ العتبات تقديرات هندسية لم يجرِ التحقق منها سريريًا؛ لم تُختبر الإعدادات بالضرورة بترتيب عشوائي أو في الظروف اليومية نفسها إلا إذا استخدم المريض خطة؛ من الممكن أن ينتقل أثر إعداد إلى الإعداد الذي يليه.
+Share report	مشاركة التقرير
+Tremolo trial report	تقرير فترة قياس Tremolo
+Few measurements were collected, so these numbers are uncertain.	جُمع عدد قليل من القياسات، لذا فهذه الأرقام غير مؤكدة.
+Results	النتائج
+Measurements	القياسات
+Data quality: {}	جودة البيانات: {}
+By situation	حسب الحالة
+{} ({} checks)	{} (القياسات: {})
+{} of time, {} °/s	{} من الوقت، {} °/s
+Time with tremor by hour of day	الوقت مع الرعاش حسب ساعة اليوم
+Time with tremor by day	الوقت مع الرعاش حسب اليوم
+Guided tests	الاختبارات الموجَّهة
+not analysable	غير قابل للتحليل
+{} °/s at {} Hz, {} of time	{} °/s عند {} Hz، {} من الوقت
+Hand tests on the phone	اختبارات اليد على الهاتف
+Daily ratings (0 = none, 10 = worst)	التقييمات اليومية (0 = لا شيء، 10 = الأسوأ)
+tremor {}, side effects {}, mood {}{}	الرعاش {}، الآثار الجانبية {}، المزاج {}{}
+Logged events	الأحداث المدوَّنة
+whole trial {}{}	كامل فترة القياس {}{}
+Pale bars rest on fewer than {} measurements.	الأعمدة الباهتة تستند إلى أقل من {} من القياسات.
+A dot means nothing was measured.	النقطة تعني أنه لم يُقس شيء.
+Hidden checks used	القياسات المخفية المستخدمة
+Left out: asleep	مستبعد: أثناء النوم
+Left out: walking	مستبعد: أثناء المشي
+Left out: other large movement	مستبعد: حركة كبيرة أخرى
+Skipped: watch off the wrist	تم تخطيه: الساعة خارج المعصم
+Skipped: watch charging	تم تخطيه: الساعة قيد الشحن
+Could not be analysed	تعذّر تحليله
+Only {} usable measurements; at least {} are needed to compare settings.	القياسات الصالحة {} فقط؛ يلزم {} على الأقل لمقارنة الإعدادات.
+The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	أجرت الساعة {} فقط من القياسات المخطط لها. تؤجّل الساعات العمل في الخلفية لتوفير الطاقة، ويزيد ذلك مع انخفاض البطارية أو ابتعاد الساعة عن الهاتف. فترة قياس أطول تعوّض ذلك.
+{} of the checks were skipped because the watch was off the wrist or charging.	تم تخطي {} من القياسات لأن الساعة كانت خارج المعصم أو قيد الشحن.
+{} of the waking measurements found the arm completely motionless. Either the arm was resting very often, or the watch was lying somewhere instead of being worn; these count as "no tremor".	في {} من قياسات اليقظة كانت الذراع ساكنة تمامًا. إما أن الذراع كانت في حالة راحة كثيرًا جدًا، أو أن الساعة كانت موضوعة في مكان ما بدل ارتدائها؛ تُحتسب هذه القياسات "بلا رعاش".
+Covers less than two days, so day-to-day variation is not captured.	تغطي أقل من يومين، لذا لا يظهر فيها التغير من يوم إلى آخر.
+Good	جيدة
+Fair	مقبولة
+Thin	ضعيفة
+Hours the watch was set to measure	الساعات التي ضُبطت الساعة للقياس فيها
+Checks planned / made	القياسات المخططة / المنجزة
+Checks per hour	القياسات في الساعة
+Days with measurements	الأيام التي فيها قياسات
+Fewest usable on one day	أقل عدد صالح في يوم واحد
+Hours of the day covered	ساعات اليوم المشمولة
+Awake with the arm completely motionless	يقظة مع سكون تام للذراع
+Measured while asleep (left out)	قيس أثناء النوم (مستبعد)
+{}, tremor {}	{}، الرعاش {}
+ of the time	 من الوقت
+Time with tremor	الوقت مع الرعاش
+Checks that found tremor	القياسات التي وُجد فيها رعاش
+Typical tremor strength	شدة الرعاش المعتادة
+Strongest 10% of checks above	أقوى 10% من القياسات فوق
+Tremor frequency	تردد الرعاش
+At rest in dystonic posture (experimental)	عند الراحة في وضعية خلل التوتر العضلي (تجريبي)
+Irregular movement at rest (experimental)	حركة غير منتظمة عند الراحة (تجريبي)
+Walking pace ({} checks)	سرعة المشي (القياسات: {})
+{} steps/min	{} خطوة/دقيقة
+Arm swing while walking	تأرجح الذراع أثناء المشي
+Setting {}	الإعداد {}
+Unknown setting	إعداد غير معروف
+tremor {}, side effects {}, mood {} ({} days)	الرعاش {}، الآثار الجانبية {}، المزاج {} (الأيام: {})
+ ({} wrist)	 (المعصم {})
+Medication taken	تم تناول الدواء
+{} h {} min	{} س {} د
+Rest test	اختبار الراحة
+Posture test	اختبار الوضعية
+Hidden check	قياس مخفي
+Debug capture	تسجيل للفحص
+Arm at rest	الذراع عند الراحة
+Arm in use	الذراع قيد الاستخدام
+Large movement	حركة كبيرة
+Walking	المشي
+No measurements to show yet.	لا توجد قياسات لعرضها بعد.
+Bar chart. {}	مخطط أعمدة. {}
+Tap a bar to read it.{}	اضغطوا على عمود لقراءته.{}
+ The line marks the {}: {}.	 يشير الخط إلى {}: {}.
+ Pale bars rest on fewer than {} measurements.	 الأعمدة الباهتة تستند إلى أقل من {} من القياسات.
+ A dot means nothing was measured.	 النقطة تعني أنه لم يُقس شيء.
+{}: nothing was measured.	{}: لم يُقس شيء.
+Hide the numbers	إخفاء الأرقام
+Show the numbers	إظهار الأرقام
+not measured	لم يُقس
+Back	رجوع
+Still, no tremor	سكون، بلا رعاش
+Tremor, hand resting	رعاش، اليد مرتاحة
+Tremor, arms held out	رعاش، الذراعان ممدودتان
+Tremor while using hand	رعاش أثناء استخدام اليد
+Typing, no tremor	كتابة على لوحة المفاتيح، بلا رعاش
+Handshake or waving	مصافحة أو تلويح
+Eating or drinking, no tremor	أكل أو شرب، بلا رعاش
+Brushing teeth	تنظيف الأسنان بالفرشاة
+Posture: relaxed	الوضعية: استرخاء
+Calibrate	معايرة
+Every tremor is different. Here you show the watch what your tremor looks like, and what your everyday movements look like, so it can tell them apart. A few minutes here makes every later result more trustworthy.	كل رعاش يختلف عن غيره. هنا تُعرّفون الساعة بشكل رعاشكم وبشكل حركاتكم اليومية، لتستطيع التمييز بينهما. بضع دقائق هنا تجعل كل نتيجة لاحقة أجدر بالثقة.
+Best done before a trial rather than during one: these recordings show you results straight away, and changing the calibration re-scores measurements already taken.	الأفضل إجراء ذلك قبل فترة قياس لا أثناءها: هذه التسجيلات تعرض النتائج فورًا، وتغيير المعايرة يعيد تقييم القياسات المأخوذة من قبل.
+Your watch	ساعتكم
+  ·  {} readings a second	  ·  {} قراءة في الثانية
+This watch has everything Tremolo needs.	في هذه الساعة كل ما يحتاجه Tremolo.
+Teach and check the analysis	تعليم التحليل والتحقق منه
+Pick what you are about to do, tap Record, then do exactly that for 20 seconds. Each recording is scored against what the analysis decided.	اختاروا ما ستفعلونه، واضغطوا على «تسجيل»، ثم افعلوا ذلك بالضبط لمدة 20 ثانية. يُقارَن كل تسجيل بما قرره التحليل.
+Recording "{}" for 20 seconds…	جارٍ تسجيل "{}" لمدة 20 ثانية…
+Watch not reachable.	تعذّر الوصول إلى الساعة.
+Record labelled sample	تسجيل عيّنة مصنّفة
+Personal calibration	المعايرة الشخصية
+Learns your own tremor frequency from the recordings labelled as tremor, and your dystonic wrist posture from a posture recording. Everything stored is then re-analysed.	تتعرّف على تردد رعاشكم من التسجيلات المصنّفة كرعاش، وعلى وضعية المعصم في خلل التوتر العضلي من تسجيل للوضعية. بعدها يُعاد تحليل كل ما هو مخزَّن.
+Tremor range now: {}–{} Hz	نطاق الرعاش الآن: {}–{} Hz
+Tremor range now: not calibrated (any 3–12 Hz rhythm can count)	نطاق الرعاش الآن: بلا معايرة (أي إيقاع بين 3 و12 Hz قد يُحتسب)
+Dystonic posture: set	وضعية خلل التوتر العضلي: مضبوطة
+Dystonic posture: not set	وضعية خلل التوتر العضلي: غير مضبوطة
+Calibration cleared.	تم مسح المعايرة.
+Clear	مسح
+Sensitivity	الحساسية
+How faint a tremor still counts. If your labelled "no tremor" recordings are scored as tremor, lower it; if a tremor you can feel is missed, raise it.	إلى أي حد يُحتسب الرعاش الخافت. إذا قُيّمت تسجيلاتكم المصنّفة "بلا رعاش" على أنها رعاش فاخفضوها؛ وإذا فات التحليلَ رعاشٌ تشعرون به فارفعوها.
+Only strong	القوي فقط
+Normal	عادية
+Also faint	الخافت أيضًا
+Re-scoring…	جارٍ إعادة التقييم…
+Sensitivity set to "{}". Everything stored was re-scored.	تم ضبط الحساسية على "{}". أُعيد تقييم كل ما هو مخزَّن.
+Other tools	أدوات أخرى
+A trial is already running.	توجد فترة قياس جارية بالفعل.
+Debug trial	فترة قياس للفحص
+Started a 10-minute trial with a capture about every minute.	بدأت فترة قياس مدتها 10 دقائق مع تسجيل كل دقيقة تقريبًا.
+10-min fast trial	فترة قياس سريعة 10 دقائق
+Checked the watch for pending data.	تم فحص الساعة بحثًا عن بيانات معلّقة.
+Fetch pending data	جلب البيانات المعلّقة
+Latest recording: strength by frequency (1–20 Hz)	آخر تسجيل: الشدة حسب التردد (1–20 Hz)
+Recent recordings	التسجيلات الأخيرة
+Nothing received yet.	لم يصل شيء بعد.
+Timeline letters, one per second: T tremor-like, Q quiet, W walking, H harmonic of a slow rhythm, S tail of slow movement, B broadband jitter, I impact.	أحرف الخط الزمني، حرف لكل ثانية: T شبيه بالرعاش، Q هدوء، W مشي، H توافقي لإيقاع بطيء، S ذيل حركة بطيئة، B ارتجاف عريض النطاق، I صدمة.
+No labelled recordings yet.	لا توجد تسجيلات مصنّفة بعد.
+Agreement: {} of {} recordings	التوافق في التسجيلات: {} من {}
+{} of {} right	{} من {} صحيحة
+Disagreements	الاختلافات
+{}: analysis said {}	{}: قال التحليل: {}
+no tremor	بلا رعاش
+Discard	حذف
+Not analysable	غير قابل للتحليل
+{}  ·  tremor {}	{}  ·  الرعاش {}
+No capture to show yet.	لا يوجد تسجيل لعرضه بعد.
+Shaded area is the 3–12 Hz tremor band. Peak at {} Hz.	المنطقة المظللة هي حزمة الرعاش 3–12 Hz. القمة عند {} Hz.
+What Tremolo does	ما الذي يفعله Tremolo
+It measures the tremor in your arm with your watch while one DBS setting is active, so you and your clinician can see which setting really works best.	يقيس الرعاش في ذراعكم بواسطة ساعتكم أثناء تفعيل إعداد واحد من إعدادات DBS، لتتمكنوا أنتم وطبيبكم المعالج من رؤية أي إعداد هو الأفضل فعلًا.
+The watch measures for 20 seconds at moments you cannot predict. Knowing you are being measured changes a tremor, so not knowing gives a truer picture.	تقيس الساعة لمدة 20 ثانية في لحظات لا يمكنكم توقعها. معرفة أنكم تحت القياس تغيّر الرعاش، لذا يعطي عدم المعرفة صورة أصدق.
+Before your first trial	قبل أول فترة قياس
+Wear the watch on the arm with the tremor, snug enough that it does not slide.	ارتدوا الساعة على الذراع التي فيها الرعاش، بإحكام يكفي لئلا تنزلق.
+Open Calibrate and make a few recordings of your tremor, and a few of everyday things without tremor such as eating or typing. Then tap Calibrate. This teaches the app what your tremor looks like.	افتحوا «معايرة» وسجّلوا بضعة تسجيلات لرعاشكم، وبضعة تسجيلات لأمور يومية بلا رعاش مثل الأكل أو الكتابة على لوحة المفاتيح. ثم اضغطوا على «معايرة». هكذا يتعلم التطبيق شكل رعاشكم.
+Add each DBS setting you want to test. A photo of the programmer screen is enough.	أضيفوا كل إعداد DBS تريدون اختباره. تكفي صورة لشاشة جهاز البرمجة.
+Testing one setting	اختبار إعداد واحد
+Switch your DBS to the setting, then start a trial. A week is a good length; a day is too short to trust.	حوّلوا DBS إلى الإعداد، ثم ابدؤوا فترة قياس. أسبوع مدة جيدة؛ ويوم واحد أقصر من أن يُعتمد عليه.
+If you only just switched, choose a settling-in time so the old setting can fade first.	إذا كنتم قد بدّلتم الإعداد للتو، فاختاروا فترة تأقلم ليزول أثر الإعداد القديم أولًا.
+While the trial runs you see no results. That is on purpose. Wear the watch as much as you can and charge it at a regular time.	لا ترون أي نتائج ما دامت فترة القياس جارية. هذا مقصود. ارتدوا الساعة قدر الإمكان واشحنوها في وقت منتظم.
+Log what you notice: side effects, bad moments, medication. Rate each day in the evening.	دوّنوا ما تلاحظونه: الآثار الجانبية، اللحظات السيئة، الأدوية. وقيّموا كل يوم في المساء.
+Comparing settings	مقارنة الإعدادات
+When trials of two settings are finished, Compare shows them side by side and says whether the difference is larger than chance.	عند انتهاء فترات القياس لإعدادين، تعرضهما «مقارنة» جنبًا إلى جنب وتبيّن هل الفرق أكبر من الصدفة.
+Better still, use a plan: it tests each setting more than once in a random order, which separates a real difference from a good or bad week.	والأفضل استخدام خطة: فهي تختبر كل إعداد أكثر من مرة بترتيب عشوائي، مما يميّز الفرق الحقيقي عن أسبوع جيد أو سيئ.
+At your appointment	في موعدكم
+From Compare, share the report for your DBS programmer. It lists each setting with its parameters, tremor, side effects and test results.	من «مقارنة»، شاركوا التقرير الموجّه لمختص برمجة DBS. يسرد كل إعداد مع معاييره والرعاش والآثار الجانبية ونتائج الاختبارات.
+Only change your stimulation in the ways your clinician has allowed.	لا تغيّروا التحفيز إلا بالطرق التي سمح بها طبيبكم المعالج.
+Your data	بياناتكم
+Everything stays on your phone and watch. Nothing is sent anywhere unless you share a report or save a backup yourself.	كل شيء يبقى على هاتفكم وساعتكم. لا يُرسل شيء إلى أي مكان إلا إذا شاركتم تقريرًا أو حفظتم نسخة احتياطية بأنفسكم.
+Save a backup from Settings now and then, and before changing phones.	احفظوا نسخة احتياطية من «الإعدادات» بين حين وآخر، وقبل تغيير الهاتف.
+How Tremolo works	كيف يعمل Tremolo
+Got it	مفهوم
+Finger tapping	النقر بالإصبع
+Spiral drawing	رسم لولب
+Hand and speech tests	اختبارات اليد والكلام
+Short tests of hand control and speech. Settings can trade tremor against control, speed and clear speech, and these put a number on that. Do the hand tests with the hand that has the tremor. Tests done during a trial appear in its report.	اختبارات قصيرة للتحكم باليد وللكلام. قد يأتي تخفيف الرعاش في بعض الإعدادات على حساب التحكم والسرعة ووضوح الكلام، وهذه الاختبارات تعبّر عن ذلك برقم. أجروا اختبارات اليد باليد التي فيها الرعاش. الاختبارات المجراة خلال فترة قياس تظهر في تقريرها.
+Finger tapping (15 seconds)	النقر بالإصبع (15 ثانية)
+Draw a spiral	ارسموا لولبًا
+Speech test	اختبار الكلام
+% wobble	% اهتزاز
+ per s	 في الثانية
+% wavering	% تذبذب
+{} over time	{} بمرور الوقت
+Recent results	النتائج الأخيرة
+{} taps in 15 s, rhythm variation {}%	النقرات في 15 ثانية: {}، تباين الإيقاع {}%
+Finish	إنهاء
+With one finger of the hand that has the tremor, tap the two buttons in turn, as fast and evenly as you can. The clock starts on your first tap.	بإصبع واحد من اليد التي فيها الرعاش، انقروا على الزرين بالتناوب، بأسرع وأنظم ما تستطيعون. يبدأ التوقيت مع أول نقرة.
+15 seconds	15 ثانية
+{} s left   ·   {} taps	المتبقي {} ث   ·   النقرات: {}
+Tap	انقروا
+With a finger of the hand that has the tremor, trace the spiral from the centre outwards in one go, without resting your hand on the phone.	بإصبع من اليد التي فيها الرعاش، تتبّعوا اللولب من المركز إلى الخارج دفعة واحدة، دون إسناد اليد على الهاتف.
+That was too short to score. Trace at least two full turns.	كان ذلك أقصر من أن يُقيَّم. تتبّعوا دورتين كاملتين على الأقل.
+wobble {}%, off the line {}%, {} s	الاهتزاز {}%، خارج الخط {}%، {} ث
+Wobble is the shaky part of the line; lower is steadier.	الاهتزاز هو الجزء المرتجف من الخط؛ كلما قلّ كان الخط أثبت.
+Setting	الإعداد
+Settings	الإعدادات
+No trial running	لا توجد فترة قياس جارية
+Switch your DBS to the setting you want to test, then start a trial. The watch measures your tremor at moments you cannot predict.	حوّلوا DBS إلى الإعداد الذي تريدون اختباره، ثم ابدؤوا فترة قياس. تقيس الساعة رعاشكم في لحظات لا يمكنكم توقعها.
+Start a trial	بدء فترة قياس
+Plan several settings	تخطيط عدة إعدادات
+DBS appointment today	موعد DBS اليوم
+DBS appointment in {} days	موعد DBS بعد {} من الأيام
+Reports to share	تقارير للمشاركة
+Remove appointment	حذف الموعد
+Log event	تدوين حدث
+Rate today	تقييم اليوم
+Medications	الأدوية
+Tests	الاختبارات
+Timeline	الخط الزمني
+Compare	مقارنة
+Finished trials	فترات القياس المنتهية
+Locked until the plan is finished	مقفل حتى انتهاء الخطة
+View report	عرض التقرير
+No measurements have arrived from the watch for a while. Check that it is on your wrist, charged, and near the phone.	لم تصل أي قياسات من الساعة منذ فترة. تأكدوا من أنها على معصمكم ومشحونة وقريبة من الهاتف.
+The watch has been off your wrist for much of the last day. The more you wear it, the more reliable the result.	كانت الساعة خارج معصمكم معظم اليوم الماضي. كلما ارتديتموها أكثر كانت النتيجة أجدر بالثقة.
+{}\n\nThe watch buzzes once when recording starts (in about 5 seconds) and twice when it ends, 30 seconds later.	{}\n\nتهتز الساعة مرة واحدة عند بدء التسجيل (بعد نحو 5 ثوانٍ) ومرتين عند انتهائه بعد 30 ثانية.
+The watch is not reachable right now. Check that it is on and nearby.	تعذّر الوصول إلى الساعة الآن. تأكدوا من أنها تعمل وقريبة.
+Trial running	فترة القياس جارية
+Settling in	التأقلم
+measuring starts in {}	يبدأ القياس بعد {}
+Time left	الوقت المتبقي
+Ends	تنتهي
+Connected	متصلة
+Not reachable	تعذّر الوصول
+Checking…	جارٍ التحقق…
+Results stay hidden until the trial ends, so they cannot influence you.	تبقى النتائج مخفية حتى تنتهي فترة القياس، لئلا تؤثر فيكم.
+Sit down and rest your hand in your lap.	اجلسوا وأريحوا يدكم في حِجركم.
+Hold both arms straight out in front of you.	مدّوا الذراعين باستقامة أمامكم.
+End trial early	إنهاء فترة القياس مبكرًا
+End this trial now?	إنهاء فترة القياس الآن؟
+Monitoring stops and the report is made from what was collected so far.	يتوقف القياس ويُعدّ التقرير مما جُمع حتى الآن.
+End trial	إنهاء فترة القياس
+Keep running	متابعة القياس
+Guided test	اختبار موجَّه
+OK	موافق
+Today: {}	اليوم: {}
+Your own impression of today. It is kept next to the watch measurements in the report.	انطباعكم الشخصي عن اليوم. يُحفظ في التقرير بجانب قياسات الساعة.
+Side effects	الآثار الجانبية
+Mood	المزاج
+very good	جيد جدًا
+very bad	سيئ جدًا
+Note (optional)	ملاحظة (اختياري)
+Save	حفظ
+Switched program	تبديل البرنامج
+Caffeine	كافيين
+Alcohol	كحول
+Stress	ضغط نفسي
+Exercise	رياضة
+Poor sleep	نوم سيئ
+Other	أخرى
+ON	ON
+OFF	OFF
+Dyskinesia	خلل الحركة
+Freezing	تجمّد الحركة
+Event log	سجل الأحداث
+Note things that can change your tremor. They are listed in the trial report.	دوّنوا الأمور التي قد تغيّر رعاشكم. تُدرج في تقرير فترة القياس.
+Speak the note instead of typing	إملاء الملاحظة صوتيًا بدل الكتابة
+Log it now	تدوين الآن
+Recent	الأخيرة
+Delete	حذف
+Backup saved.	تم حفظ النسخة الاحتياطية.
+The backup could not be saved.	تعذّر حفظ النسخة الاحتياطية.
+That file is not a Tremolo backup. Nothing was changed.	هذا الملف ليس نسخة احتياطية من Tremolo. لم يتغيّر شيء.
+Welcome to Tremolo	مرحبًا بكم في Tremolo
+Tremolo measures your tremor with your watch while you test a DBS setting, at moments you cannot predict, and reports the result when the trial ends.	يقيس Tremolo رعاشكم بواسطة ساعتكم أثناء اختبار إعداد DBS، في لحظات لا يمكنكم توقعها، ويعرض النتيجة عند انتهاء فترة القياس.
+What is your DBS for?	ما سبب استخدامكم DBS؟
+Dystonia	خلل التوتر العضلي
+Parkinson's	مرض باركنسون
+Essential tremor	الرعاش الأساسي
+Dystonia can take days to respond to a new setting, so trials default to a week with a day of settling-in first. You can change both for every trial.	قد يحتاج خلل التوتر العضلي أيامًا ليستجيب لإعداد جديد، لذا تكون فترات القياس افتراضيًا أسبوعًا يسبقه يوم للتأقلم. يمكنكم تغيير الاثنين لكل فترة قياس.
+Used only to suggest how long a trial and its settling-in time should be. You can change both for every trial.	يُستخدم فقط لاقتراح مدة فترة القياس وفترة التأقلم. يمكنكم تغيير الاثنين لكل فترة قياس.
+Which wrist wears the watch?	على أي معصم توجد الساعة؟
+Wear it on the arm with the tremor.	ارتدوها على الذراع التي فيها الرعاش.
+Waking hours	ساعات اليقظة
+The watch only measures between these times.	تقيس الساعة بين هذين الوقتين فقط.
+Wake up	الاستيقاظ
+Go to bed	الذهاب إلى النوم
+Measure at night too (uses more watch battery)	القياس ليلًا أيضًا (يستهلك بطارية الساعة أكثر)
+How often to measure	عدد مرات القياس
+{}: {}, each 20 seconds long, at moments you cannot predict. More checks give firmer results in fewer days but use more watch battery. To protect the battery the watch halves the pace below 30% charge and quarters it below 15%. A trial that is already running keeps the pace it started with.	{}: {}، مدة كل قياس 20 ثانية، في لحظات لا يمكنكم توقعها. قياسات أكثر تعطي نتائج أمتن في أيام أقل لكنها تستهلك بطارية الساعة أكثر. لحماية البطارية تخفض الساعة الوتيرة إلى النصف عندما يقل الشحن عن 30% وإلى الربع عندما يقل عن 15%. فترة القياس الجارية بالفعل تحتفظ بالوتيرة التي بدأت بها.
+Everyday monitoring	المراقبة اليومية
+Also measure on days without a trial, to build your tremor timeline	القياس أيضًا في الأيام التي لا توجد فيها فترة قياس، لبناء الخط الزمني للرعاش
+During a trial the timeline is hidden, so it cannot influence you.	أثناء فترة القياس يكون الخط الزمني مخفيًا، لئلا يؤثر فيكم.
+End-of-day rating reminder	تذكير تقييم نهاية اليوم
+Remind me at	التذكير الساعة
+Changes to waking hours apply to the next trial you start.	تغييرات ساعات اليقظة تسري على فترة القياس التالية التي تبدؤونها.
+Backup	النسخ الاحتياطي
+Save everything (trials, measurements, log, settings) to one file, for example before changing phones.	احفظوا كل شيء (فترات القياس، القياسات، السجل، الإعدادات) في ملف واحد، مثلًا قبل تغيير الهاتف.
+Save a backup file	حفظ ملف نسخة احتياطية
+Restore from a backup file	الاستعادة من ملف نسخة احتياطية
+Replace everything with the backup?	استبدال كل شيء بالنسخة الاحتياطية؟
+All data now in the app is replaced by what is in the backup file. This cannot be undone.	تُستبدل كل البيانات الموجودة الآن في التطبيق بما في ملف النسخة الاحتياطية. لا يمكن التراجع عن ذلك.
+Choose backup file	اختيار ملف النسخة الاحتياطية
+Cancel	إلغاء
+Only change programs or settings within what your clinician has allowed. All data stays on this phone unless you export a report.	لا تغيّروا البرامج أو الإعدادات إلا ضمن ما سمح به طبيبكم المعالج. تبقى كل البيانات على هذا الهاتف إلا إذا صدّرتم تقريرًا.
+Get started	البدء
+Medications and reminders	الأدوية والتذكيرات
+Taken doses are added to your event log and shown in trial reports. Reminders also appear on your watch, where you can tap Taken.	تُضاف الجرعات المتناولة إلى سجل الأحداث وتظهر في تقارير فترات القياس. تظهر التذكيرات أيضًا على ساعتكم، حيث يمكنكم الضغط على «تم التناول».
+No set times	بلا أوقات محددة
+Reminders at {}	التذكيرات في: {}
+Taken at {}	أوقات التناول: {}
+ (reminders off)	 (التذكيرات متوقفة)
+Logged {} at {}	تم تدوين {} الساعة {}
+Done now	تم الآن
+Taken now	تم التناول الآن
+Edit	تعديل
+Add a medication or reminder	إضافة دواء أو تذكير
+Add medication	إضافة دواء
+Edit medication	تعديل الدواء
+Name	الاسم
+Dose, e.g. 100 mg (optional)	الجرعة، مثلًا 100 mg (اختياري)
+This is not a medication (e.g. recharge my DBS)	هذا ليس دواءً (مثلًا: شحن جهاز DBS)
+Times of day	أوقات اليوم
+Dose {}	الجرعة {}
+Remove	إزالة
+Add a time	إضافة وقت
+Remind me at these times	التذكير في هذه الأوقات
+Reminders can arrive a few minutes late when the phone is idle.	قد تصل التذكيرات متأخرة بضع دقائق عندما يكون الهاتف في وضع الخمول.
+Delete this medication	حذف هذا الدواء
+Tremor timeline	الخط الزمني للرعاش
+{} days	{} من الأيام
+A trial or plan is running, so everything since {} stays hidden until it ends.	توجد فترة قياس أو خطة جارية، لذا يبقى كل شيء منذ {} مخفيًا حتى تنتهي.
+No measurements in this period yet. They come from trials, and from everyday monitoring if you switch it on in Settings.	لا توجد قياسات في هذه الفترة بعد. تأتي القياسات من فترات القياس، ومن المراقبة اليومية إذا فعّلتموها في «الإعدادات».
+Measurements used	القياسات المستخدمة
+whole period	كامل الفترة
+Tremor strength by day	شدة الرعاش حسب اليوم
+Typical day: time with tremor by hour	يوم معتاد: الوقت مع الرعاش حسب الساعة
+Sleep the night before	نوم الليلة السابقة
+After nights shorter than {} h ({} nights)	بعد ليالٍ أقصر من {} س (عدد الليالي: {})
+{} of time with tremor	{} من الوقت مع الرعاش
+After longer nights ({} nights)	بعد ليالٍ أطول (عدد الليالي: {})
+Time with tremor by hours since a medication dose	الوقت مع الرعاش حسب الساعات المنقضية منذ جرعة دواء
+{} after a dose	{} بعد الجرعة
+Patterns in your log	أنماط في سجلكم
+In the 2 hours after "{}" ({} times)	خلال الساعتين بعد "{}" (عدد المرات: {})
+{} of time with tremor, against {} otherwise	{} من الوقت مع الرعاش، مقابل {} في غير ذلك
+These are coincidences in your own data, not proof of cause. They need at least three logged events and eight measurements on each side to show up.	هذه مصادفات في بياناتكم أنتم، وليست دليلًا على سبب. لا تظهر إلا بوجود ثلاثة أحداث مدوَّنة وثمانية قياسات على الأقل في كل جانب.
+Days with few measurements are unreliable; a day with a dot had none. Measurements taken while walking or in large movement are left out.	الأيام قليلة القياسات لا يُعتمد عليها؛ واليوم الذي عليه نقطة لم يكن فيه أي قياس. تُستبعد القياسات المأخوذة أثناء المشي أو الحركة الكبيرة.
+Pick at least two settings above and enter how many days are left.	اختاروا إعدادين على الأقل أعلاه وأدخلوا عدد الأيام المتبقية.
+There is too little time to test {} settings with {} h of settling-in each. Choose fewer settings or a shorter settling-in time.	الوقت أقل من أن يكفي لاختبار {} من الإعدادات مع {} س من التأقلم لكل منها. اختاروا إعدادات أقل أو فترة تأقلم أقصر.
+With more time each setting could be tested twice, which is more reliable. 	مع وقت أكثر يمكن اختبار كل إعداد مرتين، وهذا أجدر بالثقة.
+You will get a reminder the evening before.	سيصلكم تذكير في المساء السابق.
+A plan tests each setting more than once, in a random order. Repeating is what separates a real difference from a good or bad week. Results stay locked until the whole plan is finished.	تختبر الخطة كل إعداد أكثر من مرة، بترتيب عشوائي. التكرار هو ما يميّز الفرق الحقيقي عن أسبوع جيد أو سيئ. تبقى النتائج مقفلة حتى تنتهي الخطة كلها.
+1. Settings to compare (pick at least two)	1. الإعدادات المراد مقارنتها (اختاروا اثنين على الأقل)
+Add a setting	إضافة إعداد
+2. How many times each?	2. كم مرة لكل إعداد؟
+Once	مرة واحدة
+{} times	{} مرات
+3. Length of each block	3. مدة كل مرحلة
+Hours	ساعات
+Days	أيام
+4. Settling-in time after each switch	4. فترة التأقلم بعد كل تبديل
+Nothing is measured during this time, so the previous setting's effect can fade. Ask your clinician how long your settings take to settle.	لا يُقاس شيء خلال هذه الفترة، ليزول أثر الإعداد السابق. اسألوا طبيبكم المعالج كم تحتاج إعداداتكم من الوقت لتستقر.
+None	بدون
+Fit to an appointment (optional)	المواءمة مع موعد (اختياري)
+If you see your DBS programmer soon, enter the days until then and the plan is sized to finish in time, with the report ready to share.	إذا كنتم ستزورون مختص برمجة DBS قريبًا، فأدخلوا عدد الأيام حتى ذلك الموعد، فتُضبط الخطة لتنتهي في الوقت المناسب ويكون التقرير جاهزًا للمشاركة.
+Days left	الأيام المتبقية
+Fit the plan	مواءمة الخطة
+5. Blinding	5. التعمية
+A helper switches the settings, and the app hides their names from me	شخص مساعد يبدّل الإعدادات، والتطبيق يخفي أسماءها عني
+{} blocks, about {}	المراحل: {}، نحو {}
+ in total.	 إجمالًا.
+Create plan	إنشاء الخطة
+the next setting	الإعداد التالي
+Plan in progress	الخطة جارية
+Block {} of {} is running	المرحلة {} من {} جارية
+{} of {} blocks done	المراحل المكتملة: {} من {}
+Ask your helper to switch your DBS to the next setting, without telling you which.	اطلبوا من الشخص المساعد أن يحوّل DBS إلى الإعداد التالي، دون أن يخبركم أي إعداد هو.
+Helper: show the next setting	للمساعد: عرض الإعداد التالي
+Next: switch your DBS to	التالي: حوّلوا DBS إلى
+Switched: start the next block	تم التبديل: بدء المرحلة التالية
+Results stay locked until the plan is finished.	تبقى النتائج مقفلة حتى تنتهي الخطة.
+Stop this plan	إيقاف هذه الخطة
+For the helper only	للمساعد فقط
+Switch the DBS to:\n\n{}\n\nDo not say which one it is, then close this.	حوّلوا DBS إلى:\n\n{}\n\nلا تذكروا أي إعداد هو، ثم أغلقوا هذه النافذة.
+Close	إغلاق
+Stop this plan?	إيقاف هذه الخطة؟
+The blocks already finished become normal trials and their results unlock.	المراحل المنتهية تصبح فترات قياس عادية وتُفتح نتائجها.
+Stop plan	إيقاف الخطة
+Keep going	متابعة
+Trial report	تقرير فترة القياس
+This trial could not be found.	تعذّر العثور على فترة القياس هذه.
+This trial is still running. The report unlocks when it ends.	فترة القياس هذه ما زالت جارية. يُفتح التقرير عند انتهائها.
+This trial is part of a plan that is still running. Its results unlock when the whole plan is finished, so earlier blocks cannot influence later ones.	فترة القياس هذه جزء من خطة ما زالت جارية. تُفتح نتائجها عند انتهاء الخطة كلها، لئلا تؤثر المراحل السابقة في اللاحقة.
+Share PDF	مشاركة PDF
+Export CSV	تصدير CSV
+Only {} usable measurements were collected. Treat these numbers as a rough impression; at least {} are needed for a comparison.	جُمع {} فقط من القياسات الصالحة. اعتبروا هذه الأرقام انطباعًا تقريبيًا؛ يلزم {} على الأقل للمقارنة.
+Enough measurements, spread well over the trial.	قياسات كافية، موزعة جيدًا على فترة القياس.
+whole trial	كامل فترة القياس
+Your daily ratings (0 = none, 10 = worst)	تقييماتكم اليومية (0 = لا شيء، 10 = الأسوأ)
+Tremor {}, side effects {}, mood {}{}	الرعاش {}، الآثار الجانبية {}، المزاج {}{}
+Compare settings	مقارنة الإعدادات
+Finish trials of at least two different settings to compare them. Trials inside a running plan stay locked until the plan ends.	أنهوا فترات قياس لإعدادين مختلفين على الأقل لمقارنتهما. فترات القياس ضمن خطة جارية تبقى مقفلة حتى تنتهي الخطة.
+Report for my DBS programmer	تقرير لمختص برمجة DBS
+Settings are listed from least to most time with tremor. All finished trials of the same setting are combined. Pick two to compare.	الإعدادات مرتبة من الأقل إلى الأكثر وقتًا مع الرعاش. جُمعت كل فترات القياس المنتهية للإعداد نفسه معًا. اختاروا اثنين للمقارنة.
+{} trial(s)  ·  {} measurements	فترات القياس: {}  ·  القياسات: {}
+Your ratings (average)	تقييماتكم (المتوسط)
+Compare as A	مقارنة بصفة A
+Compare as B	مقارنة بصفة B
+Share summary for my clinician	مشاركة الملخص مع طبيبي المعالج
+The summary is a short overview in plain language. The programmer report is the technical version: stimulation parameters, tables with confidence intervals, side effects, function tests and the method.	الملخص نظرة عامة قصيرة بلغة بسيطة. أما تقرير البرمجة فهو النسخة التقنية: معايير التحفيز، وجداول مع فواصل الثقة، والآثار الجانبية، واختبارات الوظيفة، والطريقة.
+Not enough measurements to compare {} (each setting needs at least {}).	لا توجد قياسات كافية لمقارنة {} (يحتاج كل إعداد إلى {} على الأقل).
+No clear difference in {}.	لا فرق واضح في {}.
+{} had less {}: {}{} lower (likely between {} and {}{}).	{}: {} أقل، بفارق {}{} (على الأرجح بين {} و{}{}).
+A: {}  vs  B: {}	A: {}  مقابل  B: {}
+tremor strength	شدة الرعاش
+This compares only the watch measurements. Side effects, speech, mood and how you felt matter too; check your ratings above.	هذه المقارنة تخص قياسات الساعة فقط. الآثار الجانبية والكلام والمزاج وشعوركم مهمة أيضًا؛ راجعوا تقييماتكم أعلاه.
+That picture could not be read.	تعذّرت قراءة هذه الصورة.
+Photo of the programmer screen	صورة لشاشة جهاز البرمجة
+Quicker than typing: photograph the screen of your programmer or remote that shows this setting. The photo is added to the report for your DBS programmer.	أسرع من الكتابة: صوّروا شاشة جهاز البرمجة أو جهاز التحكم عن بعد التي تعرض هذا الإعداد. تُضاف الصورة إلى التقرير الموجّه لمختص برمجة DBS.
+Photo of the programmer screen for this setting	صورة لشاشة جهاز البرمجة لهذا الإعداد
+No camera app was found.	لم يُعثر على تطبيق كاميرا.
+Take photo	التقاط صورة
+No photo picker was found.	لم يُعثر على أداة لاختيار الصور.
+Choose photo	اختيار صورة
+Remove photo	إزالة الصورة
+Sleep	النوم
+Tremor is often worse after a short night. If your watch's sleep tracking is shared with Health Connect (for a Pixel Watch: Fitbit app, then Health Connect in its settings), the timeline can compare tremor after shorter and longer nights. Tremolo only reads sleep times, and they stay on this phone.	يكون الرعاش في كثير من الأحيان أسوأ بعد ليلة قصيرة. إذا كان تتبع النوم في ساعتكم مشاركًا مع Health Connect (في Pixel Watch: تطبيق Fitbit، ثم Health Connect في إعداداته)، يستطيع الخط الزمني مقارنة الرعاش بعد الليالي الأقصر والأطول. يقرأ Tremolo أوقات النوم فقط، وتبقى على هذا الهاتف.
+Health Connect is not available on this phone.	Health Connect غير متاح على هذا الهاتف.
+Sleep data is linked.	بيانات النوم مرتبطة.
+Link sleep data	ربط بيانات النوم
+Speech: pa-ta-ka	الكلام: با-تا-كا
+Speech: held note	الكلام: نغمة ممدودة
+The microphone could not be used. Close other apps that are recording and try again.	تعذّر استخدام الميكروفون. أغلقوا التطبيقات الأخرى التي تسجّل وحاولوا مجددًا.
+{} syllables a second, rhythm variation {}%	المقاطع في الثانية: {}، تباين الإيقاع {}%
+held {} s, loudness wavering {}% at {} Hz	استمرت {} ث، تذبذب شدة الصوت {}% عند {} Hz
+That was too quiet or too short to measure. Hold the phone about a hand's width from your mouth, in a quiet room, and try again.	كان ذلك أخفت أو أقصر من أن يُقاس. أمسكوا الهاتف على بعد عرض كف تقريبًا من الفم، في غرفة هادئة، وحاولوا مجددًا.
+Two short voice tasks of {} seconds each. Do them in a quiet room with the phone about a hand's width from your mouth, the same way every time.	مهمتان صوتيتان قصيرتان، مدة كل منهما {} من الثواني. أجروهما في غرفة هادئة والهاتف على بعد عرض كف تقريبًا من الفم، وبالطريقة نفسها كل مرة.
+Only loudness over time is measured. The sound itself is never saved and never leaves the phone.	تُقاس شدة الصوت بمرور الوقت فقط. الصوت نفسه لا يُحفظ أبدًا ولا يغادر الهاتف أبدًا.
+Allow the microphone	السماح باستخدام الميكروفون
+Recording… {} s left	جارٍ التسجيل… المتبقي {} ث
+Keep going: pa-ta-ka-pa-ta-ka…	استمروا: با-تا-كا-با-تا-كا…
+Keep the note going: aaah…	استمروا في مدّ النغمة: آآآه…
+1. Pa-ta-ka	1. با-تا-كا
+Tap the button, then say "pa-ta-ka" over and over, as fast and as clearly as you can, until it stops.	اضغطوا على الزر، ثم قولوا "با-تا-كا" مرارًا، بأسرع وأوضح ما تستطيعون، حتى يتوقف التسجيل.
+Start pa-ta-ka	بدء با-تا-كا
+2. Held note	2. نغمة ممدودة
+Tap the button, take a breath and say "aaah" at a steady, comfortable loudness for as long as you can.	اضغطوا على الزر، خذوا نفسًا وقولوا "آآآه" بشدة صوت ثابتة ومريحة لأطول مدة ممكنة.
+Start held note	بدء النغمة الممدودة
+Faster and more even pa-ta-ka is better. Less loudness wavering means a steadier voice.	الأفضل أن يكون با-تا-كا أسرع وأكثر انتظامًا. تذبذب أقل في شدة الصوت يعني صوتًا أثبت.
+New trial	فترة قياس جديدة
+1. Which DBS setting are you testing?	1. أي إعداد DBS تختبرون؟
+Add the setting you are about to test, for example "Program B".	أضيفوا الإعداد الذي ستختبرونه، مثلًا "البرنامج B".
+2. How long should the trial run?	2. كم ينبغي أن تستمر فترة القياس؟
+Longer trials give more reliable results. Tremor changes from day to day, so a week shows much more than a day, and a comparison needs at least 30 measurements.	فترات القياس الأطول تعطي نتائج أجدر بالثقة. يتغير الرعاش من يوم إلى آخر، لذا يُظهر أسبوع أكثر بكثير مما يُظهره يوم، والمقارنة تحتاج إلى 30 قياسًا على الأقل.
+3. Settling-in time	3. فترة التأقلم
+If you have only just switched to this setting, let it settle before measuring starts. Choose None if you have been on it for a while already.	إذا كنتم قد بدّلتم إلى هذا الإعداد للتو، فدعوه يستقر قبل بدء القياس. اختاروا «بدون» إذا كنتم عليه منذ مدة.
+4. Before you start	4. قبل البدء
+Make sure your DBS is already on this setting, and wear the watch as much as you can during the trial. Which wrist is the watch on?	تأكدوا من أن DBS مضبوط بالفعل على هذا الإعداد، وارتدوا الساعة قدر الإمكان خلال فترة القياس. على أي معصم توجد الساعة؟
+Left wrist	المعصم الأيسر
+Right wrist	المعصم الأيمن
+Results from different wrists are kept apart, so you can test each arm in turn.	تُحفظ نتائج كل معصم على حدة، ليمكنكم اختبار كل ذراع بدورها.
+Start trial	بدء فترة القياس
+Add setting	إضافة إعداد
+Edit setting	تعديل الإعداد
+Name, e.g. Program B	الاسم، مثلًا البرنامج B
+Everything below is optional. A photo of the programmer screen is the quickest; typed details also appear in the tables of the reports.	كل ما يلي اختياري. صورة لشاشة جهاز البرمجة هي الأسرع؛ والتفاصيل المكتوبة تظهر أيضًا في جداول التقارير.
+Left side of the brain	الجانب الأيسر من الدماغ
+Right side of the brain	الجانب الأيمن من الدماغ
+Notes	ملاحظات
+left	الأيسر
+right	الأيمن
+left wrist	المعصم الأيسر
+right wrist	المعصم الأيمن
+tremor	الرعاش
+Tremolo trial	فترة قياس Tremolo
+Tremolo is active	Tremolo يعمل
+Tap to resume monitoring	اضغطوا لاستئناف القياس
+Note	ملاحظة
+Logged note: {}	تم تدوين الملاحظة: {}
+Logged: {}	تم التدوين: {}
+Could not log. Try again.	تعذّر التدوين. حاولوا مجددًا.
+Log now	تدوين الآن
+Voice input is not available on this watch.	الإدخال الصوتي غير متاح على هذه الساعة.
+Voice note	ملاحظة صوتية
+Rest your hand in your lap. Recording runs from the buzz to the double buzz.	أريحوا يدكم في حِجركم. يستمر التسجيل من الاهتزازة حتى الاهتزازة المزدوجة.
+Hold both arms straight out. Recording runs from the buzz to the double buzz.	مدّوا الذراعين باستقامة. يستمر التسجيل من الاهتزازة حتى الاهتزازة المزدوجة.
+Not monitoring. Start a trial from the phone app.	لا يوجد قياس. ابدؤوا فترة قياس من تطبيق الهاتف.
+Everyday monitoring is on.	المراقبة اليومية مفعّلة.
+Trial running until {}	فترة القياس جارية حتى {}
+Stressed	تحت ضغط
+Tired	تعب
+Logged at {}	تم التدوين الساعة {}
+Med taken	أُخذ الدواء
+Log a tremor event	تدوين حدث رعاش
+Log	تدوين
+This watch has no gyroscope (rotation sensor), which Tremolo needs. It cannot measure tremor.	هذه الساعة ليس فيها جيروسكوب (مستشعر دوران)، ويحتاج Tremolo إليه. لا تستطيع قياس الرعاش.
+This watch has no accelerometer, which Tremolo needs.	هذه الساعة ليس فيها مقياس تسارع، ويحتاج Tremolo إليه.
+This watch delivers only {} rotation readings a second; at least {} are needed to see tremor up to 12 Hz. Results will be unreliable.	هذه الساعة تعطي {} فقط من قراءات الدوران في الثانية؛ يلزم {} على الأقل لرؤية الرعاش حتى 12 Hz. لن تكون النتائج جديرة بالثقة.
+This watch delivers {} readings a second instead of {}. That is enough, but fast tremor is measured a little less precisely.	هذه الساعة تعطي {} قراءة في الثانية بدلًا من {}. هذا كافٍ، لكن الرعاش السريع يُقاس بدقة أقل قليلًا.
+This watch cannot tell when it is taken off. Tremolo leaves out recordings in which the watch lay perfectly still instead, which is a rougher check.	هذه الساعة لا تستطيع معرفة متى تُخلع. بدلًا من ذلك يستبعد Tremolo التسجيلات التي كانت فيها الساعة ساكنة تمامًا، وهذا فحص أقل دقة.
+{} blocks, about {} in total.	المراحل: {}، نحو {} إجمالًا.
+Tap a bar to read it.	اضغطوا على عمود لقراءته.
+Data quality: Good	جودة البيانات: جيدة
+Data quality: Fair	جودة البيانات: مقبولة
+Data quality: Thin	جودة البيانات: ضعيفة
+yes	نعم
+no	لا
+Language	اللغة
+Choose the language of the app	اختيار لغة التطبيق
+The app follows your phone's language where a translation exists. Translations are new and have not been checked by a native-speaking clinician.	يتبع التطبيق لغة هاتفكم حيثما توجد ترجمة. الترجمات جديدة ولم يراجعها بعد طبيب معالج لغته الأم هي لغة الترجمة.
+average	المتوسط
+Tremolo · log now	Tremolo · تدوين الآن
+0 = none, 10 = worst	0 = لا شيء، 10 = الأسوأ
+0 = very good, 10 = very bad	0 = جيد جدًا، 10 = سيئ جدًا
+Mood: {}	المزاج: {}
+Side effects: {}	الآثار الجانبية: {}
+Tremor: {}	الرعاش: {}
+{}  ·  {} readings a second	{}  ·  {} قراءة في الثانية
+Left: {}  ·  Right: {}	الأيسر: {}  ·  الأيمن: {}
+Left: {}	الأيسر: {}
+Right: {}	الأيمن: {}
+1 measurement	قياس واحد
+{} measurements	القياسات: {}
+{} hours	{} من الساعات
+twice	مرتين
+once	مرة واحدة
+Fitted: each setting {}, {} per block, finishing the day before.	تمت المواءمة: كل إعداد {}، {} لكل مرحلة، وتنتهي الخطة في اليوم السابق للموعد.
+With more time each setting could be tested twice, which is more reliable.	مع وقت أكثر يمكن اختبار كل إعداد مرتين، وهذا أجدر بالثقة.
+The line marks the {}: {}.	يشير الخط إلى {}: {}.
+1 trial	فترة قياس واحدة
+{} trials	فترات القياس: {}
+nothing was measured.	لم يُقس شيء.
+Checks by the watch	قياسات الساعة
+On track	وفق المخطط
+{} of planned	{} من المخطط له
+Watch battery	بطارية الساعة
+After a few hours of measuring, this shows how fast the watch battery runs down.	بعد بضع ساعات من القياس، يظهر هنا مدى سرعة نفاد بطارية الساعة.
+About {}% an hour, so a full charge lasts about {} hours.	نحو {}% في الساعة، أي أن الشحن الكامل يكفي نحو {} ساعة.
+{}% an hour	{}% في الساعة
+A check every {} min	قياس كل {} د
+Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	قيس خلال {} ساعة بعيدًا عن الشاحن في الأسبوعين الماضيين. هذا استهلاك الساعة كلها، لا Tremolo وحده؛ مقارنة الوتائر تبيّن كلفة القياسات الإضافية.
+Trial progress	تقدّم فترة القياس
+See what has been collected	عرض ما جُمع
+This shows how much has been collected, not what it found. Tremor results stay hidden until the trial ends, so they cannot influence you.	يُظهر هذا مقدار ما جُمع، لا ما وُجد فيه. تبقى نتائج الرعاش مخفية حتى تنتهي فترة القياس، لئلا تؤثر فيكم.
+Time	الوقت
+Day	اليوم
+{} of {}	{} من {}
+Started	بدأت
+Ended	انتهت
+Collected by the watch	ما جمعته الساعة
+Checks made	القياسات المنجزة
+{} of about {} planned	{} من نحو {} مخطط لها
+{} more usable measurements are needed before this setting can be compared with another.	ما زالت هناك حاجة إلى {} من القياسات الصالحة قبل أن تمكن مقارنة هذا الإعداد بإعداد آخر.
+Enough to compare this setting with another. More days still make the result firmer.	يكفي لمقارنة هذا الإعداد بإعداد آخر. أيام أكثر تجعل النتيجة أمتن.
+Checks per day	القياسات في اليوم
+checks	قياسات
+plan for a full day	المخطط ليوم كامل
+Logged by you	ما دوّنتموه
+Daily ratings	التقييمات اليومية
+{} of {} days	الأيام: {} من {}
+Guided tests on the watch	الاختبارات الموجَّهة على الساعة
+Day by day	يومًا بيوم
+{} checks	القياسات: {}
+{} usable	الصالحة: {}
+rated	تم التقييم
+not rated	بلا تقييم
+{} events	الأحداث: {}
+{} tests	الاختبارات: {}
+Events	الأحداث
+Check your watch	تحققوا من ساعتكم
+Is this a fair comparison?	هل هذه مقارنة عادلة؟
+Yes, as far as the app can tell: both settings were measured at similar times of day, with similar activity, over enough days.	نعم، بقدر ما يستطيع التطبيق أن يحكم: قيس الإعدادان في أوقات متشابهة من اليوم، مع نشاط متشابه، وعلى مدى أيام كافية.
+Caution: {}	تنبيه: {}
+The time of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	وقت اليوم مختلف: {}% من قياسات {} أُخذت {}، مقابل {}% لدى {}.
+at night	ليلًا
+in the morning	صباحًا
+in the afternoon	بعد الظهر
+in the evening	مساءً
+The activity differs: with {} the arm was at rest in {}% of the measurements, against {}% with {}.	النشاط مختلف: مع {} كانت الذراع عند الراحة في {}% من القياسات، مقابل {}% مع {}.
+{} was measured on only 1 day, so an unusual day can explain a difference.	قيس {} في يوم واحد فقط، لذا قد يفسّر يوم غير معتاد الفرق.
+{} was measured on only {} days, so an unusual day can explain a difference.	قيس {} في {} من الأيام فقط، لذا قد يفسّر يوم غير معتاد الفرق.
+The circumstances overlap too little to correct for this, so treat the comparison with caution.	الظروف لا تتداخل بما يكفي لتصحيح ذلك، لذا تعاملوا مع المقارنة بحذر.
+Compared only within the same time of day and activity, there is still no difference in time with tremor.	عند المقارنة ضمن الوقت نفسه من اليوم والنشاط نفسه فقط، لا يظهر كذلك فرق في الوقت مع الرعاش.
+Compared only within the same time of day and activity, the difference in time with tremor turns around. The circumstances may explain the result.	عند المقارنة ضمن الوقت نفسه من اليوم والنشاط نفسه فقط، ينعكس الفرق في الوقت مع الرعاش. قد تفسّر الظروف النتيجة.
+Compared only within the same time of day and activity, the difference in time with tremor shrinks from {} to {} percentage points. The circumstances may explain much of it.	عند المقارنة ضمن الوقت نفسه من اليوم والنشاط نفسه فقط، يتقلص الفرق في الوقت مع الرعاش من {} إلى {} نقطة مئوية. قد تفسّر الظروف جزءًا كبيرًا منه.
+Compared only within the same time of day and activity, the difference in time with tremor stays about the same ({} percentage points), so the circumstances probably do not explain it.	عند المقارنة ضمن الوقت نفسه من اليوم والنشاط نفسه فقط، يبقى الفرق في الوقت مع الرعاش كما هو تقريبًا ({} نقطة مئوية)، لذا لا تفسّره الظروف على الأرجح.
+The watch may skip half the checks until Tremolo is allowed to set alarms.	قد تتخطى الساعة نصف القياسات إلى أن يُسمح لتطبيق Tremolo بضبط المنبهات.
+Allow alarms	السماح بالمنبهات
+Open Settings, Apps, Special app access, Alarms and reminders, and allow Tremolo.	افتحوا الإعدادات، التطبيقات، وصول خاص للتطبيقات، المنبهات والتذكيرات، واسمحوا لتطبيق Tremolo.
+For a suggestion, make at least {} labelled recordings with tremor and {} without.	للحصول على اقتراح، سجّلوا على الأقل {} من التسجيلات المصنّفة مع رعاش و{} بدونه.
+This level fits your labelled recordings best: it agrees with {} of {}.	هذا المستوى هو الأنسب لتسجيلاتكم المصنّفة: يتوافق مع {} من {}.
+Suggestion: "{}" agrees with {} of your {} labelled recordings, the current level with {}.	اقتراح: "{}" يتوافق مع {} من تسجيلاتكم المصنّفة البالغ عددها {}، والمستوى الحالي مع {}.
+Use the suggestion	استخدام الاقتراح
+Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	ساعتكم لا تسمح لتطبيق Tremolo بضبط المنبهات، لذا سيفوتها كثير من القياسات المخطط لها. افتحوا Tremolo على الساعة واضغطوا على "السماح بالمنبهات".
+Example data	بيانات نموذجية
+Everything you see now is made up, to show what Tremolo looks like after a few trials. Your own data is safe and untouched, and your watch keeps measuring.	كل ما ترونه الآن مختلَق، لإظهار شكل Tremolo بعد بضع فترات قياس. بياناتكم الخاصة آمنة ولم تُمسّ، وساعتكم تواصل القياس.
+Back to my own data	العودة إلى بياناتي
+Curious what the results look like? Open an example with made-up trials. Your own data stays as it is, and you can go back at any time.	هل تودون معرفة شكل النتائج؟ افتحوا مثالًا فيه فترات قياس مختلَقة. تبقى بياناتكم كما هي، ويمكنكم العودة في أي وقت.
+Preparing the example…	جارٍ تحضير المثال…
+Show an example	عرض مثال
+Example	مثال
+You are looking at example data. Go to the home screen to return to your own.	أنتم تشاهدون بيانات نموذجية. انتقلوا إلى الشاشة الرئيسية للعودة إلى بياناتكم.
+Delete this trial	حذف فترة القياس هذه
+Delete this trial?	حذف فترة القياس هذه؟
+The trial and all its measurements are removed for good, and it no longer counts in comparisons. Your daily ratings and events are kept.	تُحذف فترة القياس وكل قياساتها نهائيًا، ولا تعود تُحتسب في المقارنات. تبقى تقييماتكم اليومية وأحداثكم محفوظة.
+Keep	إبقاء
+Working at home	عمل من المنزل
+Working away from home	عمل خارج المنزل
+Day off	يوم عطلة
+on days working at home	في أيام العمل من المنزل
+on days working away from home	في أيام العمل خارج المنزل
+on days off	في أيام العطلة
+The kind of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	نوع اليوم مختلف: {}% من قياسات {} أُخذت {}، مقابل {}% لدى {}.
+By kind of day	حسب نوع اليوم
+What kind of day is today?	ما نوع هذا اليوم؟
+And yesterday?	وأمس؟
+Tremor often differs between kinds of days. The report shows them apart, and warns when two settings were measured on different kinds of days.	يختلف الرعاش في كثير من الأحيان بين أنواع الأيام. يعرضها التقرير كلًّا على حدة، وينبّه عندما يُقاس إعدادان في أنواع مختلفة من الأيام.
+Single trials	فترات قياس منفردة
+Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	تُدرج كل فترة قياس منتهية على حدة، الأحدث أولًا. اختاروا اثنتين للمقارنة، مثلًا فترتي قياس للإعداد نفسه في أنواع مختلفة من الأيام.
+This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	فترة القياس هذه تقيس ليلًا ونهارًا، ولا توجد بيانات نوم مرتبطة. سيقدّر Tremolo وقت نومكم من مدى سكون ذراعكم، ويستبعد تلك القياسات. ربط بيانات النوم أو ضبط ساعات اليقظة، وكلاهما في «الإعدادات»، أجدر بالثقة.
+Set the kind of day for earlier days	تحديد نوع اليوم للأيام السابقة
+Kind of day	نوع اليوم
+Set what kind of day each day was. Reports and comparisons use it right away.	حدّدوا نوع كل يوم. تستخدمه التقارير والمقارنات فورًا.
+A trial is running.	توجد فترة قياس جارية.
+Keep measuring when no trial is running	مواصلة القياس عندما لا توجد فترة قياس جارية
+Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	عندها تواصل الساعة أخذ قياسات مخفية بين فترات القياس، ويقول إشعارها "المراقبة اليومية مفعّلة". تظهر هذه القياسات في «الخط الزمني» فقط، حيث تبيّن كيف يتطور رعاشكم على مدى أسابيع. لا تُحتسب أبدًا ضمن فترة قياس. هذا مفيد بعد أن تتوقفوا عن اختبار الإعدادات، ويضيف القليل ما دمتم تجرون فترة قياس تلو أخرى. يستهلك ذلك بطارية الساعة.
+Everyday monitoring is on, so the watch keeps measuring for your timeline. These measurements do not count towards any trial. You can switch this off in Settings.	المراقبة اليومية مفعّلة، لذا تواصل الساعة القياس من أجل خطكم الزمني. لا تُحتسب هذه القياسات ضمن أي فترة قياس. يمكنكم إيقاف ذلك من «الإعدادات».
+Your own symptoms	أعراضكم الخاصة
+The watch measures tremor only. Add other things you want to follow, such as a neck pull or restless legs. The daily rating then asks for a score for each, and reports and comparisons show them next to the tremor.	الساعة تقيس الرعاش فقط. أضيفوا أمورًا أخرى تريدون متابعتها، مثل شدّ في الرقبة أو تململ الساقين. عندها يطلب التقييم اليومي درجة لكل منها، وتعرضها التقارير والمقارنات بجانب الرعاش.
+Symptom	عَرَض
+Add	إضافة
+Removing a symptom keeps the scores already given; they stay in the reports.	إزالة عَرَض تُبقي الدرجات المعطاة من قبل؛ فهي تبقى في التقارير.
+A remote control usually names the sides after the body. The left side of the brain steers the right side of the body, and the other way round.	جهاز التحكم عن بعد يسمّي الجانبين عادةً بحسب الجسم. الجانب الأيسر من الدماغ يتحكم في الجانب الأيمن من الجسم، والعكس صحيح.
+Left side of the brain (right side of the body)	الجانب الأيسر من الدماغ (الجانب الأيمن من الجسم)
+Right side of the brain (left side of the body)	الجانب الأيمن من الدماغ (الجانب الأيسر من الجسم)
+Save as a new setting	حفظ كإعداد جديد
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results.	هل تختبرون البرنامج نفسه بسعة أخرى؟ غيّروا السعة أعلاه واحفظوه كإعداد جديد. يبقى الأصل كما كان، ويحصل كل منهما على نتائجه الخاصة.
+Tap what fits, or describe it yourself below.	اضغطوا على ما يناسب، أو صِفوه بأنفسكم أدناه.
+Tightness or pulling in face, hand or arm	شدّ أو انقباض في الوجه أو اليد أو الذراع
+Slurred speech	كلام غير واضح
+Flashes of light	ومضات ضوئية
+Slow or clumsy hand	بطء أو قلة مهارة في اليد
+Tingling	تنميل
+Balance or walking worse	تراجع التوازن أو المشي
+Export all finished trials	تصدير كل فترات القياس المنتهية
+One file with the measurements, ratings and events of every finished trial, and the setting each was measured on. For your own analysis or to hand to someone who helps you; it cannot be restored into the app.	ملف واحد فيه قياسات وتقييمات وأحداث كل فترة قياس منتهية، والإعداد الذي قيست عليه كل منها. لتحليلكم الخاص أو لتسليمه إلى من يساعدكم؛ ولا يمكن استعادته إلى التطبيق.
+Exported trials: {}	فترات القياس المصدَّرة: {}
+The export could not be saved.	تعذّر حفظ ملف التصدير.
+body	الجسم
+Body left (right brain)	يسار الجسم (يمين الدماغ)
+Body right (left brain)	يمين الجسم (يسار الدماغ)
+Left brain (right body)	يسار الدماغ (يمين الجسم)
+Right brain (left body)	يمين الدماغ (يسار الجسم)
+Type the values as your remote shows them: by side of the body.	اكتبوا القيم كما يعرضها جهاز التحكم عن بعد: بحسب جانب الجسم.
+Left side of your body	الجانب الأيسر من جسمكم
+Right side of your body	الجانب الأيمن من جسمكم
+Shown as L on most remotes. Your DBS programmer calls this the right side of the brain.	يظهر بالحرف L في معظم أجهزة التحكم عن بعد. مختص برمجة DBS يسمّيه الجانب الأيمن من الدماغ.
+Shown as R on most remotes. Your DBS programmer calls this the left side of the brain.	يظهر بالحرف R في معظم أجهزة التحكم عن بعد. مختص برمجة DBS يسمّيه الجانب الأيسر من الدماغ.
+Your DBS settings	إعدادات DBS الخاصة بكم
+The programs and amplitudes you want to compare. Add new ones here whenever you get them, also while a trial is running.	البرامج والسعات التي تريدون مقارنتها. أضيفوا الجديد منها هنا متى حصلتم عليه، حتى أثناء فترة قياس جارية.
+No settings yet.	لا توجد إعدادات بعد.
+Tap the photo to enlarge it and zoom in.	اضغطوا على الصورة لتكبيرها وتقريبها.
+Enlarge the photo	تكبير الصورة
+Pinch to zoom, or tap twice.	باعدوا بين إصبعين للتقريب، أو اضغطوا مرتين.
+Read the values from the photo	قراءة القيم من الصورة
+Reading the photo…	جارٍ قراءة الصورة…
+The values could not be read from this photo.	تعذّرت قراءة القيم من هذه الصورة.
+Found on the photo	ما وُجد في الصورة
+Left side of your body (right side of the brain)	الجانب الأيسر من جسمكم (الجانب الأيمن من الدماغ)
+Right side of your body (left side of the brain)	الجانب الأيمن من جسمكم (الجانب الأيسر من الدماغ)
+Check every value against the photo. The photo shows the setting as it was programmed; if you changed the amplitude with your remote since, type the current one.	قارنوا كل قيمة بالصورة. تعرض الصورة الإعداد كما بُرمج؛ إذا غيّرتم السعة بجهاز التحكم عن بعد بعد ذلك، فاكتبوا القيمة الحالية.
+Fill in	تعبئة
+Nothing found.	لم يُعثر على شيء.
+{} and {} each cover only about one day, so an unusual day can explain a difference.	{} و{} يغطي كل منهما نحو يوم واحد فقط، لذا قد يفسّر يوم غير معتاد الفرق.
+{} covers only about one day, so an unusual day can explain a difference.	{} يغطي نحو يوم واحد فقط، لذا قد يفسّر يوم غير معتاد الفرق.
+Walking pace (1 check)	سرعة المشي (قياس واحد)
+tremor {}, side effects {}, mood {} (1 day)	الرعاش {}، الآثار الجانبية {}، المزاج {} (يوم واحد)
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results. Finished trials always keep the values they were measured on.	هل تختبرون البرنامج نفسه بسعة أخرى؟ غيّروا السعة أعلاه واحفظوه كإعداد جديد. يبقى الأصل كما كان، ويحصل كل منهما على نتائجه الخاصة. فترات القياس المنتهية تحتفظ دائمًا بالقيم التي قيست عليها.
+{} has too few usable measurements ({}) to say whether the comparison is fair.	لدى {} قياسات صالحة أقل ({}) من أن يمكن القول إن كانت المقارنة عادلة.
+Compared only within the same time of day and activity, a difference in time with tremor of {} percentage points appears. The circumstances may have hidden it.	عند المقارنة ضمن الوقت نفسه من اليوم والنشاط نفسه فقط، يظهر فرق في الوقت مع الرعاش قدره {} نقطة مئوية. ربما أخفته الظروف.
+Compared only within the same time of day and activity, the difference in time with tremor grows from {} to {} percentage points. The circumstances may have hidden part of it.	عند المقارنة ضمن الوقت نفسه من اليوم والنشاط نفسه فقط، يزداد الفرق في الوقت مع الرعاش من {} إلى {} نقطة مئوية. ربما أخفت الظروف جزءًا منه.
+Uncertainty: 95% confidence intervals by a two-stage bootstrap: whole days are resampled first, then recordings within each day, so that differences between days widen the interval. With only one or two days measured, the spread between days is poorly known and true uncertainty is larger.	عدم اليقين: فواصل ثقة 95% بطريقة bootstrap على مرحلتين: يُعاد أولًا سحب عينات من الأيام الكاملة، ثم من التسجيلات داخل كل يوم، بحيث توسّع الفروق بين الأيام الفاصل. عند قياس يوم أو يومين فقط، يكون التباين بين الأيام غير معروف جيدًا وعدم اليقين الحقيقي أكبر.
+Sampling: 20-second recordings at random intervals of roughly {} to {} minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	أخذ العينات: تسجيلات مدتها 20 ثانية على فترات عشوائية تتراوح تقريبًا بين {} و{} دقيقة خلال ساعات يقظة المريض. لا يستطيع المريض معرفة وقت التسجيل ولا يرى أي نتائج حتى تنتهي فترة القياس (أو تنتهي خطة كاملة متعددة الإعدادات).
+Patient's photo of the programmer screen, as the setting was programmed. If the amplitude differs from the table above, the patient changed it with the remote; the table shows what was in use during the trials.	صورة التقطها المريض لشاشة جهاز البرمجة، كما بُرمج الإعداد. إذا اختلفت السعة عن الجدول أعلاه، فقد غيّرها المريض بجهاز التحكم عن بعد؛ يعرض الجدول ما كان مستخدمًا خلال فترات القياس.
+Trial started	بداية فترة القياس
+Length	المدة
+Usable measurements	القياسات الصالحة
+Typical strength °/s	الشدة المعتادة °/s
+Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	الأيام أيام تقويمية؛ اليوم الأول والأخير من فترة القياس يكونان عادةً غير كاملين. نوع اليوم هو ما أفاد به المريض.
+Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	قيد القياس الآن. إذا غيّرتم التحفيز، فاستخدموا «غيّرتُ إعداد DBS» في الشاشة الرئيسية.
+This setting cannot be deleted now: it is being measured or is part of a running plan.	لا يمكن حذف هذا الإعداد الآن: إنه قيد القياس أو جزء من خطة جارية.
+Delete this setting	حذف هذا الإعداد
+Delete this setting?	حذف هذا الإعداد؟
+It is removed from your list of settings.	يُزال من قائمة إعداداتكم.
+It is removed from your list of settings. Its trial stays in your results, with the values it was measured on.	يُزال من قائمة إعداداتكم. تبقى فترة قياسه في نتائجكم، مع القيم التي قيس عليها.
+It is removed from your list of settings. Its {} trials stay in your results, with the values they were measured on.	يُزال من قائمة إعداداتكم. تبقى فترات قياسه (العدد: {}) في نتائجكم، مع القيم التي قيست عليها.
+Changed DBS setting	تم تغيير إعداد DBS
+There is no running trial to record a switch for.	لا توجد فترة قياس جارية لتدوين تبديل لها.
+the setting you were on	الإعداد الذي كنتم عليه
+Use this when you changed your stimulation while this trial runs. The trial is split at the moment of the switch, so what was measured before it stays with the setting you were on.	استخدموا هذا إذا غيّرتم التحفيز أثناء فترة القياس هذه. تُقسم فترة القياس عند لحظة التبديل، فيبقى ما قيس قبلها مع الإعداد الذي كنتم عليه.
+Trial running on	فترة القياس جارية على
+1. Which setting are you on now?	1. على أي إعداد أنتم الآن؟
+Same program at other values, such as a new amplitude? Open the setting you were on, change the values and choose Save as a new setting. It then appears in this list.	البرنامج نفسه بقيم أخرى، مثل سعة جديدة؟ افتحوا الإعداد الذي كنتم عليه، غيّروا القيم واختاروا «حفظ كإعداد جديد». يظهر بعدها في هذه القائمة.
+Open the setting I was on	فتح الإعداد الذي كنت عليه
+2. When did you switch?	2. متى بدّلتم؟
+Time of the switch	وقت التبديل
+That is before this trial started measuring ({}). Choose a later time.	هذا قبل أن تبدأ فترة القياس هذه بالقياس ({}). اختاروا وقتًا لاحقًا.
+Time after the switch that is left out, to let the new setting settle. Choose None for a small change.	الوقت بعد التبديل الذي لا يُحتسب، ليستقر الإعداد الجديد. اختاروا «بدون» إذا كان التغيير صغيرًا.
+With this settling-in time nothing is left to measure before the trial ends.	مع فترة التأقلم هذه لا يبقى شيء للقياس قبل انتهاء فترة القياس.
+Measurements up to {} stay with {}. From then on they count for {}.	القياسات حتى {} تبقى مع {}. وبعد ذلك تُحتسب ضمن {}.
+Measurements up to {} stay with {}. After settling in, from {}, they count for {}.	القياسات حتى {} تبقى مع {}. وبعد التأقلم، ابتداءً من {}، تُحتسب ضمن {}.
+Trial ends	تنتهي فترة القياس
+Record the switch	تدوين التبديل
+I changed my DBS setting	غيّرتُ إعداد DBS
+Hand resting in lap	اليد مرتاحة في الحِجر
+Sit down. Rest the hand with the watch in your lap, relaxed, and look away from it.	اجلسوا. أريحوا اليد التي عليها الساعة في حِجركم باسترخاء، ولا تنظروا إليها.
+Arm hanging	الذراع متدلية
+Stand up. Let the arm with the watch hang relaxed by your side.	قفوا. دعوا الذراع التي عليها الساعة تتدلى باسترخاء بجانبكم.
+Arms held out	الذراعان ممدودتان
+Hold both arms straight out in front of you, palms down.	مدّوا الذراعين باستقامة أمامكم، والكفّان إلى الأسفل.
+Elbows bent, hands at chest	المرفقان مثنيان واليدان عند الصدر
+Lift your elbows sideways and hold your hands in front of your chest, fingertips almost touching.	ارفعوا المرفقين إلى الجانبين وأبقوا اليدين أمام الصدر، وأطراف الأصابع تكاد تتلامس.
+Position that brings it out most	الوضعية التي تُظهره أكثر
+Hold the arm in the position in which your tremor or pulling is usually worst.	أبقوا الذراع في الوضعية التي يكون فيها الرعاش أو الشدّ عادةً في أسوأ حالاته.
+Finger to nose	الإصبع إلى الأنف
+Touch your nose, then stretch the arm out fully. Repeat slowly for the whole recording.	المسوا أنفكم، ثم مدّوا الذراع كاملة. كرّروا ذلك ببطء طوال التسجيل.
+Pouring	السكب
+Pour water from one cup into another and back, with the hand wearing the watch.	اسكبوا الماء من كوب إلى آخر ثم أعيدوه، باليد التي عليها الساعة.
+Drinking	الشرب
+Lift a cup of water to your mouth and put it down again. Repeat.	ارفعوا كوب ماء إلى الفم ثم ضعوه. كرّروا ذلك.
+Spoon	الملعقة
+Bring a spoon from a bowl to your mouth and back. Repeat.	انقلوا ملعقة من وعاء إلى الفم ثم أعيدوها. كرّروا ذلك.
+Writing	الكتابة بالقلم
+Write a sentence or draw a large spiral with the hand wearing the watch.	اكتبوا جملة أو ارسموا لولبًا كبيرًا باليد التي عليها الساعة.
+Typing	الكتابة على لوحة المفاتيح
+Type on a keyboard as you normally do.	اكتبوا على لوحة مفاتيح كما تفعلون عادةً.
+Holding the phone	إمساك الهاتف
+Hold this phone in the hand wearing the watch, as if you were reading it.	أمسكوا هذا الهاتف باليد التي عليها الساعة، كما لو كنتم تقرؤون منه.
+Brush your teeth, or make that movement, with the hand wearing the watch.	نظّفوا أسنانكم بالفرشاة، أو قلّدوا تلك الحركة، باليد التي عليها الساعة.
+Stirring	التقليب
+Stir in a cup or a pan with the hand wearing the watch.	قلّبوا في كوب أو قدر باليد التي عليها الساعة.
+Walk around at your normal pace with your arms loose.	امشوا بسرعتكم المعتادة والذراعان مرتخيتان.
+Waving or shaking hands	تلويح أو مصافحة
+Wave, or shake hands with someone, for the whole recording.	لوّحوا، أو صافحوا شخصًا، طوال التسجيل.
+Guided session	جلسة موجَّهة
+About fifteen minutes of short tasks, each recorded by the watch and scored by you. These scored recordings are what the analysis is checked against.	نحو خمس عشرة دقيقة من المهام القصيرة، تسجّل الساعة كلًّا منها وتقيّمونها أنتم. بهذه التسجيلات المقيَّمة يُتحقق من التحليل.
+Start a guided session	بدء جلسة موجَّهة
+You do {} short tasks. The watch records each for 20 seconds, and afterwards you say how strong the tremor was. It takes about fifteen minutes.	تؤدون {} من المهام القصيرة. تسجّل الساعة كل مهمة لمدة 20 ثانية، وبعدها تذكرون مدى شدة الرعاش. تستغرق الجلسة نحو خمس عشرة دقيقة.
+Have ready: two cups with some water, a spoon and a bowl, pen and paper, a keyboard and a toothbrush. Skip any task you cannot do.	جهّزوا: كوبين فيهما قليل من الماء، وملعقة ووعاء، وقلمًا وورقة، ولوحة مفاتيح وفرشاة أسنان. تخطّوا أي مهمة لا تستطيعون أداءها.
+Some tasks are everyday movements without tremor. Score those honestly too: they show whether the analysis keeps quiet when it should.	بعض المهام حركات يومية بلا رعاش. قيّموها بصدق هي أيضًا: فهي تبيّن هل يلتزم التحليل الصمت حين ينبغي ذلك.
+Scored recordings so far	التسجيلات المقيَّمة حتى الآن
+Continue with task {}	المتابعة من المهمة {}
+Start from the first task	البدء من المهمة الأولى
+Begin	بدء
+Task {} of {}	المهمة {} من {}
+After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	بعد الضغط على «تسجيل» لديكم {} من الثواني لاتخاذ الوضعية. صافرة واحدة: يبدأ التسجيل. صافرتان: انتهى.
+Record	تسجيل
+Skip this task	تخطي هذه المهمة
+Get into position: {}	اتخذوا الوضعية: {}
+Recording: {}	جارٍ التسجيل: {}
+How strong was the tremor in that hand?	ما مدى شدة الرعاش في تلك اليد؟
+Slight: barely visible. Mild: clearly visible. Moderate: it got in the way. Severe: the task was hardly possible.	طفيف: يكاد لا يُرى. خفيف: واضح للعين. متوسط: أعاق المهمة. شديد: كادت المهمة تتعذّر.
+0 None	0 لا شيء
+1 Slight	1 طفيف
+2 Mild	2 خفيف
+3 Moderate	3 متوسط
+4 Severe	4 شديد
+Was it jerky or irregular?	هل كان متقطعًا أو غير منتظم؟
+Save and go on	حفظ ومتابعة
+It went wrong, record again	حدث خطأ، إعادة التسجيل
+Session finished	انتهت الجلسة
+You scored {} recordings this time. Thank you: every session makes the check of the analysis firmer.	قيّمتم {} من التسجيلات هذه المرة. شكرًا لكم: كل جلسة تجعل التحقق من التحليل أمتن.
+Sessions on different days, and on different DBS settings, are worth more than one long one.	جلسات في أيام مختلفة، وعلى إعدادات DBS مختلفة، أنفع من جلسة واحدة طويلة.
+Yes	نعم
+No	لا
+Time with tremor, by part of the day	الوقت مع الرعاش، حسب جزء اليوم
+Morning (8–12)	الصباح (8–12)
+Afternoon (12–17)	بعد الظهر (12–17)
+Early evening (17–20)	أول المساء (17–20)
+Late evening (20–24)	آخر المساء (20–24)
+too few measurements	قياسات قليلة جدًا
+No part of the day shows a clear difference.	لا يُظهر أي جزء من اليوم فرقًا واضحًا.
+{}: {} had clearly less tremor.	{}: كان الرعاش أقل بوضوح مع {}.
+* Fewer than {} days on one of the two: too few days to judge.	* أقل من {} من الأيام لدى أحد الإعدادين: أيام أقل من أن يُحكم بها.
+Which hand do you write with?	بأي يد تكتبون؟
+The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.	اليد الأكثر استخدامًا تتحرك أكثر خلال النهار، مما يجعل قياس الرعاش أصعب. يذكر التقرير ذلك.
+ (dominant hand)	 (اليد المسيطرة)
+ (non-dominant hand)	 (اليد غير المسيطرة)
+Part of the day	جزء اليوم
+Verdict	الحكم
+too few days to judge	أيام أقل من أن يُحكم بها
+clearly less tremor with {}	رعاش أقل بوضوح مع {}
+no clear difference	لا فرق واضح
+Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	النسبة المئوية للوقت مع الرعاش، مع عدد القياسات بين قوسين. لا يحصل جزء اليوم على حكم إلا بوجود {} من الأيام على الأقل لكلا الإعدادين.

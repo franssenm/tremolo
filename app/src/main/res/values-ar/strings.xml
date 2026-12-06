@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Tremolo · سجّل الآن</string>
+    <string name="widget_description">تسجيل حدث رعاش بنقرة واحدة</string>
+    <string name="widget_bad">الرعاش شديد</string>
+    <string name="widget_good">الرعاش خفيف</string>
+    <string name="widget_side_effect">أثر جانبي</string>
+    <string name="widget_rate">تقييم اليوم</string>
+</resources>

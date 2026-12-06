@@ -76,4 +76,30 @@ class TranslatorTest {
         assertEquals("Opslaan", Translations.forLanguage("nl")!!.translate("Save"))
         assertEquals("Vastgelegd: Tremor erg", Translations.forLanguage("nl")!!.translate("Logged: Tremor bad"))
     }
+
+    @Test
+    fun everyOtherDictionaryCoversTheSameTextsAsTheDutchOne() {
+        fun entries(language: String) = Translations.parse(
+            javaClass.getResourceAsStream("/i18n/$language.tsv")!!.bufferedReader(Charsets.UTF_8).readLines(),
+        )
+        val dutch = entries("nl").keys
+        val numbered = Regex("""\{(\d+)\}""")
+        Translations.languages.filter { it != "en" && it != "nl" }.forEach { language ->
+            val own = entries(language)
+            assertEquals("texts in $language", dutch, own.keys)
+            own.forEach { (key, value) ->
+                assertTrue("$language, empty translation of: $key", value.isNotBlank())
+                val wanted = key.split("{}").size - 1
+                val inOrder = value.split("{}").size - 1
+                val byNumber = numbered.findAll(value).map { it.groupValues[1].toInt() }.toList()
+                // Either every value in the English order, or every one by its number.
+                val fits = (inOrder == wanted && byNumber.isEmpty()) ||
+                    (inOrder == 0 && byNumber.sorted() == (1..wanted).toList())
+                assertTrue("$language, placeholders in: $key", fits)
+            }
+            val translator = Translations.forLanguage(language)
+            assertNotNull(translator)
+            assertTrue("$language translates Save", translator!!.translate("Save") != "Save")
+        }
+    }
 }

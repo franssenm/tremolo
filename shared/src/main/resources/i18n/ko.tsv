@@ -1,0 +1,886 @@
+# English<TAB>translation. {} marks a value filled in by the app. \n is a line break.
+Tremor	떨림
+Posture: dystonic pulling	자세: 근긴장이상성 당김
+Your tremor range is set to {}–{} Hz, from {} recordings.	떨림 범위는 {}–{} Hz로 설정되어 있습니다(기록 {}개 기준).
+Tremor range not set: it needs at least {} recordings labelled as tremor in which tremor was found ({} so far).	떨림 범위 미설정: 떨림 라벨을 붙인 기록 중 떨림이 감지된 것이 최소 {}개 필요합니다(현재 {}개).
+Dystonic posture set from {} recording(s).	근긴장이상 자세가 기록 {}개를 바탕으로 설정되었습니다.
+Dystonic posture not set: record a "{}" sample first.	근긴장이상 자세 미설정: 먼저 "{}" 기록을 만드세요.
+Tremolo logged: {}	Tremolo 일지에 남김: {}
+Tremor bad	떨림 심함
+Tremor good	떨림 양호
+Side effect	부작용
+Reminders	알림
+How was today?	오늘은 어땠나요?
+Rate today's tremor, side effects and mood.	오늘의 떨림, 부작용, 기분을 평가하세요.
+Trial finished	측정 기간이 끝났습니다
+Your tremor report is ready.	떨림 보고서가 준비되었습니다.
+DBS appointment tomorrow	내일 DBS 진료 예약
+Open Tremolo to share the report for your DBS programmer.	Tremolo를 열어 DBS 프로그래밍 담당자에게 줄 보고서를 공유하세요.
+Reminder	알림
+Medication	약
+Time for {}	시간이 되었습니다: {}
+Tap Done when finished.	끝나면 완료를 누르세요.
+Tap Taken once you have taken it.	복용한 뒤 복용함을 누르세요.
+Done	완료
+Taken	복용함
+Light	가볍게
+about 4 an hour	시간당 약 4회
+Balanced	균형
+about 8 an hour	시간당 약 8회
+Detailed	자세히
+about 15 an hour	시간당 약 15회
+contacts {}	접점 {}
+Left	왼쪽
+Right	오른쪽
+Tremolo is not a medical device. Tremor strength is wrist rotation speed in the 3–12 Hz band (degrees per second). Ranges in brackets are 95% confidence intervals. Discuss any change of stimulation with your clinician.	Tremolo는 의료기기가 아닙니다. 떨림 강도는 3–12 Hz 대역의 손목 회전 속도(초당 도)입니다. 괄호 안의 범위는 95% 신뢰구간입니다. 자극을 변경할 때는 항상 담당 의료진과 상의하세요.
+Tremolo summary for clinician	의료진용 Tremolo 요약
+Generated {}. Settings are listed from least to most time with tremor. All finished trials of a setting are combined.	작성일: {}. 설정은 떨림이 있는 시간이 적은 것부터 많은 순으로 나열됩니다. 한 설정의 완료된 측정 기간은 모두 합쳐집니다.
+Trials / measurements	측정 기간 / 측정
+ (too few to rely on)	 (신뢰하기에 너무 적음)
+Patient's own ratings, 0-10 (average)	환자 본인의 평가, 0-10 (평균)
+Best setting against each other one	가장 좋은 설정과 다른 각 설정의 비교
+time with tremor	떨림이 있는 시간
+ percentage points	 퍼센트포인트
+How to read this	읽는 방법
+Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	측정은 스마트워치가 환자가 예측할 수 없는 무작위 순간에, 깨어 있는 시간당 여러 번 수행한 20초 길이의 손목 기록입니다. 걷는 중, 큰 움직임 중, 수면 중의 기록은 제외됩니다. 이 방법은 임상적으로 검증되지 않았습니다.
+Tremolo report for DBS programming	DBS 프로그래밍을 위한 Tremolo 보고서
+Generated {}. Data collected by the patient with a smartwatch and phone. Tremolo is not a medical device and the method has not been clinically validated; see "Method and limits" at the end.	작성일: {}. 환자가 스마트워치와 휴대전화로 수집한 데이터입니다. Tremolo는 의료기기가 아니며 이 방법은 임상적으로 검증되지 않았습니다. 끝부분의 "방법과 한계"를 참조하세요.
+Watch worn on	워치 착용 위치
+{} wrist	{} 손목
+Watch	워치
+, {} Hz gyroscope	, {} Hz 자이로스코프
+, no off-wrist sensor	, 손목 착용 감지 센서 없음
+Period covered	포함 기간
+Tremor band	떨림 대역
+{}–{} Hz (calibrated to this patient)	{}–{} Hz (이 환자에 맞게 보정됨)
+3–12 Hz (not personally calibrated)	3–12 Hz (개인별 보정 안 됨)
+Smallest tremor counted	집계되는 가장 약한 떨림
+{} °/s RMS wrist rotation	{} °/s RMS 손목 회전
+Analysis version	분석 버전
+1. Settings tested	1. 시험해 본 설정
+Listed from least to most time with tremor. Letters are used in the tables below.	떨림이 있는 시간이 적은 것부터 많은 순으로 나열됩니다. 아래 표에서는 문자로 표시합니다.
+Side	쪽
+Amplitude (mA)	진폭 (mA)
+Pulse width (µs)	펄스 폭 (µs)
+Frequency (Hz)	주파수 (Hz)
+Contacts	접점
+No stimulation parameters were entered for this setting.	이 설정에는 자극 매개변수가 입력되지 않았습니다.
+Patient's note: {}	환자 메모: {}
+Patient's photo of the programmer screen:	환자가 찍은 프로그래밍 기기 화면 사진:
+Data quality {} for the trial of {}: {}	{2} 측정 기간의 데이터 품질 {1}: {3}
+Tested: {}	시험해 본 기간: {}
+, {} wrist	, {} 손목
+2. Tremor from hidden wrist measurements	2. 숨은 손목 측정으로 본 떨림
+Time with tremor (95% CI)	떨림이 있는 시간 (95% CI)
+Typical strength °/s (95% CI)	일반적인 강도 °/s (95% CI)
+Top 10% above °/s	상위 10%의 기준값 °/s
+Frequency Hz	주파수 Hz
+* Fewer than {} measurements: too few to rely on.	* 측정 {}회 미만: 신뢰하기에 너무 적음.
+3. Time with tremor by situation and time of day	3. 상황별·시간대별 떨림이 있는 시간
+At rest	안정 시
+Hand in use	손 사용 중
+Percent of time with tremor, with the number of measurements in brackets. A dash means fewer than five.	떨림이 있는 시간의 비율(%)이며, 괄호 안은 측정 횟수입니다. 줄표는 5회 미만을 뜻합니다.
+4. Tolerability and the patient's own view	4. 내약성과 환자 본인의 평가
+Days rated	평가한 날
+Tremor 0–10	떨림 0–10
+Side effects 0–10	부작용 0–10
+Mood 0–10	기분 0–10
+Side effects logged	일지에 남긴 부작용
+"Tremor bad" logged	일지에 남긴 "떨림 심함"
+Ratings: 0 = none (for mood: very good), 10 = worst.	평가: 0 = 없음(기분은 매우 좋음), 10 = 가장 심함.
+{}. {}, in the patient's words:	{}. {}, 환자가 쓴 표현 그대로:
+{}. Function tests	{}. 기능 검사
+Rest test °/s	안정 검사 °/s
+Posture test °/s	자세 검사 °/s
+Taps in 15 s	15초 동안 두드린 횟수
+Spiral wobble %	나선 흔들림 %
+Voice wavering %	목소리 떨림 %
+Averages, with the number of tests in brackets. Rest and posture tests are 30-second watch recordings the patient started knowingly (tremor-band wrist rotation). The others are done on the phone: alternate tapping of two targets, tracing a spiral (fast deviation from the line as % of its radius), syllable repetition rate, and 2–12 Hz loudness modulation of a held vowel.	평균이며, 괄호 안은 검사 횟수입니다. 안정 검사와 자세 검사는 환자가 알고 시작한 30초 길이의 워치 기록입니다(떨림 대역의 손목 회전). 나머지는 휴대전화로 합니다: 두 목표를 번갈아 두드리기, 나선 따라 그리기(선에서 빠르게 벗어난 정도를 반지름의 %로 표시), 음절 반복 속도, 길게 낸 모음의 2–12 Hz 음량 변조.
+{}. Walking	{}. 보행
+Measurements while walking	걷는 중의 측정
+Pace (steps/min)	걸음 속도 (걸음/분)
+Arm swing °/s	팔 흔들기 °/s
+Medians, for the arm wearing the watch. Reduced arm swing or slower pace can accompany some settings.	워치를 찬 팔의 중앙값입니다. 일부 설정에서는 팔 흔들기가 줄거나 걸음이 느려질 수 있습니다.
+{}. Statistical comparison with setting A	{}. 설정 A와의 통계적 비교
+Method and limits	방법과 한계
+Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resampled to 50 Hz, on the arm stated above. Watch models differ in sensor noise, so compare settings measured with the same watch.	센서: 손목에 차는 Wear OS 스마트워치의 3축 자이로스코프와 가속도계이며, 50 Hz로 재표본화하고, 위에 적힌 팔에 착용했습니다. 워치 모델마다 센서 잡음이 다르므로 같은 워치로 측정한 설정끼리 비교하세요.
+Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	표본 추출: 환자가 깨어 있는 시간 동안 약 8~22분의 무작위 간격으로 20초씩 기록합니다. 환자는 기록 시점을 알 수 없으며, 측정 기간(또는 여러 설정으로 이루어진 계획 전체)이 끝날 때까지 결과를 볼 수 없습니다.
+Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope signal. Strength is RMS angular velocity in that band. Rhythms explained by walking, harmonics of slower movement, impacts or broadband movement are rejected.	떨림: 자이로스코프 신호의 떨림 대역에서 지속되는(3초 이상) 좁은 대역의 리듬입니다. 강도는 그 대역의 RMS 각속도입니다. 걷기, 더 느린 움직임의 고조파, 충격, 광대역 움직임으로 설명되는 리듬은 제외합니다.
+Excluded: recordings while walking or during large movement, and moments when the watch was off the wrist or charging.	제외: 걷는 중이거나 큰 움직임 중의 기록, 워치를 손목에서 벗었거나 충전 중이던 순간.
+Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	수면: 수면 중에는 떨림이 멈추어 결과를 희석시키므로 수면 중의 기록은 제외합니다. 환자가 워치의 수면 추적을 연결한 경우 그 정보를 사용하고, 그렇지 않으면 팔 움직임이 전혀 없는 기록이 3회 이상 연속되고 그 기간이 45분 이상일 때 수면으로 봅니다.
+Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in time are not independent, so true uncertainty is somewhat larger.	불확실성: 기록에 대한 부트스트랩으로 구한 95% 신뢰구간입니다. 시간상 가까운 기록은 서로 독립이 아니므로 실제 불확실성은 다소 더 큽니다.
+Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	한계: 한쪽 팔만 측정합니다. 불규칙한(갑자기 튀는) 근긴장이상성 떨림은 실제보다 적게 집계될 수 있습니다. 기준값은 공학적 추정치이며 임상적으로 검증되지 않았습니다. 환자가 계획을 사용하지 않았다면 설정들이 반드시 무작위 순서로, 또는 같은 일상 조건에서 시험된 것은 아닙니다. 설정 사이의 이월 효과가 있을 수 있습니다.
+Share report	보고서 공유
+Tremolo trial report	Tremolo 측정 기간 보고서
+Few measurements were collected, so these numbers are uncertain.	수집된 측정이 적어서 이 수치는 불확실합니다.
+Results	결과
+Measurements	측정
+Data quality: {}	데이터 품질: {}
+By situation	상황별
+{} ({} checks)	{} (측정 {}회)
+{} of time, {} °/s	시간의 {}, {} °/s
+Time with tremor by hour of day	시각별 떨림이 있는 시간
+Time with tremor by day	날짜별 떨림이 있는 시간
+Guided tests	안내 검사
+not analysable	분석 불가
+{} °/s at {} Hz, {} of time	{} °/s, {} Hz, 시간의 {}
+Hand tests on the phone	휴대전화로 하는 손 검사
+Daily ratings (0 = none, 10 = worst)	일일 평가 (0 = 없음, 10 = 가장 심함)
+tremor {}, side effects {}, mood {}{}	떨림 {}, 부작용 {}, 기분 {}{}
+Logged events	일지 항목
+whole trial {}{}	측정 기간 전체 {}{}
+Pale bars rest on fewer than {} measurements.	옅은 막대는 측정 {}회 미만을 바탕으로 합니다.
+A dot means nothing was measured.	점은 측정된 것이 없다는 뜻입니다.
+Hidden checks used	사용된 숨은 측정
+Left out: asleep	제외: 수면 중
+Left out: walking	제외: 걷는 중
+Left out: other large movement	제외: 그 밖의 큰 움직임
+Skipped: watch off the wrist	건너뜀: 워치를 손목에서 벗음
+Skipped: watch charging	건너뜀: 워치 충전 중
+Could not be analysed	분석할 수 없음
+Only {} usable measurements; at least {} are needed to compare settings.	사용 가능한 측정이 {}회뿐입니다. 설정을 비교하려면 최소 {}회가 필요합니다.
+The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	워치가 계획된 측정 중 {}만 수행했습니다. 워치는 전력을 아끼려고 백그라운드 작업을 미루며, 배터리가 부족하거나 워치가 휴대전화에서 멀리 있으면 더 심해집니다. 측정 기간을 더 길게 잡으면 보완됩니다.
+{} of the checks were skipped because the watch was off the wrist or charging.	건너뛴 측정 {}: 워치를 손목에서 벗었거나 충전 중이었습니다.
+{} of the waking measurements found the arm completely motionless. Either the arm was resting very often, or the watch was lying somewhere instead of being worn; these count as "no tremor".	깨어 있을 때의 측정 중 {}에서 팔이 전혀 움직이지 않았습니다. 팔을 매우 자주 쉬고 있었거나, 워치를 차지 않고 어딘가에 놓아두었을 수 있습니다. 이 측정은 "떨림 없음"으로 집계됩니다.
+Covers less than two days, so day-to-day variation is not captured.	이틀이 채 되지 않아 날마다의 변동은 담기지 않았습니다.
+Good	좋음
+Fair	보통
+Thin	부족
+Hours the watch was set to measure	워치가 측정하도록 설정된 시간
+Checks planned / made	측정 계획 / 수행
+Checks per hour	시간당 측정
+Days with measurements	측정이 있는 날
+Fewest usable on one day	하루 최소 사용 가능 측정
+Hours of the day covered	측정된 하루 중 시간대
+Awake with the arm completely motionless	깨어 있으나 팔이 전혀 움직이지 않음
+Measured while asleep (left out)	수면 중 측정 (제외됨)
+{}, tremor {}	{}, 떨림 {}
+ of the time	 (시간 비율)
+Time with tremor	떨림이 있는 시간
+Checks that found tremor	떨림이 감지된 측정
+Typical tremor strength	일반적인 떨림 강도
+Strongest 10% of checks above	가장 강한 10% 측정의 기준값
+Tremor frequency	떨림 주파수
+At rest in dystonic posture (experimental)	근긴장이상 자세로 안정 시 (실험적)
+Irregular movement at rest (experimental)	안정 시 불규칙한 움직임 (실험적)
+Walking pace ({} checks)	걸음 속도 (측정 {}회)
+{} steps/min	분당 {}걸음
+Arm swing while walking	걸을 때의 팔 흔들기
+Setting {}	설정 {}
+Unknown setting	알 수 없는 설정
+tremor {}, side effects {}, mood {} ({} days)	떨림 {}, 부작용 {}, 기분 {} ({}일)
+ ({} wrist)	 ({} 손목)
+Medication taken	약 복용함
+{} h {} min	{}시간 {}분
+Rest test	안정 검사
+Posture test	자세 검사
+Hidden check	숨은 측정
+Debug capture	디버그 기록
+Arm at rest	팔 안정 시
+Arm in use	팔 사용 중
+Large movement	큰 움직임
+Walking	걷기
+No measurements to show yet.	아직 표시할 측정이 없습니다.
+Bar chart. {}	막대 그래프. {}
+Tap a bar to read it.{}	막대를 누르면 값을 볼 수 있습니다.{}
+ The line marks the {}: {}.	 선은 다음을 나타냅니다. {}: {}.
+ Pale bars rest on fewer than {} measurements.	 옅은 막대는 측정 {}회 미만을 바탕으로 합니다.
+ A dot means nothing was measured.	 점은 측정된 것이 없다는 뜻입니다.
+{}: nothing was measured.	{}: 측정된 것이 없습니다.
+Hide the numbers	숫자 숨기기
+Show the numbers	숫자 보기
+not measured	측정 안 됨
+Back	뒤로
+Still, no tremor	가만히 있음, 떨림 없음
+Tremor, hand resting	떨림, 손을 쉬는 중
+Tremor, arms held out	떨림, 팔을 앞으로 뻗음
+Tremor while using hand	손을 쓸 때의 떨림
+Typing, no tremor	타자, 떨림 없음
+Handshake or waving	악수 또는 손 흔들기
+Eating or drinking, no tremor	먹거나 마시기, 떨림 없음
+Brushing teeth	양치질
+Posture: relaxed	자세: 편안함
+Calibrate	보정
+Every tremor is different. Here you show the watch what your tremor looks like, and what your everyday movements look like, so it can tell them apart. A few minutes here makes every later result more trustworthy.	떨림은 사람마다 다릅니다. 여기서 본인의 떨림과 일상적인 움직임이 어떤 모습인지 워치에 보여 주면, 워치가 둘을 구별할 수 있습니다. 여기서 몇 분만 들이면 이후의 모든 결과를 더 믿을 수 있게 됩니다.
+Best done before a trial rather than during one: these recordings show you results straight away, and changing the calibration re-scores measurements already taken.	측정 기간 중보다는 시작 전에 하는 것이 좋습니다. 이 기록은 결과를 바로 보여 주며, 보정을 바꾸면 이미 한 측정도 다시 평가됩니다.
+Your watch	내 워치
+  ·  {} readings a second	  ·  초당 센서값 {}개
+This watch has everything Tremolo needs.	이 워치는 Tremolo에 필요한 것을 모두 갖추고 있습니다.
+Teach and check the analysis	분석을 학습시키고 확인하기
+Pick what you are about to do, tap Record, then do exactly that for 20 seconds. Each recording is scored against what the analysis decided.	무엇을 할지 고르고 기록을 누른 다음, 20초 동안 정확히 그 동작을 하세요. 각 기록은 분석이 내린 판단과 비교됩니다.
+Recording "{}" for 20 seconds…	"{}" 20초 동안 기록 중…
+Watch not reachable.	워치에 연결할 수 없습니다.
+Record labelled sample	라벨 기록 만들기
+Personal calibration	개인 보정
+Learns your own tremor frequency from the recordings labelled as tremor, and your dystonic wrist posture from a posture recording. Everything stored is then re-analysed.	떨림 라벨을 붙인 기록에서 본인의 떨림 주파수를, 자세 기록에서 근긴장이상성 손목 자세를 학습합니다. 그런 다음 저장된 모든 것을 다시 분석합니다.
+Tremor range now: {}–{} Hz	현재 떨림 범위: {}–{} Hz
+Tremor range now: not calibrated (any 3–12 Hz rhythm can count)	현재 떨림 범위: 보정 안 됨 (3–12 Hz의 모든 리듬이 집계될 수 있음)
+Dystonic posture: set	근긴장이상 자세: 설정됨
+Dystonic posture: not set	근긴장이상 자세: 설정 안 됨
+Calibration cleared.	보정을 지웠습니다.
+Clear	지우기
+Sensitivity	민감도
+How faint a tremor still counts. If your labelled "no tremor" recordings are scored as tremor, lower it; if a tremor you can feel is missed, raise it.	얼마나 약한 떨림까지 집계할지 정합니다. "떨림 없음" 라벨을 붙인 기록이 떨림으로 평가되면 낮추고, 느껴지는 떨림을 놓치면 높이세요.
+Only strong	강한 것만
+Normal	보통
+Also faint	약한 것도
+Re-scoring…	다시 평가하는 중…
+Sensitivity set to "{}". Everything stored was re-scored.	민감도를 "{}" 단계로 설정했습니다. 저장된 모든 것을 다시 평가했습니다.
+Other tools	기타 도구
+A trial is already running.	이미 측정 기간이 진행 중입니다.
+Debug trial	디버그 측정 기간
+Started a 10-minute trial with a capture about every minute.	약 1분마다 기록하는 10분짜리 측정 기간을 시작했습니다.
+10-min fast trial	10분 빠른 측정 기간
+Checked the watch for pending data.	워치에 대기 중인 데이터가 있는지 확인했습니다.
+Fetch pending data	대기 중인 데이터 가져오기
+Latest recording: strength by frequency (1–20 Hz)	가장 최근 기록: 주파수별 강도 (1–20 Hz)
+Recent recordings	최근 기록 목록
+Nothing received yet.	아직 받은 것이 없습니다.
+Timeline letters, one per second: T tremor-like, Q quiet, W walking, H harmonic of a slow rhythm, S tail of slow movement, B broadband jitter, I impact.	타임라인 문자(1초에 하나): T 떨림과 유사, Q 조용함, W 걷기, H 느린 리듬의 고조파, S 느린 움직임의 끝자락, B 광대역 흔들림, I 충격.
+No labelled recordings yet.	아직 라벨 기록이 없습니다.
+Agreement: {} of {} recordings	일치: 기록 {2}개 중 {1}개
+{} of {} right	{2}개 중 {1}개 일치
+Disagreements	불일치
+{}: analysis said {}	{}: 분석 결과는 {}
+no tremor	떨림 없음
+Discard	버리기
+Not analysable	분석 불가
+{}  ·  tremor {}	{}  ·  떨림 {}
+No capture to show yet.	아직 표시할 기록이 없습니다.
+Shaded area is the 3–12 Hz tremor band. Peak at {} Hz.	음영 부분은 3–12 Hz 떨림 대역입니다. 최고점은 {} Hz입니다.
+What Tremolo does	Tremolo가 하는 일
+It measures the tremor in your arm with your watch while one DBS setting is active, so you and your clinician can see which setting really works best.	한 가지 DBS 설정이 켜져 있는 동안 워치로 팔의 떨림을 측정하여, 본인과 담당 의료진이 어떤 설정이 실제로 가장 잘 맞는지 볼 수 있게 합니다.
+The watch measures for 20 seconds at moments you cannot predict. Knowing you are being measured changes a tremor, so not knowing gives a truer picture.	워치는 예측할 수 없는 순간에 20초 동안 측정합니다. 측정되고 있다는 것을 알면 떨림이 달라지므로, 모르는 편이 더 실제에 가까운 모습을 보여 줍니다.
+Before your first trial	첫 측정 기간을 시작하기 전에
+Wear the watch on the arm with the tremor, snug enough that it does not slide.	떨림이 있는 팔에 워치를 차고, 미끄러지지 않을 만큼 꼭 맞게 조이세요.
+Open Calibrate and make a few recordings of your tremor, and a few of everyday things without tremor such as eating or typing. Then tap Calibrate. This teaches the app what your tremor looks like.	보정을 열어 떨림을 몇 번 기록하고, 식사나 타자처럼 떨림이 없는 일상 동작도 몇 번 기록하세요. 그런 다음 보정을 누르세요. 이렇게 하면 앱이 본인의 떨림이 어떤 모습인지 배웁니다.
+Add each DBS setting you want to test. A photo of the programmer screen is enough.	시험해 보려는 DBS 설정을 각각 추가하세요. 프로그래밍 기기 화면 사진 한 장이면 충분합니다.
+Testing one setting	설정 하나 시험해 보기
+Switch your DBS to the setting, then start a trial. A week is a good length; a day is too short to trust.	DBS를 해당 설정으로 바꾼 다음 측정 기간을 시작하세요. 일주일이 적당하며, 하루는 믿기에 너무 짧습니다.
+If you only just switched, choose a settling-in time so the old setting can fade first.	방금 바꾸었다면 이전 설정의 효과가 먼저 사라지도록 적응 시간을 선택하세요.
+While the trial runs you see no results. That is on purpose. Wear the watch as much as you can and charge it at a regular time.	측정 기간이 진행되는 동안에는 결과가 보이지 않습니다. 일부러 그렇게 한 것입니다. 워치를 가능한 한 오래 차고, 일정한 시간에 충전하세요.
+Log what you notice: side effects, bad moments, medication. Rate each day in the evening.	알아차린 것을 일지에 남기세요: 부작용, 힘들었던 순간, 약 복용. 매일 저녁 그날을 평가하세요.
+Comparing settings	설정 비교하기
+When trials of two settings are finished, Compare shows them side by side and says whether the difference is larger than chance.	두 설정의 측정 기간이 끝나면 비교에서 둘을 나란히 보여 주고, 그 차이가 우연보다 큰지 알려 줍니다.
+Better still, use a plan: it tests each setting more than once in a random order, which separates a real difference from a good or bad week.	더 좋은 방법은 계획을 쓰는 것입니다. 계획은 각 설정을 무작위 순서로 두 번 이상 시험하여, 실제 차이와 그저 좋았거나 나빴던 한 주를 구별해 줍니다.
+At your appointment	진료 때
+From Compare, share the report for your DBS programmer. It lists each setting with its parameters, tremor, side effects and test results.	비교에서 DBS 프로그래밍 담당자용 보고서를 공유하세요. 각 설정의 매개변수, 떨림, 부작용, 검사 결과가 담겨 있습니다.
+Only change your stimulation in the ways your clinician has allowed.	자극은 담당 의료진이 허용한 방법으로만 바꾸세요.
+Your data	내 데이터
+Everything stays on your phone and watch. Nothing is sent anywhere unless you share a report or save a backup yourself.	모든 것은 휴대전화와 워치에만 남습니다. 직접 보고서를 공유하거나 백업을 저장하지 않는 한 어디로도 전송되지 않습니다.
+Save a backup from Settings now and then, and before changing phones.	가끔, 그리고 휴대전화를 바꾸기 전에 설정에서 백업을 저장하세요.
+How Tremolo works	Tremolo의 작동 방식
+Got it	확인
+Finger tapping	손가락 두드리기
+Spiral drawing	나선 그리기
+Hand and speech tests	손 검사와 말하기 검사
+Short tests of hand control and speech. Settings can trade tremor against control, speed and clear speech, and these put a number on that. Do the hand tests with the hand that has the tremor. Tests done during a trial appear in its report.	손 조절과 말하기에 대한 짧은 검사입니다. 설정에 따라 떨림이 줄어드는 대신 손 조절, 속도, 또렷한 말하기가 나빠질 수 있으며, 이 검사는 그것을 숫자로 보여 줍니다. 손 검사는 떨림이 있는 손으로 하세요. 측정 기간 중에 한 검사는 그 기간의 보고서에 나타납니다.
+Finger tapping (15 seconds)	손가락 두드리기 (15초)
+Draw a spiral	나선을 그리세요
+Speech test	말하기 검사
+% wobble	% 흔들림
+ per s	 /초
+% wavering	% 떨림
+{} over time	{} 변화 추이
+Recent results	최근 결과
+{} taps in 15 s, rhythm variation {}%	15초 동안 {}회 두드림, 리듬 변동 {}%
+Finish	마치기
+With one finger of the hand that has the tremor, tap the two buttons in turn, as fast and evenly as you can. The clock starts on your first tap.	떨림이 있는 손의 손가락 하나로 두 버튼을 번갈아, 가능한 한 빠르고 고르게 두드리세요. 첫 두드림과 함께 시계가 시작됩니다.
+15 seconds	15초
+{} s left   ·   {} taps	{}초 남음   ·   {}회
+Tap	두드리기
+With a finger of the hand that has the tremor, trace the spiral from the centre outwards in one go, without resting your hand on the phone.	떨림이 있는 손의 손가락으로, 손을 휴대전화에 올려놓지 않고 나선을 가운데에서 바깥쪽으로 한 번에 따라 그리세요.
+That was too short to score. Trace at least two full turns.	평가하기에 너무 짧았습니다. 최소 두 바퀴를 완전히 따라 그리세요.
+wobble {}%, off the line {}%, {} s	흔들림 {}%, 선 이탈 {}%, {}초
+Wobble is the shaky part of the line; lower is steadier.	흔들림은 선의 떨리는 부분입니다. 낮을수록 안정적입니다.
+Setting	설정
+Settings	설정
+No trial running	진행 중인 측정 기간 없음
+Switch your DBS to the setting you want to test, then start a trial. The watch measures your tremor at moments you cannot predict.	DBS를 시험해 보려는 설정으로 바꾼 다음 측정 기간을 시작하세요. 워치가 예측할 수 없는 순간에 떨림을 측정합니다.
+Start a trial	측정 기간 시작
+Plan several settings	여러 설정 계획하기
+DBS appointment today	오늘 DBS 진료 예약
+DBS appointment in {} days	DBS 진료 예약까지 {}일
+Reports to share	공유할 보고서
+Remove appointment	진료 예약 삭제
+Log event	일지에 남기기
+Rate today	오늘 평가하기
+Medications	약
+Tests	검사
+Timeline	타임라인
+Compare	비교
+Finished trials	완료된 측정 기간
+Locked until the plan is finished	계획이 끝날 때까지 잠김
+View report	보고서 보기
+No measurements have arrived from the watch for a while. Check that it is on your wrist, charged, and near the phone.	한동안 워치에서 측정이 들어오지 않았습니다. 워치를 손목에 차고 있는지, 충전되어 있는지, 휴대전화 가까이에 있는지 확인하세요.
+The watch has been off your wrist for much of the last day. The more you wear it, the more reliable the result.	지난 하루의 많은 시간 동안 워치를 손목에 차지 않았습니다. 오래 찰수록 결과를 더 믿을 수 있습니다.
+{}\n\nThe watch buzzes once when recording starts (in about 5 seconds) and twice when it ends, 30 seconds later.	{}\n\n기록이 시작될 때(약 5초 후) 워치가 한 번 진동하고, 30초 뒤 끝날 때 두 번 진동합니다.
+The watch is not reachable right now. Check that it is on and nearby.	지금은 워치에 연결할 수 없습니다. 워치가 켜져 있고 가까이에 있는지 확인하세요.
+Trial running	측정 기간 진행 중
+Settling in	적응 중
+measuring starts in {}	{} 후 측정 시작
+Time left	남은 시간
+Ends	종료 예정
+Connected	연결됨
+Not reachable	연결 안 됨
+Checking…	확인 중…
+Results stay hidden until the trial ends, so they cannot influence you.	결과는 영향을 주지 않도록 측정 기간이 끝날 때까지 숨겨집니다.
+Sit down and rest your hand in your lap.	앉아서 손을 무릎 위에 편히 올려 두세요.
+Hold both arms straight out in front of you.	두 팔을 앞으로 곧게 뻗으세요.
+End trial early	측정 기간 일찍 끝내기
+End this trial now?	이 측정 기간을 지금 끝낼까요?
+Monitoring stops and the report is made from what was collected so far.	측정이 멈추고 지금까지 수집된 것으로 보고서가 만들어집니다.
+End trial	측정 기간 끝내기
+Keep running	계속 진행
+Guided test	안내 검사
+OK	확인
+Today: {}	오늘: {}
+Your own impression of today. It is kept next to the watch measurements in the report.	오늘에 대한 본인의 느낌입니다. 보고서에서 워치 측정 옆에 함께 표시됩니다.
+Side effects	부작용
+Mood	기분
+very good	매우 좋음
+very bad	매우 나쁨
+Note (optional)	메모 (선택)
+Save	저장
+Switched program	프로그램 변경
+Caffeine	카페인
+Alcohol	음주
+Stress	스트레스
+Exercise	운동
+Poor sleep	잠을 잘 못 잠
+Other	기타
+ON	ON
+OFF	OFF
+Dyskinesia	이상운동증
+Freezing	보행 동결
+Event log	일지
+Note things that can change your tremor. They are listed in the trial report.	떨림에 영향을 줄 수 있는 것들을 적어 두세요. 측정 기간 보고서에 나열됩니다.
+Speak the note instead of typing	입력하는 대신 말로 메모하기
+Log it now	지금 남기기
+Recent	최근
+Delete	삭제
+Backup saved.	백업을 저장했습니다.
+The backup could not be saved.	백업을 저장할 수 없습니다.
+That file is not a Tremolo backup. Nothing was changed.	이 파일은 Tremolo 백업이 아닙니다. 아무것도 변경되지 않았습니다.
+Welcome to Tremolo	Tremolo에 오신 것을 환영합니다
+Tremolo measures your tremor with your watch while you test a DBS setting, at moments you cannot predict, and reports the result when the trial ends.	Tremolo는 DBS 설정을 시험해 보는 동안 예측할 수 없는 순간에 워치로 떨림을 측정하고, 측정 기간이 끝나면 결과를 알려 줍니다.
+What is your DBS for?	어떤 질환으로 DBS를 받으셨나요?
+Dystonia	근긴장이상증
+Parkinson's	파킨슨병
+Essential tremor	본태성 떨림
+Dystonia can take days to respond to a new setting, so trials default to a week with a day of settling-in first. You can change both for every trial.	근긴장이상증은 새 설정에 반응하는 데 며칠이 걸릴 수 있어, 측정 기간은 기본적으로 하루의 적응 시간 뒤 일주일로 설정됩니다. 둘 다 측정 기간마다 바꿀 수 있습니다.
+Used only to suggest how long a trial and its settling-in time should be. You can change both for every trial.	측정 기간과 적응 시간의 길이를 제안하는 데에만 사용됩니다. 둘 다 측정 기간마다 바꿀 수 있습니다.
+Which wrist wears the watch?	워치를 어느 손목에 차나요?
+Wear it on the arm with the tremor.	떨림이 있는 팔에 차세요.
+Waking hours	깨어 있는 시간
+The watch only measures between these times.	워치는 이 시간 사이에만 측정합니다.
+Wake up	기상
+Go to bed	취침
+Measure at night too (uses more watch battery)	밤에도 측정 (워치 배터리를 더 사용함)
+How often to measure	측정 빈도
+{}: {}, each 20 seconds long, at moments you cannot predict. More checks give firmer results in fewer days but use more watch battery. To protect the battery the watch halves the pace below 30% charge and quarters it below 15%. A trial that is already running keeps the pace it started with.	{}: {}, 한 번에 20초씩, 예측할 수 없는 순간에 측정합니다. 측정이 많을수록 더 적은 날수로 더 확실한 결과를 얻지만 워치 배터리를 더 사용합니다. 배터리를 보호하기 위해 워치는 충전량이 30% 아래이면 빈도를 절반으로, 15% 아래이면 4분의 1로 줄입니다. 이미 진행 중인 측정 기간은 시작할 때의 빈도를 유지합니다.
+Everyday monitoring	일상 모니터링
+Also measure on days without a trial, to build your tremor timeline	측정 기간이 없는 날에도 측정하여 떨림 타임라인 만들기
+During a trial the timeline is hidden, so it cannot influence you.	측정 기간 중에는 영향을 주지 않도록 타임라인이 숨겨집니다.
+End-of-day rating reminder	하루 평가 알림
+Remind me at	알림 시각
+Changes to waking hours apply to the next trial you start.	깨어 있는 시간의 변경은 다음에 시작하는 측정 기간부터 적용됩니다.
+Backup	백업
+Save everything (trials, measurements, log, settings) to one file, for example before changing phones.	모든 것(측정 기간, 측정, 일지, 설정)을 파일 하나에 저장합니다. 예를 들어 휴대전화를 바꾸기 전에 사용하세요.
+Save a backup file	백업 파일 저장
+Restore from a backup file	백업 파일에서 복원
+Replace everything with the backup?	모든 것을 백업으로 바꿀까요?
+All data now in the app is replaced by what is in the backup file. This cannot be undone.	지금 앱에 있는 모든 데이터가 백업 파일의 내용으로 바뀝니다. 되돌릴 수 없습니다.
+Choose backup file	백업 파일 선택
+Cancel	취소
+Only change programs or settings within what your clinician has allowed. All data stays on this phone unless you export a report.	프로그램이나 설정은 담당 의료진이 허용한 범위 안에서만 바꾸세요. 보고서를 내보내지 않는 한 모든 데이터는 이 휴대전화에 남습니다.
+Get started	시작하기
+Medications and reminders	약과 알림
+Taken doses are added to your event log and shown in trial reports. Reminders also appear on your watch, where you can tap Taken.	복용한 약은 일지에 추가되고 측정 기간 보고서에 표시됩니다. 알림은 워치에도 나타나며, 워치에서 복용함을 누를 수 있습니다.
+No set times	정해진 시각 없음
+Reminders at {}	알림 시각: {}
+Taken at {}	복용 시각: {}
+ (reminders off)	 (알림 꺼짐)
+Logged {} at {}	{2}에 {1} 남김
+Done now	지금 완료
+Taken now	지금 복용함
+Edit	편집
+Add a medication or reminder	약 또는 알림 추가
+Add medication	약 추가
+Edit medication	약 편집
+Name	이름
+Dose, e.g. 100 mg (optional)	용량, 예: 100 mg (선택)
+This is not a medication (e.g. recharge my DBS)	약이 아님 (예: DBS 충전하기)
+Times of day	하루 중 시각
+Dose {}	용량 {}
+Remove	제거
+Add a time	시각 추가
+Remind me at these times	이 시각에 알림 받기
+Reminders can arrive a few minutes late when the phone is idle.	휴대전화가 대기 상태일 때는 알림이 몇 분 늦게 올 수 있습니다.
+Delete this medication	이 약 삭제
+Tremor timeline	떨림 타임라인
+{} days	{}일
+A trial or plan is running, so everything since {} stays hidden until it ends.	측정 기간 또는 계획이 진행 중이므로 {} 이후의 모든 것은 끝날 때까지 숨겨집니다.
+No measurements in this period yet. They come from trials, and from everyday monitoring if you switch it on in Settings.	이 기간에는 아직 측정이 없습니다. 측정은 측정 기간에서 들어오며, 설정에서 일상 모니터링을 켜면 거기에서도 들어옵니다.
+Measurements used	사용된 측정
+whole period	전체 기간
+Tremor strength by day	날짜별 떨림 강도
+Typical day: time with tremor by hour	일반적인 하루: 시각별 떨림이 있는 시간
+Sleep the night before	전날 밤의 수면
+After nights shorter than {} h ({} nights)	{}시간보다 짧게 잔 밤 이후 ({}일 밤)
+{} of time with tremor	떨림이 있는 시간 {}
+After longer nights ({} nights)	더 길게 잔 밤 이후 ({}일 밤)
+Time with tremor by hours since a medication dose	약 복용 후 경과 시간별 떨림이 있는 시간
+{} after a dose	복용 후 {}
+Patterns in your log	일지에서 보이는 패턴
+In the 2 hours after "{}" ({} times)	"{}" 후 2시간 동안 ({}회)
+{} of time with tremor, against {} otherwise	떨림이 있는 시간 {}, 그 밖의 때에는 {}
+These are coincidences in your own data, not proof of cause. They need at least three logged events and eight measurements on each side to show up.	이것은 본인 데이터에서 우연히 함께 나타난 것이며 원인의 증거가 아닙니다. 일지 항목이 최소 3개, 측정이 양쪽에 각각 최소 8회 있어야 표시됩니다.
+Days with few measurements are unreliable; a day with a dot had none. Measurements taken while walking or in large movement are left out.	측정이 적은 날은 믿기 어렵습니다. 점이 있는 날은 측정이 없었습니다. 걷는 중이거나 큰 움직임 중의 측정은 제외됩니다.
+Pick at least two settings above and enter how many days are left.	위에서 설정을 두 개 이상 고르고 남은 날수를 입력하세요.
+There is too little time to test {} settings with {} h of settling-in each. Choose fewer settings or a shorter settling-in time.	설정 {}개를 각각 적응 시간 {}시간으로 시험해 보기에는 시간이 부족합니다. 설정 수를 줄이거나 적응 시간을 더 짧게 선택하세요.
+With more time each setting could be tested twice, which is more reliable. 	시간이 더 있으면 각 설정을 두 번 시험해 볼 수 있어 더 믿을 수 있습니다.
+You will get a reminder the evening before.	전날 저녁에 알림을 받습니다.
+A plan tests each setting more than once, in a random order. Repeating is what separates a real difference from a good or bad week. Results stay locked until the whole plan is finished.	계획은 각 설정을 무작위 순서로 두 번 이상 시험합니다. 반복해야 실제 차이와 그저 좋았거나 나빴던 한 주를 구별할 수 있습니다. 결과는 계획 전체가 끝날 때까지 잠겨 있습니다.
+1. Settings to compare (pick at least two)	1. 비교할 설정 (두 개 이상 선택)
+Add a setting	설정 추가
+2. How many times each?	2. 각각 몇 번씩?
+Once	한 번
+{} times	{}번
+3. Length of each block	3. 각 구간의 길이
+Hours	시간
+Days	일
+4. Settling-in time after each switch	4. 바꿀 때마다의 적응 시간
+Nothing is measured during this time, so the previous setting's effect can fade. Ask your clinician how long your settings take to settle.	이전 설정의 효과가 사라질 수 있도록 이 시간에는 아무것도 측정하지 않습니다. 설정이 자리 잡는 데 얼마나 걸리는지 담당 의료진에게 물어보세요.
+None	없음
+Fit to an appointment (optional)	진료 예약에 맞추기 (선택)
+If you see your DBS programmer soon, enter the days until then and the plan is sized to finish in time, with the report ready to share.	곧 DBS 프로그래밍 담당자를 만난다면 그때까지 남은 날수를 입력하세요. 계획이 제때 끝나고 보고서를 공유할 수 있도록 크기가 맞춰집니다.
+Days left	남은 날수
+Fit the plan	계획 맞추기
+5. Blinding	5. 눈가림
+A helper switches the settings, and the app hides their names from me	도우미가 설정을 바꾸고, 앱은 설정 이름을 나에게 숨깁니다
+{} blocks, about {}	구간 {}개, 약 {}
+ in total.	 (합계).
+Create plan	계획 만들기
+the next setting	다음 설정
+Plan in progress	계획 진행 중
+Block {} of {} is running	구간 {2}개 중 {1}번째 진행 중
+{} of {} blocks done	구간 {2}개 중 {1}개 완료
+Ask your helper to switch your DBS to the next setting, without telling you which.	어느 설정인지는 본인에게 알려 주지 말고 DBS를 다음 설정으로 바꿔 달라고 도우미에게 부탁하세요.
+Helper: show the next setting	도우미: 다음 설정 보기
+Next: switch your DBS to	다음: DBS를 바꿀 설정
+Switched: start the next block	바꿨음: 다음 구간 시작
+Results stay locked until the plan is finished.	결과는 계획이 끝날 때까지 잠겨 있습니다.
+Stop this plan	이 계획 중단
+For the helper only	도우미 전용
+Switch the DBS to:\n\n{}\n\nDo not say which one it is, then close this.	DBS를 다음으로 바꾸세요:\n\n{}\n\n어느 설정인지 말하지 말고 이 창을 닫으세요.
+Close	닫기
+Stop this plan?	이 계획을 중단할까요?
+The blocks already finished become normal trials and their results unlock.	이미 끝난 구간은 일반 측정 기간이 되고 그 결과가 공개됩니다.
+Stop plan	계획 중단
+Keep going	계속하기
+Trial report	측정 기간 보고서
+This trial could not be found.	이 측정 기간을 찾을 수 없습니다.
+This trial is still running. The report unlocks when it ends.	이 측정 기간은 아직 진행 중입니다. 끝나면 보고서가 공개됩니다.
+This trial is part of a plan that is still running. Its results unlock when the whole plan is finished, so earlier blocks cannot influence later ones.	이 측정 기간은 아직 진행 중인 계획의 일부입니다. 앞선 구간이 뒤의 구간에 영향을 주지 않도록, 계획 전체가 끝나면 결과가 공개됩니다.
+Share PDF	PDF 공유
+Export CSV	CSV 내보내기
+Only {} usable measurements were collected. Treat these numbers as a rough impression; at least {} are needed for a comparison.	사용 가능한 측정이 {}회만 수집되었습니다. 이 수치는 대략적인 인상으로만 보세요. 비교하려면 최소 {}회가 필요합니다.
+Enough measurements, spread well over the trial.	측정이 충분하고 측정 기간 전체에 고르게 퍼져 있습니다.
+whole trial	측정 기간 전체
+Your daily ratings (0 = none, 10 = worst)	나의 일일 평가 (0 = 없음, 10 = 가장 심함)
+Tremor {}, side effects {}, mood {}{}	떨림 {}, 부작용 {}, 기분 {}{}
+Compare settings	설정 비교
+Finish trials of at least two different settings to compare them. Trials inside a running plan stay locked until the plan ends.	비교하려면 서로 다른 설정 두 개 이상의 측정 기간을 끝내세요. 진행 중인 계획에 속한 측정 기간은 계획이 끝날 때까지 잠겨 있습니다.
+Report for my DBS programmer	DBS 프로그래밍 담당자용 보고서
+Settings are listed from least to most time with tremor. All finished trials of the same setting are combined. Pick two to compare.	설정은 떨림이 있는 시간이 적은 것부터 많은 순으로 나열됩니다. 같은 설정의 완료된 측정 기간은 모두 합쳐집니다. 비교할 두 개를 고르세요.
+{} trial(s)  ·  {} measurements	측정 기간 {}개  ·  측정 {}회
+Your ratings (average)	나의 평가 (평균)
+Compare as A	A로 비교
+Compare as B	B로 비교
+Share summary for my clinician	담당 의료진용 요약 공유
+The summary is a short overview in plain language. The programmer report is the technical version: stimulation parameters, tables with confidence intervals, side effects, function tests and the method.	요약은 쉬운 말로 쓴 짧은 개요입니다. 프로그래밍 담당자용 보고서는 기술적인 버전으로, 자극 매개변수, 신뢰구간이 있는 표, 부작용, 기능 검사, 방법이 담겨 있습니다.
+Not enough measurements to compare {} (each setting needs at least {}).	{} 비교에 필요한 측정이 부족합니다(설정마다 최소 {}회 필요).
+No clear difference in {}.	{} 면에서 뚜렷한 차이가 없습니다.
+{} had less {}: {}{} lower (likely between {} and {}{}).	{} 쪽이 {} 면에서 더 낮았습니다: {}{} 낮음({}에서 {}{} 사이일 가능성이 높음).
+A: {}  vs  B: {}	A: {}  대  B: {}
+tremor strength	떨림 강도
+This compares only the watch measurements. Side effects, speech, mood and how you felt matter too; check your ratings above.	이것은 워치 측정만 비교한 것입니다. 부작용, 말하기, 기분, 그리고 어떻게 느꼈는지도 중요합니다. 위의 평가를 확인하세요.
+That picture could not be read.	이 사진을 읽을 수 없습니다.
+Photo of the programmer screen	프로그래밍 기기 화면 사진
+Quicker than typing: photograph the screen of your programmer or remote that shows this setting. The photo is added to the report for your DBS programmer.	입력보다 빠른 방법: 이 설정이 표시된 프로그래밍 기기나 리모컨 화면을 사진으로 찍으세요. 사진은 DBS 프로그래밍 담당자용 보고서에 추가됩니다.
+Photo of the programmer screen for this setting	이 설정의 프로그래밍 기기 화면 사진
+No camera app was found.	카메라 앱을 찾을 수 없습니다.
+Take photo	사진 찍기
+No photo picker was found.	사진 선택 도구를 찾을 수 없습니다.
+Choose photo	사진 선택
+Remove photo	사진 삭제
+Sleep	수면
+Tremor is often worse after a short night. If your watch's sleep tracking is shared with Health Connect (for a Pixel Watch: Fitbit app, then Health Connect in its settings), the timeline can compare tremor after shorter and longer nights. Tremolo only reads sleep times, and they stay on this phone.	떨림은 잠을 짧게 잔 다음 날 더 심한 경우가 많습니다. 워치의 수면 추적이 Health Connect와 공유되어 있으면(Pixel Watch의 경우: Fitbit 앱, 그다음 설정의 Health Connect) 타임라인에서 짧게 잔 밤과 길게 잔 밤 이후의 떨림을 비교할 수 있습니다. Tremolo는 수면 시간만 읽으며, 이 정보는 이 휴대전화에 남습니다.
+Health Connect is not available on this phone.	이 휴대전화에서는 Health Connect를 사용할 수 없습니다.
+Sleep data is linked.	수면 데이터가 연결되었습니다.
+Link sleep data	수면 데이터 연결
+Speech: pa-ta-ka	말하기: 퍼-터-커
+Speech: held note	말하기: 길게 내는 소리
+The microphone could not be used. Close other apps that are recording and try again.	마이크를 사용할 수 없습니다. 녹음 중인 다른 앱을 닫고 다시 시도하세요.
+{} syllables a second, rhythm variation {}%	초당 {}음절, 리듬 변동 {}%
+held {} s, loudness wavering {}% at {} Hz	{}초 유지, 음량 떨림 {}% ({} Hz)
+That was too quiet or too short to measure. Hold the phone about a hand's width from your mouth, in a quiet room, and try again.	측정하기에 너무 작거나 짧았습니다. 조용한 방에서 휴대전화를 입에서 손바닥 너비만큼 떨어뜨려 들고 다시 시도하세요.
+Two short voice tasks of {} seconds each. Do them in a quiet room with the phone about a hand's width from your mouth, the same way every time.	각각 {}초짜리 짧은 음성 과제 두 가지입니다. 조용한 방에서 휴대전화를 입에서 손바닥 너비만큼 떨어뜨리고, 매번 같은 방식으로 하세요.
+Only loudness over time is measured. The sound itself is never saved and never leaves the phone.	시간에 따른 음량만 측정합니다. 소리 자체는 절대 저장되지 않으며 휴대전화 밖으로 나가지 않습니다.
+Allow the microphone	마이크 허용
+Recording… {} s left	기록 중… {}초 남음
+Keep going: pa-ta-ka-pa-ta-ka…	계속하세요: 퍼-터-커-퍼-터-커…
+Keep the note going: aaah…	소리를 계속 내세요: 아아아…
+1. Pa-ta-ka	1. 퍼-터-커
+Tap the button, then say "pa-ta-ka" over and over, as fast and as clearly as you can, until it stops.	버튼을 누른 다음, 멈출 때까지 "퍼-터-커"를 가능한 한 빠르고 또렷하게 계속 반복해서 말하세요.
+Start pa-ta-ka	퍼-터-커 시작
+2. Held note	2. 길게 내는 소리
+Tap the button, take a breath and say "aaah" at a steady, comfortable loudness for as long as you can.	버튼을 누르고 숨을 들이쉰 다음, 일정하고 편안한 크기로 "아아아" 소리를 가능한 한 오래 내세요.
+Start held note	길게 내는 소리 시작
+Faster and more even pa-ta-ka is better. Less loudness wavering means a steadier voice.	퍼-터-커는 빠르고 고를수록 좋습니다. 음량 떨림이 적을수록 목소리가 안정적이라는 뜻입니다.
+New trial	새 측정 기간
+1. Which DBS setting are you testing?	1. 어떤 DBS 설정을 시험해 보나요?
+Add the setting you are about to test, for example "Program B".	시험해 보려는 설정을 추가하세요. 예: "프로그램 B".
+2. How long should the trial run?	2. 측정 기간을 얼마나 길게 할까요?
+Longer trials give more reliable results. Tremor changes from day to day, so a week shows much more than a day, and a comparison needs at least 30 measurements.	측정 기간이 길수록 결과를 더 믿을 수 있습니다. 떨림은 날마다 달라지므로 일주일은 하루보다 훨씬 많은 것을 보여 주며, 비교하려면 측정이 최소 30회 필요합니다.
+3. Settling-in time	3. 적응 시간
+If you have only just switched to this setting, let it settle before measuring starts. Choose None if you have been on it for a while already.	이 설정으로 방금 바꾸었다면 측정이 시작되기 전에 자리 잡을 시간을 주세요. 이미 한동안 이 설정을 써 왔다면 없음을 선택하세요.
+4. Before you start	4. 시작하기 전에
+Make sure your DBS is already on this setting, and wear the watch as much as you can during the trial. Which wrist is the watch on?	DBS가 이미 이 설정으로 되어 있는지 확인하고, 측정 기간 동안 워치를 가능한 한 오래 차세요. 워치를 어느 손목에 차고 있나요?
+Left wrist	왼쪽 손목
+Right wrist	오른쪽 손목
+Results from different wrists are kept apart, so you can test each arm in turn.	손목별 결과는 따로 보관되므로 양팔을 차례로 시험해 볼 수 있습니다.
+Start trial	측정 기간 시작
+Add setting	설정 추가
+Edit setting	설정 편집
+Name, e.g. Program B	이름, 예: 프로그램 B
+Everything below is optional. A photo of the programmer screen is the quickest; typed details also appear in the tables of the reports.	아래 항목은 모두 선택 사항입니다. 프로그래밍 기기 화면 사진이 가장 빠르며, 직접 입력한 값은 보고서의 표에도 나타납니다.
+Left side of the brain	뇌의 왼쪽
+Right side of the brain	뇌의 오른쪽
+Notes	메모
+left	왼쪽
+right	오른쪽
+left wrist	왼쪽 손목
+right wrist	오른쪽 손목
+tremor	떨림
+Tremolo trial	Tremolo 측정 기간
+Tremolo is active	Tremolo 작동 중
+Tap to resume monitoring	눌러서 측정 다시 시작
+Note	메모
+Logged note: {}	메모 남김: {}
+Logged: {}	일지에 남김: {}
+Could not log. Try again.	남기지 못했습니다. 다시 시도하세요.
+Log now	지금 남기기
+Voice input is not available on this watch.	이 워치에서는 음성 입력을 사용할 수 없습니다.
+Voice note	음성 메모
+Rest your hand in your lap. Recording runs from the buzz to the double buzz.	손을 무릎 위에 편히 올려 두세요. 진동이 한 번 울릴 때부터 두 번 울릴 때까지 기록됩니다.
+Hold both arms straight out. Recording runs from the buzz to the double buzz.	두 팔을 앞으로 곧게 뻗으세요. 진동이 한 번 울릴 때부터 두 번 울릴 때까지 기록됩니다.
+Not monitoring. Start a trial from the phone app.	측정하지 않는 중입니다. 휴대전화 앱에서 측정 기간을 시작하세요.
+Everyday monitoring is on.	일상 모니터링이 켜져 있습니다.
+Trial running until {}	{}까지 측정 기간 진행 중
+Stressed	스트레스 받음
+Tired	피곤함
+Logged at {}	{}에 남김
+Med taken	약 복용
+Log a tremor event	떨림 상황 남기기
+Log	일지
+This watch has no gyroscope (rotation sensor), which Tremolo needs. It cannot measure tremor.	이 워치에는 Tremolo에 필요한 자이로스코프(회전 센서)가 없습니다. 떨림을 측정할 수 없습니다.
+This watch has no accelerometer, which Tremolo needs.	이 워치에는 Tremolo에 필요한 가속도계가 없습니다.
+This watch delivers only {} rotation readings a second; at least {} are needed to see tremor up to 12 Hz. Results will be unreliable.	이 워치는 초당 회전 센서값을 {}개만 제공합니다. 12 Hz까지의 떨림을 보려면 최소 {}개가 필요합니다. 결과를 신뢰할 수 없습니다.
+This watch delivers {} readings a second instead of {}. That is enough, but fast tremor is measured a little less precisely.	이 워치는 초당 센서값을 {2}개가 아닌 {1}개 제공합니다. 이 정도면 충분하지만 빠른 떨림은 조금 덜 정밀하게 측정됩니다.
+This watch cannot tell when it is taken off. Tremolo leaves out recordings in which the watch lay perfectly still instead, which is a rougher check.	이 워치는 손목에서 벗은 때를 알지 못합니다. 대신 Tremolo는 워치가 완전히 가만히 놓여 있던 기록을 제외하며, 이는 더 대략적인 확인 방법입니다.
+{} blocks, about {} in total.	구간 {}개, 전체 약 {}.
+Tap a bar to read it.	막대를 누르면 값을 볼 수 있습니다.
+Data quality: Good	데이터 품질: 좋음
+Data quality: Fair	데이터 품질: 보통
+Data quality: Thin	데이터 품질: 부족
+yes	예
+no	아니요
+Language	언어
+Choose the language of the app	앱 언어 선택
+The app follows your phone's language where a translation exists. Translations are new and have not been checked by a native-speaking clinician.	번역이 있는 경우 앱은 휴대전화의 언어를 따릅니다. 번역은 새로 만든 것으로, 해당 언어가 모국어인 의료진의 검토를 받지 않았습니다.
+average	평균
+Tremolo · log now	Tremolo · 지금 남기기
+0 = none, 10 = worst	0 = 없음, 10 = 가장 심함
+0 = very good, 10 = very bad	0 = 매우 좋음, 10 = 매우 나쁨
+Mood: {}	기분: {}
+Side effects: {}	부작용: {}
+Tremor: {}	떨림: {}
+{}  ·  {} readings a second	{}  ·  초당 센서값 {}개
+Left: {}  ·  Right: {}	왼쪽: {}  ·  오른쪽: {}
+Left: {}	왼쪽: {}
+Right: {}	오른쪽: {}
+1 measurement	측정 1회
+{} measurements	측정 {}회
+{} hours	{}시간
+twice	두 번
+once	한 번
+Fitted: each setting {}, {} per block, finishing the day before.	맞춤 결과: 설정마다 {}, 구간당 {}, 진료 예약 전날 완료.
+With more time each setting could be tested twice, which is more reliable.	시간이 더 있으면 각 설정을 두 번 시험해 볼 수 있어 더 믿을 수 있습니다.
+The line marks the {}: {}.	선은 다음을 나타냅니다. {}: {}.
+1 trial	측정 기간 1개
+{} trials	측정 기간 {}개
+nothing was measured.	측정된 것이 없습니다.
+Checks by the watch	워치가 한 측정
+On track	계획대로 진행 중
+{} of planned	계획의 {}
+Watch battery	워치 배터리
+After a few hours of measuring, this shows how fast the watch battery runs down.	몇 시간 측정하고 나면 워치 배터리가 얼마나 빨리 닳는지 여기에 표시됩니다.
+About {}% an hour, so a full charge lasts about {} hours.	시간당 약 {}%이므로, 완전히 충전하면 약 {}시간 갑니다.
+{}% an hour	시간당 {}%
+A check every {} min	{}분마다 측정 1회
+Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	지난 2주 동안 충전기에서 분리되어 있던 {}시간에 걸쳐 측정했습니다. 이는 Tremolo만이 아니라 워치 전체의 소모량입니다. 빈도별로 비교하면 측정을 늘릴 때 드는 배터리를 알 수 있습니다.
+Trial progress	측정 기간 진행 상황
+See what has been collected	수집된 내용 보기
+This shows how much has been collected, not what it found. Tremor results stay hidden until the trial ends, so they cannot influence you.	여기서는 무엇이 발견되었는지가 아니라 얼마나 수집되었는지를 보여 줍니다. 떨림 결과는 영향을 주지 않도록 측정 기간이 끝날 때까지 숨겨집니다.
+Time	시간
+Day	일차
+{} of {}	{} / {}
+Started	시작
+Ended	종료
+Collected by the watch	워치가 수집한 것
+Checks made	수행된 측정
+{} of about {} planned	계획된 약 {2}회 중 {1}회
+{} more usable measurements are needed before this setting can be compared with another.	이 설정을 다른 설정과 비교하려면 사용 가능한 측정이 {}회 더 필요합니다.
+Enough to compare this setting with another. More days still make the result firmer.	이 설정을 다른 설정과 비교하기에 충분합니다. 날수가 늘면 결과가 더 확실해집니다.
+Checks per day	하루당 측정
+checks	측정
+plan for a full day	하루 전체에 대한 계획
+Logged by you	내가 남긴 것
+Daily ratings	일일 평가
+{} of {} days	{2}일 중 {1}일
+Guided tests on the watch	워치로 하는 안내 검사
+Day by day	날짜별
+{} checks	측정 {}회
+{} usable	사용 가능 {}회
+rated	평가함
+not rated	평가 안 함
+{} events	일지 항목 {}개
+{} tests	검사 {}회
+Events	일지 항목
+Check your watch	워치를 확인하세요
+Is this a fair comparison?	공정한 비교인가요?
+Yes, as far as the app can tell: both settings were measured at similar times of day, with similar activity, over enough days.	앱이 판단할 수 있는 범위에서는 그렇습니다. 두 설정 모두 비슷한 시간대에, 비슷한 활동 상태에서, 충분한 날수 동안 측정되었습니다.
+Caution: {}	주의: {}
+The time of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	하루 중 시간대가 다릅니다: {2}의 측정 중 {1}%가 {3} 이루어졌고, {5}에서는 {4}%입니다.
+at night	밤에
+in the morning	오전에
+in the afternoon	오후에
+in the evening	저녁에
+The activity differs: with {} the arm was at rest in {}% of the measurements, against {}% with {}.	활동이 다릅니다: {1}에서는 측정의 {2}%에서 팔이 안정 상태였고, {4}에서는 {3}%였습니다.
+{} was measured on only 1 day, so an unusual day can explain a difference.	{}의 측정은 하루뿐이어서, 평소와 다른 하루 때문에 차이가 생겼을 수 있습니다.
+{} was measured on only {} days, so an unusual day can explain a difference.	{}의 측정은 {}일뿐이어서, 평소와 다른 하루 때문에 차이가 생겼을 수 있습니다.
+The circumstances overlap too little to correct for this, so treat the comparison with caution.	상황이 겹치는 부분이 너무 적어 이를 보정할 수 없으므로, 이 비교는 조심해서 보세요.
+Compared only within the same time of day and activity, there is still no difference in time with tremor.	같은 시간대와 같은 활동끼리만 비교해도 떨림이 있는 시간에는 여전히 차이가 없습니다.
+Compared only within the same time of day and activity, the difference in time with tremor turns around. The circumstances may explain the result.	같은 시간대와 같은 활동끼리만 비교하면 떨림이 있는 시간의 차이가 반대로 뒤바뀝니다. 상황이 결과의 원인일 수 있습니다.
+Compared only within the same time of day and activity, the difference in time with tremor shrinks from {} to {} percentage points. The circumstances may explain much of it.	같은 시간대와 같은 활동끼리만 비교하면 떨림이 있는 시간의 차이가 {}에서 {} 퍼센트포인트로 줄어듭니다. 상황이 차이의 많은 부분을 설명할 수 있습니다.
+Compared only within the same time of day and activity, the difference in time with tremor stays about the same ({} percentage points), so the circumstances probably do not explain it.	같은 시간대와 같은 활동끼리만 비교해도 떨림이 있는 시간의 차이는 거의 그대로입니다({} 퍼센트포인트). 따라서 상황 때문은 아닐 가능성이 높습니다.
+The watch may skip half the checks until Tremolo is allowed to set alarms.	Tremolo가 알람을 설정하도록 허용될 때까지 워치가 측정의 절반을 건너뛸 수 있습니다.
+Allow alarms	알람 허용
+Open Settings, Apps, Special app access, Alarms and reminders, and allow Tremolo.	설정, 앱, 특수 앱 액세스, 알람 및 리마인더를 차례로 열고 Tremolo를 허용하세요.
+For a suggestion, make at least {} labelled recordings with tremor and {} without.	제안을 받으려면 라벨 기록을 떨림이 있는 것 최소 {}개, 없는 것 {}개 만드세요.
+This level fits your labelled recordings best: it agrees with {} of {}.	이 단계가 라벨 기록과 가장 잘 맞습니다: {2}개 중 {1}개와 일치합니다.
+Suggestion: "{}" agrees with {} of your {} labelled recordings, the current level with {}.	제안: "{1}" 단계는 라벨 기록 {3}개 중 {2}개와 일치하고, 현재 단계는 {4}개와 일치합니다.
+Use the suggestion	제안 사용
+Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	워치가 Tremolo의 알람 설정을 허용하지 않아 계획된 측정을 많이 놓치게 됩니다. 워치에서 Tremolo를 열고 "알람 허용"을 누르세요.
+Example data	예시 데이터
+Everything you see now is made up, to show what Tremolo looks like after a few trials. Your own data is safe and untouched, and your watch keeps measuring.	지금 보이는 것은 모두 지어낸 것으로, 측정 기간을 몇 번 마친 뒤 Tremolo가 어떤 모습인지 보여 주기 위한 것입니다. 본인의 데이터는 안전하게 그대로 있으며, 워치는 계속 측정합니다.
+Back to my own data	내 데이터로 돌아가기
+Curious what the results look like? Open an example with made-up trials. Your own data stays as it is, and you can go back at any time.	결과가 어떤 모습인지 궁금하신가요? 지어낸 측정 기간이 담긴 예시를 열어 보세요. 본인의 데이터는 그대로 유지되며 언제든지 돌아갈 수 있습니다.
+Preparing the example…	예시 준비 중…
+Show an example	예시 보기
+Example	예시
+You are looking at example data. Go to the home screen to return to your own.	예시 데이터를 보고 있습니다. 내 데이터로 돌아가려면 홈 화면으로 가세요.
+Delete this trial	이 측정 기간 삭제
+Delete this trial?	이 측정 기간을 삭제할까요?
+The trial and all its measurements are removed for good, and it no longer counts in comparisons. Your daily ratings and events are kept.	측정 기간과 그 측정이 모두 영구히 삭제되며, 더 이상 비교에 포함되지 않습니다. 일일 평가와 일지 항목은 유지됩니다.
+Keep	유지
+Working at home	재택근무
+Working away from home	집 밖에서 근무
+Day off	쉬는 날
+on days working at home	재택근무한 날에
+on days working away from home	집 밖에서 근무한 날에
+on days off	쉬는 날에
+The kind of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	하루 유형이 다릅니다: {2}의 측정 중 {1}%가 {3} 이루어졌고, {5}에서는 {4}%입니다.
+By kind of day	하루 유형별
+What kind of day is today?	오늘은 어떤 날인가요?
+And yesterday?	어제는요?
+Tremor often differs between kinds of days. The report shows them apart, and warns when two settings were measured on different kinds of days.	떨림은 하루 유형에 따라 다른 경우가 많습니다. 보고서는 이를 구분해서 보여 주고, 두 설정이 서로 다른 유형의 날에 측정되었으면 경고합니다.
+Single trials	개별 측정 기간
+Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	완료된 측정 기간이 최신순으로 하나씩 나열됩니다. 비교할 두 개를 고르세요. 예를 들어 같은 설정으로 서로 다른 유형의 날에 한 측정 기간 두 개를 고를 수 있습니다.
+This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	이 측정 기간은 밤낮으로 측정하며, 연결된 수면 데이터가 없습니다. Tremolo가 팔이 얼마나 가만히 있었는지를 보고 잠든 시간을 추정하여 그 측정을 제외합니다. 설정에서 수면 데이터를 연결하거나 깨어 있는 시간을 지정하는 편이 더 믿을 수 있습니다.
+Set the kind of day for earlier days	지난 날들의 하루 유형 지정
+Kind of day	하루 유형
+Set what kind of day each day was. Reports and comparisons use it right away.	각 날이 어떤 날이었는지 지정하세요. 보고서와 비교에 바로 반영됩니다.
+A trial is running.	측정 기간이 진행 중입니다.
+Keep measuring when no trial is running	진행 중인 측정 기간이 없을 때도 계속 측정
+Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	그러면 측정 기간 사이에도 워치가 숨은 측정을 계속하며, 알림에는 "일상 모니터링이 켜져 있습니다."라고 표시됩니다. 이 측정은 타임라인에만 나타나며, 몇 주에 걸쳐 떨림이 어떻게 변하는지 보여 줍니다. 측정 기간에는 절대 포함되지 않습니다. 설정을 시험해 보는 일을 마친 뒤에 유용하며, 측정 기간을 연달아 진행하는 동안에는 큰 도움이 되지 않습니다. 워치 배터리를 사용합니다.
+Everyday monitoring is on, so the watch keeps measuring for your timeline. These measurements do not count towards any trial. You can switch this off in Settings.	일상 모니터링이 켜져 있어 워치가 타임라인을 위해 계속 측정합니다. 이 측정은 어떤 측정 기간에도 포함되지 않습니다. 설정에서 끌 수 있습니다.
+Your own symptoms	나의 증상
+The watch measures tremor only. Add other things you want to follow, such as a neck pull or restless legs. The daily rating then asks for a score for each, and reports and comparisons show them next to the tremor.	워치는 떨림만 측정합니다. 목이 당기는 증상이나 하지불안처럼 따로 지켜보고 싶은 것을 추가하세요. 그러면 일일 평가에서 각각의 점수를 묻고, 보고서와 비교에서 떨림 옆에 함께 보여 줍니다.
+Symptom	증상
+Add	추가
+Removing a symptom keeps the scores already given; they stay in the reports.	증상을 삭제해도 이미 매긴 점수는 유지되며 보고서에 남습니다.
+A remote control usually names the sides after the body. The left side of the brain steers the right side of the body, and the other way round.	리모컨은 보통 몸을 기준으로 좌우를 표시합니다. 뇌의 왼쪽은 몸의 오른쪽을 조절하고, 그 반대도 마찬가지입니다.
+Left side of the brain (right side of the body)	뇌의 왼쪽 (몸의 오른쪽)
+Right side of the brain (left side of the body)	뇌의 오른쪽 (몸의 왼쪽)
+Save as a new setting	새 설정으로 저장
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results.	같은 프로그램을 다른 진폭으로 시험해 보나요? 위에서 진폭을 바꾸고 새 설정으로 저장하세요. 원래 설정은 그대로 남고, 각각 따로 결과를 받습니다.
+Tap what fits, or describe it yourself below.	해당하는 것을 누르거나 아래에 직접 적으세요.
+Tightness or pulling in face, hand or arm	얼굴, 손 또는 팔이 조이거나 당김
+Slurred speech	어눌한 말
+Flashes of light	번쩍이는 빛
+Slow or clumsy hand	느리거나 서툰 손
+Tingling	저림
+Balance or walking worse	균형 또는 걷기가 나빠짐
+Export all finished trials	완료된 측정 기간 모두 내보내기
+One file with the measurements, ratings and events of every finished trial, and the setting each was measured on. For your own analysis or to hand to someone who helps you; it cannot be restored into the app.	완료된 모든 측정 기간의 측정, 평가, 일지 항목과 각 측정 기간에 사용된 설정을 담은 파일 하나입니다. 직접 분석하거나 도와주는 사람에게 건네기 위한 것이며, 앱으로 다시 복원할 수는 없습니다.
+Exported trials: {}	내보낸 측정 기간: {}
+The export could not be saved.	내보낸 파일을 저장할 수 없습니다.
+body	몸
+Body left (right brain)	몸 왼쪽 (뇌 오른쪽)
+Body right (left brain)	몸 오른쪽 (뇌 왼쪽)
+Left brain (right body)	뇌 왼쪽 (몸 오른쪽)
+Right brain (left body)	뇌 오른쪽 (몸 왼쪽)
+Type the values as your remote shows them: by side of the body.	리모컨에 표시된 대로, 몸의 좌우 기준으로 값을 입력하세요.
+Left side of your body	몸의 왼쪽
+Right side of your body	몸의 오른쪽
+Shown as L on most remotes. Your DBS programmer calls this the right side of the brain.	대부분의 리모컨에서 L로 표시됩니다. DBS 프로그래밍 담당자는 이것을 뇌의 오른쪽이라고 부릅니다.
+Shown as R on most remotes. Your DBS programmer calls this the left side of the brain.	대부분의 리모컨에서 R로 표시됩니다. DBS 프로그래밍 담당자는 이것을 뇌의 왼쪽이라고 부릅니다.
+Your DBS settings	나의 DBS 설정
+The programs and amplitudes you want to compare. Add new ones here whenever you get them, also while a trial is running.	비교하려는 프로그램과 진폭입니다. 새 설정을 받으면 측정 기간이 진행 중이더라도 언제든지 여기에 추가하세요.
+No settings yet.	아직 설정이 없습니다.
+Tap the photo to enlarge it and zoom in.	사진을 누르면 크게 보고 확대할 수 있습니다.
+Enlarge the photo	사진 크게 보기
+Pinch to zoom, or tap twice.	두 손가락으로 벌려 확대하거나 두 번 누르세요.
+Read the values from the photo	사진에서 값 읽기
+Reading the photo…	사진을 읽는 중…
+The values could not be read from this photo.	이 사진에서 값을 읽을 수 없습니다.
+Found on the photo	사진에서 찾은 값
+Left side of your body (right side of the brain)	몸의 왼쪽 (뇌의 오른쪽)
+Right side of your body (left side of the brain)	몸의 오른쪽 (뇌의 왼쪽)
+Check every value against the photo. The photo shows the setting as it was programmed; if you changed the amplitude with your remote since, type the current one.	모든 값을 사진과 대조해 확인하세요. 사진은 프로그래밍된 당시의 설정을 보여 줍니다. 그 뒤에 리모컨으로 진폭을 바꾸었다면 현재 값을 입력하세요.
+Fill in	채우기
+Nothing found.	찾은 것이 없습니다.
+{} and {} each cover only about one day, so an unusual day can explain a difference.	{}, {} 모두 각각 약 하루만 포함하므로, 평소와 다른 하루 때문에 차이가 생겼을 수 있습니다.
+{} covers only about one day, so an unusual day can explain a difference.	{}의 측정은 약 하루만 포함하므로, 평소와 다른 하루 때문에 차이가 생겼을 수 있습니다.
+Walking pace (1 check)	걸음 속도 (측정 1회)
+tremor {}, side effects {}, mood {} (1 day)	떨림 {}, 부작용 {}, 기분 {} (1일)
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results. Finished trials always keep the values they were measured on.	같은 프로그램을 다른 진폭으로 시험해 보나요? 위에서 진폭을 바꾸고 새 설정으로 저장하세요. 원래 설정은 그대로 남고, 각각 따로 결과를 받습니다. 완료된 측정 기간은 항상 측정 당시의 값을 유지합니다.
+{} has too few usable measurements ({}) to say whether the comparison is fair.	{}: 사용 가능한 측정이 너무 적어({}회) 비교가 공정한지 말할 수 없습니다.
+Compared only within the same time of day and activity, a difference in time with tremor of {} percentage points appears. The circumstances may have hidden it.	같은 시간대와 같은 활동끼리만 비교하면 떨림이 있는 시간에 {} 퍼센트포인트의 차이가 나타납니다. 상황이 이 차이를 가리고 있었을 수 있습니다.
+Compared only within the same time of day and activity, the difference in time with tremor grows from {} to {} percentage points. The circumstances may have hidden part of it.	같은 시간대와 같은 활동끼리만 비교하면 떨림이 있는 시간의 차이가 {}에서 {} 퍼센트포인트로 커집니다. 상황이 차이의 일부를 가리고 있었을 수 있습니다.
+Uncertainty: 95% confidence intervals by a two-stage bootstrap: whole days are resampled first, then recordings within each day, so that differences between days widen the interval. With only one or two days measured, the spread between days is poorly known and true uncertainty is larger.	불확실성: 2단계 부트스트랩으로 구한 95% 신뢰구간입니다. 먼저 하루 단위로 재표본을 뽑고, 그다음 각 날 안에서 기록을 뽑아, 날마다의 차이가 구간을 넓히도록 합니다. 측정한 날이 하루나 이틀뿐이면 날 사이의 변동을 잘 알 수 없어 실제 불확실성은 더 큽니다.
+Sampling: 20-second recordings at random intervals of roughly {} to {} minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	표본 추출: 환자가 깨어 있는 시간 동안 약 {}~{}분의 무작위 간격으로 20초씩 기록합니다. 환자는 기록 시점을 알 수 없으며, 측정 기간(또는 여러 설정으로 이루어진 계획 전체)이 끝날 때까지 결과를 볼 수 없습니다.
+Patient's photo of the programmer screen, as the setting was programmed. If the amplitude differs from the table above, the patient changed it with the remote; the table shows what was in use during the trials.	환자가 찍은 프로그래밍 기기 화면 사진으로, 설정이 프로그래밍된 당시의 모습입니다. 진폭이 위 표와 다르면 환자가 리모컨으로 바꾼 것이며, 표는 측정 기간 동안 사용된 값을 보여 줍니다.
+Trial started	측정 기간 시작 시점
+Length	길이
+Usable measurements	사용 가능한 측정
+Typical strength °/s	일반적인 강도 °/s
+Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	날은 달력상의 하루이며, 측정 기간의 첫날과 마지막 날은 대개 하루를 다 채우지 못합니다. 하루 유형은 환자가 알려 준 것입니다.
+Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	지금 측정 중입니다. 자극을 바꾸었다면 홈 화면의 "DBS 설정을 바꿨습니다"를 사용하세요.
+This setting cannot be deleted now: it is being measured or is part of a running plan.	이 설정은 지금 삭제할 수 없습니다. 측정 중이거나 진행 중인 계획의 일부입니다.
+Delete this setting	이 설정 삭제
+Delete this setting?	이 설정을 삭제할까요?
+It is removed from your list of settings.	설정 목록에서 삭제됩니다.
+It is removed from your list of settings. Its trial stays in your results, with the values it was measured on.	설정 목록에서 삭제됩니다. 이 설정의 측정 기간은 측정 당시의 값과 함께 결과에 남습니다.
+It is removed from your list of settings. Its {} trials stay in your results, with the values they were measured on.	설정 목록에서 삭제됩니다. 이 설정의 측정 기간 {}개는 측정 당시의 값과 함께 결과에 남습니다.
+Changed DBS setting	DBS 설정 변경함
+There is no running trial to record a switch for.	변경을 남길 진행 중인 측정 기간이 없습니다.
+the setting you were on	이전에 쓰던 설정
+Use this when you changed your stimulation while this trial runs. The trial is split at the moment of the switch, so what was measured before it stays with the setting you were on.	이 측정 기간이 진행되는 동안 자극을 바꾸었을 때 사용하세요. 측정 기간이 바꾼 시점에서 나뉘어, 그 전에 측정된 것은 이전에 쓰던 설정에 남습니다.
+Trial running on	측정 기간 진행 중인 설정
+1. Which setting are you on now?	1. 지금 어떤 설정을 쓰고 있나요?
+Same program at other values, such as a new amplitude? Open the setting you were on, change the values and choose Save as a new setting. It then appears in this list.	같은 프로그램에 새 진폭 같은 다른 값을 쓰나요? 이전에 쓰던 설정을 열어 값을 바꾸고 새 설정으로 저장을 선택하세요. 그러면 이 목록에 나타납니다.
+Open the setting I was on	이전에 쓰던 설정 열기
+2. When did you switch?	2. 언제 바꾸었나요?
+Time of the switch	바꾼 시각
+That is before this trial started measuring ({}). Choose a later time.	이 측정 기간이 측정을 시작한 시각({})보다 이전입니다. 더 늦은 시각을 선택하세요.
+Time after the switch that is left out, to let the new setting settle. Choose None for a small change.	새 설정이 자리 잡도록, 바꾼 뒤 측정에서 제외하는 시간입니다. 작은 변경이면 없음을 선택하세요.
+With this settling-in time nothing is left to measure before the trial ends.	이 적응 시간으로는 측정 기간이 끝나기 전에 측정할 시간이 남지 않습니다.
+Measurements up to {} stay with {}. From then on they count for {}.	{}까지의 측정은 {}에 남습니다. 그 이후의 측정은 {}에 포함됩니다.
+Measurements up to {} stay with {}. After settling in, from {}, they count for {}.	{}까지의 측정은 {}에 남습니다. 적응 시간이 지난 {}부터는 {}에 포함됩니다.
+Trial ends	측정 기간 종료 예정
+Record the switch	변경 남기기
+I changed my DBS setting	DBS 설정을 바꿨습니다
+Hand resting in lap	손을 무릎에 올려 쉬기
+Sit down. Rest the hand with the watch in your lap, relaxed, and look away from it.	앉으세요. 워치를 찬 손을 힘을 빼고 무릎 위에 올려 두고, 손을 보지 마세요.
+Arm hanging	팔 늘어뜨리기
+Stand up. Let the arm with the watch hang relaxed by your side.	일어서세요. 워치를 찬 팔을 힘을 빼고 몸 옆에 늘어뜨리세요.
+Arms held out	팔을 앞으로 뻗기
+Hold both arms straight out in front of you, palms down.	손바닥을 아래로 하고 두 팔을 앞으로 곧게 뻗으세요.
+Elbows bent, hands at chest	팔꿈치 굽히고 손을 가슴 앞에
+Lift your elbows sideways and hold your hands in front of your chest, fingertips almost touching.	팔꿈치를 옆으로 들고 손을 가슴 앞에 두어, 손가락 끝이 거의 닿게 하세요.
+Position that brings it out most	가장 심하게 나타나는 자세
+Hold the arm in the position in which your tremor or pulling is usually worst.	떨림이나 당김이 보통 가장 심한 자세로 팔을 유지하세요.
+Finger to nose	손가락으로 코 짚기
+Touch your nose, then stretch the arm out fully. Repeat slowly for the whole recording.	코를 만진 다음 팔을 끝까지 뻗으세요. 기록하는 내내 천천히 반복하세요.
+Pouring	따르기
+Pour water from one cup into another and back, with the hand wearing the watch.	워치를 찬 손으로 컵의 물을 다른 컵에 따랐다가 다시 따르세요.
+Drinking	마시기
+Lift a cup of water to your mouth and put it down again. Repeat.	물컵을 입으로 들어 올렸다가 다시 내려놓으세요. 반복하세요.
+Spoon	숟가락
+Bring a spoon from a bowl to your mouth and back. Repeat.	숟가락을 그릇에서 입으로 가져갔다가 되돌리세요. 반복하세요.
+Writing	쓰기
+Write a sentence or draw a large spiral with the hand wearing the watch.	워치를 찬 손으로 문장을 쓰거나 큰 나선을 그리세요.
+Typing	타자
+Type on a keyboard as you normally do.	평소처럼 키보드로 입력하세요.
+Holding the phone	휴대전화 들기
+Hold this phone in the hand wearing the watch, as if you were reading it.	워치를 찬 손으로 이 휴대전화를 화면을 읽는 것처럼 들고 계세요.
+Brush your teeth, or make that movement, with the hand wearing the watch.	워치를 찬 손으로 양치질을 하거나 그 동작을 하세요.
+Stirring	젓기
+Stir in a cup or a pan with the hand wearing the watch.	워치를 찬 손으로 컵이나 냄비 안을 저으세요.
+Walk around at your normal pace with your arms loose.	팔에 힘을 빼고 평소 속도로 걸어 다니세요.
+Waving or shaking hands	손 흔들기 또는 악수
+Wave, or shake hands with someone, for the whole recording.	기록하는 내내 손을 흔들거나 누군가와 악수하세요.
+Guided session	안내 세션
+About fifteen minutes of short tasks, each recorded by the watch and scored by you. These scored recordings are what the analysis is checked against.	약 15분 동안 짧은 과제를 하며, 워치가 각 과제를 기록하고 본인이 점수를 매깁니다. 이렇게 점수를 매긴 기록을 기준으로 분석을 점검합니다.
+Start a guided session	안내 세션 시작
+You do {} short tasks. The watch records each for 20 seconds, and afterwards you say how strong the tremor was. It takes about fifteen minutes.	짧은 과제 {}개를 합니다. 워치가 각 과제를 20초 동안 기록하고, 그 뒤 떨림이 얼마나 강했는지 알려 주시면 됩니다. 약 15분이 걸립니다.
+Have ready: two cups with some water, a spoon and a bowl, pen and paper, a keyboard and a toothbrush. Skip any task you cannot do.	준비물: 물을 조금 담은 컵 두 개, 숟가락과 그릇, 펜과 종이, 키보드, 칫솔. 할 수 없는 과제는 건너뛰세요.
+Some tasks are everyday movements without tremor. Score those honestly too: they show whether the analysis keeps quiet when it should.	일부 과제는 떨림이 없는 일상 동작입니다. 이것도 솔직하게 점수를 매기세요. 분석이 반응하지 않아야 할 때 조용히 있는지 보여 줍니다.
+Scored recordings so far	지금까지 점수를 매긴 기록
+Continue with task {}	{}번 과제부터 계속
+Start from the first task	첫 과제부터 시작
+Begin	시작
+Task {} of {}	과제 {} / {}
+After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	기록을 누른 뒤 {}초 동안 자세를 잡을 수 있습니다. 삐 소리 한 번: 기록 시작. 삐 소리 두 번: 끝.
+Record	기록
+Skip this task	이 과제 건너뛰기
+Get into position: {}	자세를 잡으세요: {}
+Recording: {}	기록 중: {}
+How strong was the tremor in that hand?	그 손의 떨림이 얼마나 강했나요?
+Slight: barely visible. Mild: clearly visible. Moderate: it got in the way. Severe: the task was hardly possible.	약간: 거의 보이지 않음. 가벼움: 분명히 보임. 중간: 방해가 됨. 심함: 과제를 거의 할 수 없음.
+0 None	0 없음
+1 Slight	1 약간
+2 Mild	2 가벼움
+3 Moderate	3 중간
+4 Severe	4 심함
+Was it jerky or irregular?	갑자기 튀거나 불규칙했나요?
+Save and go on	저장하고 계속
+It went wrong, record again	잘못됨, 다시 기록
+Session finished	세션 완료
+You scored {} recordings this time. Thank you: every session makes the check of the analysis firmer.	이번에 기록 {}개에 점수를 매겼습니다. 감사합니다. 세션을 할 때마다 분석 점검이 더 확실해집니다.
+Sessions on different days, and on different DBS settings, are worth more than one long one.	긴 세션 한 번보다 서로 다른 날, 서로 다른 DBS 설정에서 하는 세션이 더 가치가 있습니다.
+Yes	예
+No	아니요
+Time with tremor, by part of the day	하루 중 시간대별 떨림이 있는 시간
+Morning (8–12)	오전 (8–12)
+Afternoon (12–17)	오후 (12–17)
+Early evening (17–20)	이른 저녁 (17–20)
+Late evening (20–24)	늦은 저녁 (20–24)
+too few measurements	측정이 너무 적음
+No part of the day shows a clear difference.	뚜렷한 차이를 보이는 시간대가 없습니다.
+{}: {} had clearly less tremor.	{}: {} 쪽이 떨림이 뚜렷하게 적었습니다.
+* Fewer than {} days on one of the two: too few days to judge.	* 둘 중 한쪽이 {}일 미만: 판단하기에 날수가 너무 적음.
+Which hand do you write with?	어느 손으로 글씨를 쓰나요?
+The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.	가장 많이 쓰는 손은 낮 동안 더 많이 움직여 떨림을 측정하기가 더 어렵습니다. 보고서에 이 내용이 표시됩니다.
+ (dominant hand)	 (주로 쓰는 손)
+ (non-dominant hand)	 (주로 쓰지 않는 손)
+Part of the day	시간대
+Verdict	판정
+too few days to judge	판단하기에 날수가 너무 적음
+clearly less tremor with {}	{} 쪽이 떨림이 뚜렷하게 적음
+no clear difference	뚜렷한 차이 없음
+Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	떨림이 있는 시간의 비율(%)이며, 괄호 안은 측정 횟수입니다. 시간대별 판정은 두 설정 모두 최소 {}일이 있을 때만 내립니다.

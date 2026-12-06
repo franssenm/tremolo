@@ -1,0 +1,886 @@
+# English<TAB>translation. {} marks a value filled in by the app. \n is a line break.
+Tremor	振戦
+Posture: dystonic pulling	姿勢：ジストニアによる引っぱり
+Your tremor range is set to {}–{} Hz, from {} recordings.	振戦の範囲は{}–{} Hzに設定されています（記録{}件にもとづく）。
+Tremor range not set: it needs at least {} recordings labelled as tremor in which tremor was found ({} so far).	振戦の範囲は未設定です：振戦が検出された「振戦」ラベル付きの記録が少なくとも{}件必要です（現在{}件）。
+Dystonic posture set from {} recording(s).	ジストニア姿勢を記録{}件から設定しました。
+Dystonic posture not set: record a "{}" sample first.	ジストニア姿勢は未設定です：先に「{}」の記録を行ってください。
+Tremolo logged: {}	Tremoloが登録しました：{}
+Tremor bad	振戦がひどい
+Tremor good	振戦が軽い
+Side effect	副作用
+Reminders	リマインダー
+How was today?	今日はいかがでしたか？
+Rate today's tremor, side effects and mood.	今日の振戦、副作用、気分を評価してください。
+Trial finished	測定期間が終了しました
+Your tremor report is ready.	振戦レポートの準備ができました。
+DBS appointment tomorrow	明日はDBSの診察です
+Open Tremolo to share the report for your DBS programmer.	Tremoloを開いて、DBS調整担当者向けのレポートを共有してください。
+Reminder	リマインダー
+Medication	薬
+Time for {}	{}の時間です
+Tap Done when finished.	終わったら「完了」をタップしてください。
+Tap Taken once you have taken it.	服用したら「服用済み」をタップしてください。
+Done	完了
+Taken	服用済み
+Light	少なめ
+about 4 an hour	1時間に約4回
+Balanced	標準
+about 8 an hour	1時間に約8回
+Detailed	詳細
+about 15 an hour	1時間に約15回
+contacts {}	コンタクト {}
+Left	左
+Right	右
+Tremolo is not a medical device. Tremor strength is wrist rotation speed in the 3–12 Hz band (degrees per second). Ranges in brackets are 95% confidence intervals. Discuss any change of stimulation with your clinician.	Tremoloは医療機器ではありません。振戦の強さは、3–12 Hz帯域における手首の回転速度（度/秒）です。かっこ内の範囲は95%信頼区間です。刺激を変更する場合は、担当医にご相談ください。
+Tremolo summary for clinician	担当医向けTremoloサマリー
+Generated {}. Settings are listed from least to most time with tremor. All finished trials of a setting are combined.	{}に作成。設定は、振戦のある時間が少ない順に並んでいます。同じ設定の終了した測定期間はすべてまとめてあります。
+Trials / measurements	測定期間 / 測定
+ (too few to rely on)	（少なすぎて信頼できません）
+Patient's own ratings, 0-10 (average)	患者自身の評価、0-10（平均）
+Best setting against each other one	最良の設定とほかの各設定との比較
+time with tremor	振戦のある時間
+ percentage points	パーセントポイント
+How to read this	読み方
+Measurements are 20-second wrist recordings taken by a smartwatch at random moments the patient could not predict, several per waking hour. Recordings made while walking, in large movement or asleep are excluded. The method has not been clinically validated.	測定とは、スマートウォッチが患者の予測できないランダムなタイミングで行う20秒間の手首の記録で、起きている時間帯に1時間あたり数回行われます。歩行中、大きな動きの最中、睡眠中の記録は除外されます。この方法は臨床的に検証されていません。
+Tremolo report for DBS programming	DBS調整のためのTremoloレポート
+Generated {}. Data collected by the patient with a smartwatch and phone. Tremolo is not a medical device and the method has not been clinically validated; see "Method and limits" at the end.	{}に作成。データは患者がスマートウォッチとスマートフォンで収集したものです。Tremoloは医療機器ではなく、この方法は臨床的に検証されていません。末尾の「方法と限界」をご覧ください。
+Watch worn on	ウォッチの装着側
+{} wrist	{}手首
+Watch	ウォッチ
+, {} Hz gyroscope	、{} Hzジャイロスコープ
+, no off-wrist sensor	、装着検知センサーなし
+Period covered	対象期間
+Tremor band	振戦帯域
+{}–{} Hz (calibrated to this patient)	{}–{} Hz（この患者に合わせてキャリブレーション済み）
+3–12 Hz (not personally calibrated)	3–12 Hz（個人に合わせたキャリブレーションなし）
+Smallest tremor counted	数える最小の振戦
+{} °/s RMS wrist rotation	{} °/s RMS（手首の回転）
+Analysis version	解析バージョン
+1. Settings tested	1. 試した設定
+Listed from least to most time with tremor. Letters are used in the tables below.	振戦のある時間が少ない順に並んでいます。文字は以下の表で使われます。
+Side	側
+Amplitude (mA)	振幅 (mA)
+Pulse width (µs)	パルス幅 (µs)
+Frequency (Hz)	周波数 (Hz)
+Contacts	コンタクト
+No stimulation parameters were entered for this setting.	この設定には刺激パラメータが入力されていません。
+Patient's note: {}	患者のメモ：{}
+Patient's photo of the programmer screen:	患者が撮影したプログラマー画面の写真：
+Data quality {} for the trial of {}: {}	データ品質 {}（{}の測定期間）：{}
+Tested: {}	実施：{}
+, {} wrist	、{}手首
+2. Tremor from hidden wrist measurements	2. 予告なしの手首測定による振戦
+Time with tremor (95% CI)	振戦のある時間（95% CI）
+Typical strength °/s (95% CI)	典型的な強さ °/s（95% CI）
+Top 10% above °/s	上位10%の下限 °/s
+Frequency Hz	周波数 Hz
+* Fewer than {} measurements: too few to rely on.	* 測定が{}回未満：少なすぎて信頼できません。
+3. Time with tremor by situation and time of day	3. 状況別・時間帯別の振戦のある時間
+At rest	安静時
+Hand in use	手の使用時
+Percent of time with tremor, with the number of measurements in brackets. A dash means fewer than five.	振戦のある時間の割合（%）。かっこ内は測定回数です。ダッシュは5回未満を意味します。
+4. Tolerability and the patient's own view	4. 忍容性と患者自身の評価
+Days rated	評価した日数
+Tremor 0–10	振戦 0–10
+Side effects 0–10	副作用 0–10
+Mood 0–10	気分 0–10
+Side effects logged	登録された副作用
+"Tremor bad" logged	「振戦がひどい」の登録
+Ratings: 0 = none (for mood: very good), 10 = worst.	評価：0 = なし（気分は「とても良い」）、10 = 最も悪い。
+{}. {}, in the patient's words:	{}. {}（患者自身の言葉）：
+{}. Function tests	{}. 機能テスト
+Rest test °/s	安静テスト °/s
+Posture test °/s	姿勢テスト °/s
+Taps in 15 s	15秒間のタップ数
+Spiral wobble %	らせんのゆれ %
+Voice wavering %	声のゆらぎ %
+Averages, with the number of tests in brackets. Rest and posture tests are 30-second watch recordings the patient started knowingly (tremor-band wrist rotation). The others are done on the phone: alternate tapping of two targets, tracing a spiral (fast deviation from the line as % of its radius), syllable repetition rate, and 2–12 Hz loudness modulation of a held vowel.	平均値。かっこ内はテストの回数です。安静テストと姿勢テストは、患者が自分で開始した30秒間のウォッチ記録です（振戦帯域の手首の回転）。そのほかはスマートフォンで行います：2つの的を交互にタップ、らせんのなぞり書き（線からの速いずれ、半径に対する%）、音節の反復速度、持続母音の2–12 Hzの音量変動。
+{}. Walking	{}. 歩行
+Measurements while walking	歩行中の測定
+Pace (steps/min)	ペース（歩/分）
+Arm swing °/s	腕の振り °/s
+Medians, for the arm wearing the watch. Reduced arm swing or slower pace can accompany some settings.	ウォッチを着けた腕の中央値。設定によっては、腕の振りの減少や歩行ペースの低下を伴うことがあります。
+{}. Statistical comparison with setting A	{}. 設定Aとの統計的比較
+Method and limits	方法と限界
+Sensor: wrist-worn Wear OS smartwatch, 3-axis gyroscope and accelerometer, resampled to 50 Hz, on the arm stated above. Watch models differ in sensor noise, so compare settings measured with the same watch.	センサー：手首装着型のWear OSスマートウォッチ、3軸ジャイロスコープと加速度センサー、50 Hzに再サンプリング、上記の腕に装着。ウォッチの機種によってセンサーノイズが異なるため、同じウォッチで測定した設定どうしを比較してください。
+Sampling: 20-second recordings at random intervals of roughly 8 to 22 minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	サンプリング：患者の起きている時間帯に、およそ8〜22分のランダムな間隔で20秒間の記録を行います。患者には記録のタイミングがわからず、測定期間（または複数設定の計画全体）が終了するまで結果は表示されません。
+Tremor: a sustained (3 s or longer), narrow-band rhythm in the tremor band of the gyroscope signal. Strength is RMS angular velocity in that band. Rhythms explained by walking, harmonics of slower movement, impacts or broadband movement are rejected.	振戦：ジャイロスコープ信号の振戦帯域にみられる、持続的（3秒以上）で狭帯域のリズム。強さはその帯域のRMS角速度です。歩行、より遅い動きの高調波、衝撃、広帯域の動きで説明できるリズムは除外されます。
+Excluded: recordings while walking or during large movement, and moments when the watch was off the wrist or charging.	除外：歩行中または大きな動きの最中の記録、およびウォッチが手首から外れていた時間や充電中の時間。
+Sleep: recordings during sleep are excluded, since tremor stops in sleep and they would otherwise dilute the result. Sleep is taken from the watch's sleep tracking when the patient has linked it, and otherwise from three or more consecutive recordings without any arm movement spanning at least 45 minutes.	睡眠：睡眠中の記録は除外されます。振戦は睡眠中に止まるため、含めると結果が薄まってしまうからです。睡眠は、患者が連携している場合はウォッチの睡眠記録から、そうでない場合は、腕の動きがまったくない記録が3回以上連続し、45分以上にわたることから判定します。
+Uncertainty: 95% confidence intervals by bootstrap over recordings. Recordings close in time are not independent, so true uncertainty is somewhat larger.	不確かさ：記録に対するブートストラップ法による95%信頼区間。時間的に近い記録どうしは独立ではないため、実際の不確かさはこれよりやや大きくなります。
+Limits: only one arm is measured; irregular (jerky) dystonic tremor may be under-counted; thresholds are engineering estimates, not clinically validated; settings were not necessarily tested in random order or under the same daily conditions unless the patient used a plan; carry-over between settings is possible.	限界：測定するのは片腕のみです。不規則な（ぎくしゃくした）ジストニア性振戦は少なく数えられる可能性があります。しきい値は技術的な推定値であり、臨床的に検証されたものではありません。患者が計画を使わなかった場合、設定は必ずしもランダムな順序や同じ日常条件で試されていません。設定間の持ち越し効果の可能性があります。
+Share report	レポートを共有
+Tremolo trial report	Tremolo 測定期間レポート
+Few measurements were collected, so these numbers are uncertain.	集まった測定が少ないため、これらの数値は不確かです。
+Results	結果
+Measurements	測定
+Data quality: {}	データ品質：{}
+By situation	状況別
+{} ({} checks)	{}（測定{}回）
+{} of time, {} °/s	{}の時間、{} °/s
+Time with tremor by hour of day	時刻別の振戦のある時間
+Time with tremor by day	日別の振戦のある時間
+Guided tests	ガイド付きテスト
+not analysable	解析不可
+{} °/s at {} Hz, {} of time	{} °/s（{} Hz）、{}の時間
+Hand tests on the phone	スマートフォンでの手のテスト
+Daily ratings (0 = none, 10 = worst)	1日の評価（0 = なし、10 = 最も悪い）
+tremor {}, side effects {}, mood {}{}	振戦 {}、副作用 {}、気分 {}{}
+Logged events	登録されたできごと
+whole trial {}{}	測定期間全体 {}{}
+Pale bars rest on fewer than {} measurements.	薄い色の棒は、測定が{}回未満です。
+A dot means nothing was measured.	点は、測定がなかったことを示します。
+Hidden checks used	使用した予告なしの測定
+Left out: asleep	除外：睡眠中
+Left out: walking	除外：歩行中
+Left out: other large movement	除外：その他の大きな動き
+Skipped: watch off the wrist	スキップ：ウォッチが手首から外れていた
+Skipped: watch charging	スキップ：ウォッチの充電中
+Could not be analysed	解析できなかった測定
+Only {} usable measurements; at least {} are needed to compare settings.	有効な測定は{}回のみです。設定を比較するには少なくとも{}回必要です。
+The watch made only {} of the planned checks. Watches delay background work to save power, and a low battery or a watch out of reach of the phone adds to it. A longer trial makes up for this.	ウォッチは予定された測定の{}しか行いませんでした。ウォッチは電力を節約するためにバックグラウンドの処理を遅らせます。バッテリー残量が少ないときや、ウォッチがスマートフォンから離れているときは、さらに少なくなります。測定期間を長くすることで補えます。
+{} of the checks were skipped because the watch was off the wrist or charging.	測定の{}が、ウォッチが手首から外れていたか充電中だったためにスキップされました。
+{} of the waking measurements found the arm completely motionless. Either the arm was resting very often, or the watch was lying somewhere instead of being worn; these count as "no tremor".	起きている時間の測定の{}で、腕がまったく動いていませんでした。腕を休めていることがとても多かったか、ウォッチを着けずにどこかに置いていたかのどちらかです。これらは「振戦なし」として数えられます。
+Covers less than two days, so day-to-day variation is not captured.	2日未満の期間のため、日ごとの変動はとらえられていません。
+Good	良好
+Fair	まずまず
+Thin	不十分
+Hours the watch was set to measure	ウォッチが測定するよう設定された時間
+Checks planned / made	測定の予定数 / 実施数
+Checks per hour	1時間あたりの測定数
+Days with measurements	測定のあった日数
+Fewest usable on one day	1日の有効な測定の最少数
+Hours of the day covered	測定できた時間帯
+Awake with the arm completely motionless	起きていて腕がまったく動かなかった測定
+Measured while asleep (left out)	睡眠中の測定（除外）
+{}, tremor {}	{}、振戦 {}
+ of the time	の時間
+Time with tremor	振戦のある時間
+Checks that found tremor	振戦が見つかった測定
+Typical tremor strength	典型的な振戦の強さ
+Strongest 10% of checks above	最も強い10%の測定の下限
+Tremor frequency	振戦の周波数
+At rest in dystonic posture (experimental)	安静時のジストニア姿勢（実験的）
+Irregular movement at rest (experimental)	安静時の不規則な動き（実験的）
+Walking pace ({} checks)	歩行ペース（測定{}回）
+{} steps/min	{}歩/分
+Arm swing while walking	歩行中の腕の振り
+Setting {}	設定 {}
+Unknown setting	不明な設定
+tremor {}, side effects {}, mood {} ({} days)	振戦 {}、副作用 {}、気分 {}（{}日間）
+ ({} wrist)	（{}手首）
+Medication taken	薬を服用
+{} h {} min	{}時間{}分
+Rest test	安静テスト
+Posture test	姿勢テスト
+Hidden check	予告なしの測定
+Debug capture	デバッグ記録
+Arm at rest	腕の安静時
+Arm in use	腕の使用時
+Large movement	大きな動き
+Walking	歩行
+No measurements to show yet.	表示できる測定はまだありません。
+Bar chart. {}	棒グラフ。{}
+Tap a bar to read it.{}	棒をタップすると値を読めます。{}
+ The line marks the {}: {}.	線は{}を示します：{}。
+ Pale bars rest on fewer than {} measurements.	薄い色の棒は、測定が{}回未満です。
+ A dot means nothing was measured.	点は、測定がなかったことを示します。
+{}: nothing was measured.	{}：測定がありませんでした。
+Hide the numbers	数値を隠す
+Show the numbers	数値を表示
+not measured	測定なし
+Back	戻る
+Still, no tremor	静止、振戦なし
+Tremor, hand resting	振戦、手は安静
+Tremor, arms held out	振戦、両腕を前に伸ばす
+Tremor while using hand	手の使用中の振戦
+Typing, no tremor	タイピング、振戦なし
+Handshake or waving	握手または手を振る
+Eating or drinking, no tremor	飲食、振戦なし
+Brushing teeth	歯みがき
+Posture: relaxed	姿勢：リラックス
+Calibrate	キャリブレーション
+Every tremor is different. Here you show the watch what your tremor looks like, and what your everyday movements look like, so it can tell them apart. A few minutes here makes every later result more trustworthy.	振戦は人によって異なります。ここでは、あなたの振戦がどのようなものか、そして日常の動きがどのようなものかをウォッチに覚えさせ、両者を見分けられるようにします。ここで数分かけておくと、その後のすべての結果がより信頼できるものになります。
+Best done before a trial rather than during one: these recordings show you results straight away, and changing the calibration re-scores measurements already taken.	測定期間の途中ではなく、始める前に行うことをおすすめします。ここでの記録は結果がすぐに表示され、またキャリブレーションを変更すると、すでに行った測定が判定し直されるためです。
+Your watch	お使いのウォッチ
+  ·  {} readings a second	  ·  毎秒{}回の読み取り
+This watch has everything Tremolo needs.	このウォッチには、Tremoloに必要な機能がすべてそろっています。
+Teach and check the analysis	解析に覚えさせて確認する
+Pick what you are about to do, tap Record, then do exactly that for 20 seconds. Each recording is scored against what the analysis decided.	これから行う動作を選んで「記録」をタップし、その動作を20秒間そのまま続けてください。それぞれの記録は、解析の判定と照らし合わせて確認されます。
+Recording "{}" for 20 seconds…	「{}」を20秒間記録しています…
+Watch not reachable.	ウォッチに接続できません。
+Record labelled sample	ラベル付きの記録を行う
+Personal calibration	個人キャリブレーション
+Learns your own tremor frequency from the recordings labelled as tremor, and your dystonic wrist posture from a posture recording. Everything stored is then re-analysed.	「振戦」ラベル付きの記録からあなた自身の振戦の周波数を、姿勢の記録からジストニアによる手首の姿勢を学習します。その後、保存されているすべてのデータが解析し直されます。
+Tremor range now: {}–{} Hz	現在の振戦の範囲：{}–{} Hz
+Tremor range now: not calibrated (any 3–12 Hz rhythm can count)	現在の振戦の範囲：キャリブレーションなし（3–12 Hzのリズムはすべて対象になりえます）
+Dystonic posture: set	ジストニア姿勢：設定済み
+Dystonic posture: not set	ジストニア姿勢：未設定
+Calibration cleared.	キャリブレーションを消去しました。
+Clear	消去
+Sensitivity	感度
+How faint a tremor still counts. If your labelled "no tremor" recordings are scored as tremor, lower it; if a tremor you can feel is missed, raise it.	どのくらい弱い振戦まで数えるかを決めます。「振戦なし」ラベル付きの記録が振戦と判定される場合は下げてください。自分で感じられる振戦が見逃される場合は上げてください。
+Only strong	強い振戦のみ
+Normal	標準
+Also faint	弱い振戦も
+Re-scoring…	判定し直しています…
+Sensitivity set to "{}". Everything stored was re-scored.	感度を「{}」に設定しました。保存されているすべてのデータを判定し直しました。
+Other tools	その他のツール
+A trial is already running.	すでに測定期間が進行中です。
+Debug trial	デバッグ用測定期間
+Started a 10-minute trial with a capture about every minute.	約1分ごとに記録を行う10分間の測定期間を開始しました。
+10-min fast trial	10分間の短縮測定期間
+Checked the watch for pending data.	ウォッチに未送信のデータがないか確認しました。
+Fetch pending data	未送信のデータを取得
+Latest recording: strength by frequency (1–20 Hz)	最新の記録：周波数別の強さ（1–20 Hz）
+Recent recordings	最近の記録
+Nothing received yet.	まだ何も受信していません。
+Timeline letters, one per second: T tremor-like, Q quiet, W walking, H harmonic of a slow rhythm, S tail of slow movement, B broadband jitter, I impact.	タイムラインの文字（1秒に1文字）：T 振戦らしい、Q 静か、W 歩行、H 遅いリズムの高調波、S 遅い動きの裾、B 広帯域の細かいゆれ、I 衝撃。
+No labelled recordings yet.	ラベル付きの記録はまだありません。
+Agreement: {} of {} recordings	一致：記録 {}/{} 件
+{} of {} right	{}/{} 件一致
+Disagreements	不一致
+{}: analysis said {}	{}：解析の判定は{}
+no tremor	振戦なし
+Discard	破棄
+Not analysable	解析不可
+{}  ·  tremor {}	{}  ·  振戦 {}
+No capture to show yet.	表示できる記録はまだありません。
+Shaded area is the 3–12 Hz tremor band. Peak at {} Hz.	網かけ部分は3–12 Hzの振戦帯域です。ピークは{} Hzです。
+What Tremolo does	Tremoloでできること
+It measures the tremor in your arm with your watch while one DBS setting is active, so you and your clinician can see which setting really works best.	DBSの設定を1つ有効にしている間、ウォッチで腕の振戦（ふるえ）を測定します。どの設定が実際にいちばん合っているかを、あなたと担当医が確認できるようにするためのものです。
+The watch measures for 20 seconds at moments you cannot predict. Knowing you are being measured changes a tremor, so not knowing gives a truer picture.	ウォッチは、予測できないタイミングで20秒間測定します。測定されていると知っていると振戦は変化するため、知らないほうがより実際に近い様子がわかります。
+Before your first trial	最初の測定期間の前に
+Wear the watch on the arm with the tremor, snug enough that it does not slide.	ウォッチは振戦のある腕に、ずれない程度にしっかりと着けてください。
+Open Calibrate and make a few recordings of your tremor, and a few of everyday things without tremor such as eating or typing. Then tap Calibrate. This teaches the app what your tremor looks like.	「キャリブレーション」を開き、振戦の記録を数回、食事やタイピングなど振戦のない日常動作の記録を数回行ってください。その後「キャリブレーション」をタップします。これで、あなたの振戦がどのようなものかをアプリが学習します。
+Add each DBS setting you want to test. A photo of the programmer screen is enough.	試したいDBS設定をそれぞれ追加してください。プログラマー画面の写真だけで十分です。
+Testing one setting	1つの設定を試す
+Switch your DBS to the setting, then start a trial. A week is a good length; a day is too short to trust.	DBSをその設定に切り替えてから、測定期間を開始してください。長さは1週間がおすすめです。1日では短すぎて信頼できません。
+If you only just switched, choose a settling-in time so the old setting can fade first.	切り替えたばかりの場合は、前の設定の影響が先に薄れるよう、慣らし期間を選んでください。
+While the trial runs you see no results. That is on purpose. Wear the watch as much as you can and charge it at a regular time.	測定期間中は結果が表示されません。これは意図したものです。ウォッチをできるだけ長く着け、決まった時間に充電してください。
+Log what you notice: side effects, bad moments, medication. Rate each day in the evening.	気づいたことを登録してください：副作用、調子の悪かった時間、薬など。毎日、夜にその日を評価してください。
+Comparing settings	設定を比較する
+When trials of two settings are finished, Compare shows them side by side and says whether the difference is larger than chance.	2つの設定の測定期間が終了すると、「比較」で両者を並べて表示し、その差が偶然で生じる範囲より大きいかどうかを示します。
+Better still, use a plan: it tests each setting more than once in a random order, which separates a real difference from a good or bad week.	さらによいのは計画を使うことです。各設定をランダムな順序で複数回試すため、本当の差と、たまたま調子の良かった週・悪かった週とを区別できます。
+At your appointment	診察のときに
+From Compare, share the report for your DBS programmer. It lists each setting with its parameters, tremor, side effects and test results.	「比較」から、DBS調整担当者向けのレポートを共有してください。各設定について、パラメータ、振戦、副作用、テスト結果が記載されます。
+Only change your stimulation in the ways your clinician has allowed.	刺激の変更は、担当医が許可した範囲内でのみ行ってください。
+Your data	あなたのデータ
+Everything stays on your phone and watch. Nothing is sent anywhere unless you share a report or save a backup yourself.	すべてのデータはスマートフォンとウォッチの中にとどまります。ご自身でレポートを共有するかバックアップを保存しないかぎり、どこにも送信されません。
+Save a backup from Settings now and then, and before changing phones.	ときどき、またスマートフォンを買い替える前に、「設定」からバックアップを保存してください。
+How Tremolo works	Tremoloのしくみ
+Got it	わかりました
+Finger tapping	指タップ
+Spiral drawing	らせん描き
+Hand and speech tests	手と発話のテスト
+Short tests of hand control and speech. Settings can trade tremor against control, speed and clear speech, and these put a number on that. Do the hand tests with the hand that has the tremor. Tests done during a trial appear in its report.	手のコントロールと発話の短いテストです。設定によっては、振戦が減る代わりに、手のコントロール、速さ、発話の明瞭さが低下することがあり、これらのテストはそれを数値で示します。手のテストは、振戦のある手で行ってください。測定期間中に行ったテストは、そのレポートに表示されます。
+Finger tapping (15 seconds)	指タップ（15秒）
+Draw a spiral	らせんを描く
+Speech test	発話テスト
+% wobble	% ゆれ
+ per s	 回/秒
+% wavering	% ゆらぎ
+{} over time	{}の推移
+Recent results	最近の結果
+{} taps in 15 s, rhythm variation {}%	15秒で{}タップ、リズムのばらつき {}%
+Finish	終了
+With one finger of the hand that has the tremor, tap the two buttons in turn, as fast and evenly as you can. The clock starts on your first tap.	振戦のある手の指1本で、2つのボタンを交互に、できるだけ速く均等にタップしてください。最初のタップで時計が動き始めます。
+15 seconds	15秒
+{} s left   ·   {} taps	残り{}秒   ·   {}タップ
+Tap	タップ
+With a finger of the hand that has the tremor, trace the spiral from the centre outwards in one go, without resting your hand on the phone.	振戦のある手の指で、手をスマートフォンに置かずに、らせんを中心から外側へ一気になぞってください。
+That was too short to score. Trace at least two full turns.	短すぎて評価できませんでした。少なくとも2周分なぞってください。
+wobble {}%, off the line {}%, {} s	ゆれ {}%、線からのずれ {}%、{}秒
+Wobble is the shaky part of the line; lower is steadier.	ゆれは、線のふるえている部分です。低いほど安定しています。
+Setting	設定
+Settings	設定
+No trial running	進行中の測定期間はありません
+Switch your DBS to the setting you want to test, then start a trial. The watch measures your tremor at moments you cannot predict.	DBSを試したい設定に切り替えてから、測定期間を開始してください。ウォッチが、予測できないタイミングで振戦を測定します。
+Start a trial	測定期間を開始
+Plan several settings	複数の設定を計画
+DBS appointment today	今日はDBSの診察です
+DBS appointment in {} days	DBSの診察まであと{}日
+Reports to share	共有するレポート
+Remove appointment	診察予定を削除
+Log event	できごとを登録
+Rate today	今日を評価
+Medications	薬
+Tests	テスト
+Timeline	タイムライン
+Compare	比較
+Finished trials	終了した測定期間
+Locked until the plan is finished	計画が終了するまでロック中
+View report	レポートを見る
+No measurements have arrived from the watch for a while. Check that it is on your wrist, charged, and near the phone.	しばらくの間、ウォッチから測定が届いていません。ウォッチを手首に着けているか、充電されているか、スマートフォンの近くにあるかを確認してください。
+The watch has been off your wrist for much of the last day. The more you wear it, the more reliable the result.	この1日の大半、ウォッチが手首から外れていました。着けている時間が長いほど、結果の信頼性が高まります。
+{}\n\nThe watch buzzes once when recording starts (in about 5 seconds) and twice when it ends, 30 seconds later.	{}\n\n記録の開始時（約5秒後）にウォッチが1回振動し、30秒後の終了時に2回振動します。
+The watch is not reachable right now. Check that it is on and nearby.	現在ウォッチに接続できません。電源が入っていて近くにあるか確認してください。
+Trial running	測定期間が進行中
+Settling in	慣らし期間
+measuring starts in {}	{}後に測定開始
+Time left	残り時間
+Ends	終了予定
+Connected	接続済み
+Not reachable	接続できません
+Checking…	確認中…
+Results stay hidden until the trial ends, so they cannot influence you.	結果があなたに影響を与えないよう、測定期間が終了するまで結果は表示されません。
+Sit down and rest your hand in your lap.	座って、手をひざの上に置いて休めてください。
+Hold both arms straight out in front of you.	両腕をまっすぐ前に伸ばしたままにしてください。
+End trial early	測定期間を早めに終了
+End this trial now?	この測定期間を今終了しますか？
+Monitoring stops and the report is made from what was collected so far.	モニタリングを停止し、これまでに集まったデータからレポートを作成します。
+End trial	測定期間を終了
+Keep running	続ける
+Guided test	ガイド付きテスト
+OK	OK
+Today: {}	今日：{}
+Your own impression of today. It is kept next to the watch measurements in the report.	今日についてのあなた自身の印象です。レポートでは、ウォッチの測定と並べて表示されます。
+Side effects	副作用
+Mood	気分
+very good	とても良い
+very bad	とても悪い
+Note (optional)	メモ（任意）
+Save	保存
+Switched program	プログラム切り替え
+Caffeine	カフェイン
+Alcohol	アルコール
+Stress	ストレス
+Exercise	運動
+Poor sleep	睡眠不足
+Other	その他
+ON	オン
+OFF	オフ
+Dyskinesia	ジスキネジア
+Freezing	すくみ
+Event log	できごとログ
+Note things that can change your tremor. They are listed in the trial report.	振戦を変化させる可能性のあることを書きとめてください。測定期間レポートに一覧表示されます。
+Speak the note instead of typing	入力の代わりに音声でメモする
+Log it now	今すぐ登録
+Recent	最近
+Delete	削除
+Backup saved.	バックアップを保存しました。
+The backup could not be saved.	バックアップを保存できませんでした。
+That file is not a Tremolo backup. Nothing was changed.	このファイルはTremoloのバックアップではありません。何も変更されていません。
+Welcome to Tremolo	Tremoloへようこそ
+Tremolo measures your tremor with your watch while you test a DBS setting, at moments you cannot predict, and reports the result when the trial ends.	Tremoloは、DBSの設定を試している間、予測できないタイミングでウォッチを使って振戦（ふるえ）を測定し、測定期間が終了したときに結果をお知らせします。
+What is your DBS for?	DBSは何のために受けていますか？
+Dystonia	ジストニア
+Parkinson's	パーキンソン病
+Essential tremor	本態性振戦
+Dystonia can take days to respond to a new setting, so trials default to a week with a day of settling-in first. You can change both for every trial.	ジストニアは新しい設定に反応するまで数日かかることがあるため、測定期間は初期設定で1週間、その前に1日の慣らし期間が入ります。どちらも測定期間ごとに変更できます。
+Used only to suggest how long a trial and its settling-in time should be. You can change both for every trial.	測定期間と慣らし期間の長さを提案するためだけに使われます。どちらも測定期間ごとに変更できます。
+Which wrist wears the watch?	ウォッチはどちらの手首に着けていますか？
+Wear it on the arm with the tremor.	振戦のある腕に着けてください。
+Waking hours	起きている時間帯
+The watch only measures between these times.	ウォッチはこの時刻の間だけ測定します。
+Wake up	起床
+Go to bed	就寝
+Measure at night too (uses more watch battery)	夜間も測定する（ウォッチのバッテリーを多く使います）
+How often to measure	測定の頻度
+{}: {}, each 20 seconds long, at moments you cannot predict. More checks give firmer results in fewer days but use more watch battery. To protect the battery the watch halves the pace below 30% charge and quarters it below 15%. A trial that is already running keeps the pace it started with.	{}：{}、1回20秒、予測できないタイミングで測定します。測定が多いほど少ない日数で確かな結果が得られますが、ウォッチのバッテリーを多く使います。バッテリーを守るため、ウォッチは残量30%未満で頻度を半分に、15%未満で4分の1に下げます。すでに進行中の測定期間は、開始時の頻度のまま続きます。
+Everyday monitoring	日常モニタリング
+Also measure on days without a trial, to build your tremor timeline	測定期間のない日も測定し、振戦のタイムラインを作る
+During a trial the timeline is hidden, so it cannot influence you.	測定期間中は、あなたに影響を与えないよう、タイムラインは表示されません。
+End-of-day rating reminder	1日の終わりの評価リマインダー
+Remind me at	リマインダーの時刻
+Changes to waking hours apply to the next trial you start.	起きている時間帯の変更は、次に開始する測定期間から適用されます。
+Backup	バックアップ
+Save everything (trials, measurements, log, settings) to one file, for example before changing phones.	すべて（測定期間、測定、ログ、設定）を1つのファイルに保存します。たとえばスマートフォンを買い替える前にご利用ください。
+Save a backup file	バックアップファイルを保存
+Restore from a backup file	バックアップファイルから復元
+Replace everything with the backup?	すべてをバックアップで置き換えますか？
+All data now in the app is replaced by what is in the backup file. This cannot be undone.	現在アプリ内にあるすべてのデータが、バックアップファイルの内容で置き換えられます。この操作は元に戻せません。
+Choose backup file	バックアップファイルを選択
+Cancel	キャンセル
+Only change programs or settings within what your clinician has allowed. All data stays on this phone unless you export a report.	プログラムや設定の変更は、担当医が許可した範囲内でのみ行ってください。レポートを書き出さないかぎり、すべてのデータはこのスマートフォンの中にとどまります。
+Get started	始める
+Medications and reminders	薬とリマインダー
+Taken doses are added to your event log and shown in trial reports. Reminders also appear on your watch, where you can tap Taken.	服用した記録はできごとログに追加され、測定期間レポートに表示されます。リマインダーはウォッチにも表示され、そこで「服用済み」をタップできます。
+No set times	決まった時刻なし
+Reminders at {}	リマインダー：{}
+Taken at {}	服用時刻：{}
+ (reminders off)	（リマインダーはオフ）
+Logged {} at {}	{}を{}に登録しました
+Done now	今完了
+Taken now	今服用
+Edit	編集
+Add a medication or reminder	薬またはリマインダーを追加
+Add medication	薬を追加
+Edit medication	薬を編集
+Name	名前
+Dose, e.g. 100 mg (optional)	用量、例：100 mg（任意）
+This is not a medication (e.g. recharge my DBS)	これは薬ではありません（例：DBSの充電）
+Times of day	時刻
+Dose {}	服用 {}
+Remove	削除
+Add a time	時刻を追加
+Remind me at these times	これらの時刻にリマインダーを受け取る
+Reminders can arrive a few minutes late when the phone is idle.	スマートフォンが待機状態のときは、リマインダーが数分遅れて届くことがあります。
+Delete this medication	この薬を削除
+Tremor timeline	振戦のタイムライン
+{} days	{}日間
+A trial or plan is running, so everything since {} stays hidden until it ends.	測定期間または計画が進行中のため、{}以降のデータはすべて、終了するまで表示されません。
+No measurements in this period yet. They come from trials, and from everyday monitoring if you switch it on in Settings.	この期間にはまだ測定がありません。測定は、測定期間から、また「設定」でオンにした場合は日常モニタリングから得られます。
+Measurements used	使用した測定
+whole period	期間全体
+Tremor strength by day	日別の振戦の強さ
+Typical day: time with tremor by hour	典型的な1日：時刻別の振戦のある時間
+Sleep the night before	前夜の睡眠
+After nights shorter than {} h ({} nights)	睡眠が{}時間未満だった夜の翌日（{}晩）
+{} of time with tremor	{}の時間に振戦あり
+After longer nights ({} nights)	それより長く眠った夜の翌日（{}晩）
+Time with tremor by hours since a medication dose	薬の服用からの経過時間別の振戦のある時間
+{} after a dose	服用後 {}
+Patterns in your log	ログに見られる傾向
+In the 2 hours after "{}" ({} times)	「{}」の後の2時間（{}回）
+{} of time with tremor, against {} otherwise	{}の時間に振戦あり（それ以外では{}）
+These are coincidences in your own data, not proof of cause. They need at least three logged events and eight measurements on each side to show up.	これらはあなた自身のデータの中でたまたま重なったものであり、因果関係の証明ではありません。それぞれの側に、登録されたできごとが3件以上、測定が8回以上ある場合にのみ表示されます。
+Days with few measurements are unreliable; a day with a dot had none. Measurements taken while walking or in large movement are left out.	測定の少ない日は信頼性が低くなります。点のある日は測定がありませんでした。歩行中や大きな動きの最中の測定は除外されています。
+Pick at least two settings above and enter how many days are left.	上で設定を2つ以上選び、残りの日数を入力してください。
+There is too little time to test {} settings with {} h of settling-in each. Choose fewer settings or a shorter settling-in time.	{}個の設定を、それぞれ{}時間の慣らし期間をとって試すには時間が足りません。設定の数を減らすか、慣らし期間を短くしてください。
+With more time each setting could be tested twice, which is more reliable. 	時間がもっとあれば、各設定を2回ずつ試すことができ、より信頼性が高まります。
+You will get a reminder the evening before.	前日の夜にリマインダーが届きます。
+A plan tests each setting more than once, in a random order. Repeating is what separates a real difference from a good or bad week. Results stay locked until the whole plan is finished.	計画では、各設定をランダムな順序で複数回試します。繰り返すことで、本当の差と、たまたま調子の良かった週・悪かった週とを区別できます。計画全体が終了するまで、結果はロックされたままです。
+1. Settings to compare (pick at least two)	1. 比較する設定（2つ以上選択）
+Add a setting	設定を追加
+2. How many times each?	2. それぞれ何回試しますか？
+Once	1回
+{} times	{}回
+3. Length of each block	3. 各ブロックの長さ
+Hours	時間
+Days	日
+4. Settling-in time after each switch	4. 切り替えごとの慣らし期間
+Nothing is measured during this time, so the previous setting's effect can fade. Ask your clinician how long your settings take to settle.	この間は測定を行わず、前の設定の効果が薄れるのを待ちます。設定がなじむまでにどのくらいかかるかは、担当医にお尋ねください。
+None	なし
+Fit to an appointment (optional)	診察日に合わせる（任意）
+If you see your DBS programmer soon, enter the days until then and the plan is sized to finish in time, with the report ready to share.	近いうちにDBS調整担当者の診察がある場合は、それまでの日数を入力してください。それまでに終了するよう計画の長さが調整され、共有できるレポートが用意されます。
+Days left	残りの日数
+Fit the plan	計画を合わせる
+5. Blinding	5. 盲検化
+A helper switches the settings, and the app hides their names from me	協力者が設定を切り替え、アプリは設定の名前を私に見せない
+{} blocks, about {}	{}ブロック、約{}
+ in total.	（合計）。
+Create plan	計画を作成
+the next setting	次の設定
+Plan in progress	計画が進行中
+Block {} of {} is running	ブロック {}/{} が進行中
+{} of {} blocks done	{}/{} ブロック完了
+Ask your helper to switch your DBS to the next setting, without telling you which.	協力者に頼んで、どの設定かを知らされないまま、DBSを次の設定に切り替えてもらってください。
+Helper: show the next setting	協力者：次の設定を表示
+Next: switch your DBS to	次：DBSをこの設定に切り替えてください
+Switched: start the next block	切り替え済み：次のブロックを開始
+Results stay locked until the plan is finished.	計画が終了するまで、結果はロックされたままです。
+Stop this plan	この計画を中止
+For the helper only	協力者専用
+Switch the DBS to:\n\n{}\n\nDo not say which one it is, then close this.	DBSを次の設定に切り替えてください：\n\n{}\n\nどの設定かは伝えずに、この画面を閉じてください。
+Close	閉じる
+Stop this plan?	この計画を中止しますか？
+The blocks already finished become normal trials and their results unlock.	すでに終了したブロックは通常の測定期間になり、結果のロックが解除されます。
+Stop plan	計画を中止
+Keep going	続ける
+Trial report	測定期間レポート
+This trial could not be found.	この測定期間が見つかりませんでした。
+This trial is still running. The report unlocks when it ends.	この測定期間はまだ進行中です。終了するとレポートのロックが解除されます。
+This trial is part of a plan that is still running. Its results unlock when the whole plan is finished, so earlier blocks cannot influence later ones.	この測定期間は、まだ進行中の計画の一部です。前のブロックが後のブロックに影響を与えないよう、計画全体が終了してから結果のロックが解除されます。
+Share PDF	PDFを共有
+Export CSV	CSVを書き出す
+Only {} usable measurements were collected. Treat these numbers as a rough impression; at least {} are needed for a comparison.	有効な測定は{}回しか集まりませんでした。これらの数値は大まかな目安としてお考えください。比較には少なくとも{}回必要です。
+Enough measurements, spread well over the trial.	測定は十分にあり、測定期間全体によく分散しています。
+whole trial	測定期間全体
+Your daily ratings (0 = none, 10 = worst)	あなたの1日の評価（0 = なし、10 = 最も悪い）
+Tremor {}, side effects {}, mood {}{}	振戦 {}、副作用 {}、気分 {}{}
+Compare settings	設定を比較
+Finish trials of at least two different settings to compare them. Trials inside a running plan stay locked until the plan ends.	比較するには、2つ以上の異なる設定の測定期間を終了してください。進行中の計画に含まれる測定期間は、計画が終了するまでロックされたままです。
+Report for my DBS programmer	DBS調整担当者向けレポート
+Settings are listed from least to most time with tremor. All finished trials of the same setting are combined. Pick two to compare.	設定は、振戦のある時間が少ない順に並んでいます。同じ設定の終了した測定期間はすべてまとめてあります。比較する2つを選んでください。
+{} trial(s)  ·  {} measurements	測定期間{}回  ·  測定{}回
+Your ratings (average)	あなたの評価（平均）
+Compare as A	Aとして比較
+Compare as B	Bとして比較
+Share summary for my clinician	担当医向けサマリーを共有
+The summary is a short overview in plain language. The programmer report is the technical version: stimulation parameters, tables with confidence intervals, side effects, function tests and the method.	サマリーは、わかりやすい言葉で書かれた短い概要です。調整担当者向けレポートは技術的な版で、刺激パラメータ、信頼区間つきの表、副作用、機能テスト、方法が記載されています。
+Not enough measurements to compare {} (each setting needs at least {}).	{}を比較するには測定が足りません（各設定に少なくとも{}回必要です）。
+No clear difference in {}.	{}に明確な差はありません。
+{} had less {}: {}{} lower (likely between {} and {}{}).	{}のほうが{}で下回りました：{}{}低い（おそらく{}〜{}{}の範囲）。
+A: {}  vs  B: {}	A：{}  対  B：{}
+tremor strength	振戦の強さ
+This compares only the watch measurements. Side effects, speech, mood and how you felt matter too; check your ratings above.	これはウォッチの測定だけを比較したものです。副作用、発話、気分、体調の感じ方も大切です。上のあなたの評価も確認してください。
+That picture could not be read.	この写真を読み込めませんでした。
+Photo of the programmer screen	プログラマー画面の写真
+Quicker than typing: photograph the screen of your programmer or remote that shows this setting. The photo is added to the report for your DBS programmer.	入力より手軽です：この設定が表示されているプログラマーまたはリモコンの画面を撮影してください。写真はDBS調整担当者向けレポートに追加されます。
+Photo of the programmer screen for this setting	この設定のプログラマー画面の写真
+No camera app was found.	カメラアプリが見つかりませんでした。
+Take photo	写真を撮る
+No photo picker was found.	写真選択アプリが見つかりませんでした。
+Choose photo	写真を選択
+Remove photo	写真を削除
+Sleep	睡眠
+Tremor is often worse after a short night. If your watch's sleep tracking is shared with Health Connect (for a Pixel Watch: Fitbit app, then Health Connect in its settings), the timeline can compare tremor after shorter and longer nights. Tremolo only reads sleep times, and they stay on this phone.	睡眠の短かった夜の翌日は、振戦が強くなることがよくあります。ウォッチの睡眠記録がHealth Connectと共有されていれば（Pixel Watchの場合：Fitbitアプリの設定からHealth Connect）、タイムラインで、短い睡眠の後と長い睡眠の後の振戦を比較できます。Tremoloが読み取るのは睡眠の時刻だけで、そのデータはこのスマートフォンの中にとどまります。
+Health Connect is not available on this phone.	このスマートフォンではHealth Connectを利用できません。
+Sleep data is linked.	睡眠データは連携済みです。
+Link sleep data	睡眠データを連携
+Speech: pa-ta-ka	発話：パ・タ・カ
+Speech: held note	発話：声をのばす
+The microphone could not be used. Close other apps that are recording and try again.	マイクを使用できませんでした。録音中のほかのアプリを閉じて、もう一度お試しください。
+{} syllables a second, rhythm variation {}%	毎秒{}音節、リズムのばらつき {}%
+held {} s, loudness wavering {}% at {} Hz	{}秒間持続、声の大きさのゆらぎ {}%（{} Hz）
+That was too quiet or too short to measure. Hold the phone about a hand's width from your mouth, in a quiet room, and try again.	声が小さすぎるか短すぎて測定できませんでした。静かな部屋で、スマートフォンを口から手のひら1つ分ほど離して持ち、もう一度お試しください。
+Two short voice tasks of {} seconds each. Do them in a quiet room with the phone about a hand's width from your mouth, the same way every time.	それぞれ{}秒の短い発声課題が2つあります。静かな部屋で、スマートフォンを口から手のひら1つ分ほど離し、毎回同じやり方で行ってください。
+Only loudness over time is measured. The sound itself is never saved and never leaves the phone.	測定するのは声の大きさの時間変化だけです。音声そのものは保存されず、スマートフォンの外に出ることもありません。
+Allow the microphone	マイクを許可
+Recording… {} s left	記録中… 残り{}秒
+Keep going: pa-ta-ka-pa-ta-ka…	続けてください：パタカパタカ…
+Keep the note going: aaah…	声をのばし続けてください：あー…
+1. Pa-ta-ka	1. パ・タ・カ
+Tap the button, then say "pa-ta-ka" over and over, as fast and as clearly as you can, until it stops.	ボタンをタップし、止まるまで「パタカ」をできるだけ速くはっきりと繰り返し言ってください。
+Start pa-ta-ka	パ・タ・カを開始
+2. Held note	2. 声をのばす
+Tap the button, take a breath and say "aaah" at a steady, comfortable loudness for as long as you can.	ボタンをタップし、息を吸って、一定の楽な大きさで「あー」とできるだけ長く声を出してください。
+Start held note	声をのばすテストを開始
+Faster and more even pa-ta-ka is better. Less loudness wavering means a steadier voice.	パ・タ・カは、速く均等であるほど良好です。声の大きさのゆらぎが少ないほど、声が安定しています。
+New trial	新しい測定期間
+1. Which DBS setting are you testing?	1. どのDBS設定を試しますか？
+Add the setting you are about to test, for example "Program B".	これから試す設定を追加してください。例：「プログラムB」
+2. How long should the trial run?	2. 測定期間の長さは？
+Longer trials give more reliable results. Tremor changes from day to day, so a week shows much more than a day, and a comparison needs at least 30 measurements.	測定期間が長いほど、結果の信頼性が高まります。振戦は日によって変わるため、1週間のほうが1日よりずっと多くのことがわかります。また、比較には少なくとも30回の測定が必要です。
+3. Settling-in time	3. 慣らし期間
+If you have only just switched to this setting, let it settle before measuring starts. Choose None if you have been on it for a while already.	この設定に切り替えたばかりの場合は、測定が始まる前になじませてください。すでにしばらくこの設定を使っている場合は「なし」を選んでください。
+4. Before you start	4. 始める前に
+Make sure your DBS is already on this setting, and wear the watch as much as you can during the trial. Which wrist is the watch on?	DBSがすでにこの設定になっていることを確認し、測定期間中はできるだけ長くウォッチを着けてください。ウォッチはどちらの手首に着けていますか？
+Left wrist	左手首
+Right wrist	右手首
+Results from different wrists are kept apart, so you can test each arm in turn.	手首が異なる結果は別々に保存されるため、左右の腕を順番に試すことができます。
+Start trial	測定期間を開始
+Add setting	設定を追加
+Edit setting	設定を編集
+Name, e.g. Program B	名前、例：プログラムB
+Everything below is optional. A photo of the programmer screen is the quickest; typed details also appear in the tables of the reports.	以下はすべて任意です。プログラマー画面の写真がいちばん手軽です。入力した内容は、レポートの表にも表示されます。
+Left side of the brain	脳の左側
+Right side of the brain	脳の右側
+Notes	メモ
+left	左
+right	右
+left wrist	左手首
+right wrist	右手首
+tremor	振戦
+Tremolo trial	Tremolo 測定期間
+Tremolo is active	Tremoloが動作中です
+Tap to resume monitoring	タップしてモニタリングを再開
+Note	メモ
+Logged note: {}	メモを登録しました：{}
+Logged: {}	登録しました：{}
+Could not log. Try again.	登録できませんでした。もう一度お試しください。
+Log now	今すぐ登録
+Voice input is not available on this watch.	このウォッチでは音声入力を利用できません。
+Voice note	音声メモ
+Rest your hand in your lap. Recording runs from the buzz to the double buzz.	手をひざの上に置いて休めてください。振動から2回連続の振動までの間、記録します。
+Hold both arms straight out. Recording runs from the buzz to the double buzz.	両腕をまっすぐ前に伸ばしてください。振動から2回連続の振動までの間、記録します。
+Not monitoring. Start a trial from the phone app.	モニタリングしていません。スマートフォンのアプリから測定期間を開始してください。
+Everyday monitoring is on.	日常モニタリングがオンです。
+Trial running until {}	{}まで測定期間が進行中
+Stressed	ストレスあり
+Tired	疲れ
+Logged at {}	{}に登録しました
+Med taken	服薬済み
+Log a tremor event	振戦のできごとを登録
+Log	登録
+This watch has no gyroscope (rotation sensor), which Tremolo needs. It cannot measure tremor.	このウォッチには、Tremoloに必要なジャイロスコープ（回転センサー）がありません。振戦を測定できません。
+This watch has no accelerometer, which Tremolo needs.	このウォッチには、Tremoloに必要な加速度センサーがありません。
+This watch delivers only {} rotation readings a second; at least {} are needed to see tremor up to 12 Hz. Results will be unreliable.	このウォッチの回転の読み取りは毎秒{}回しかありません。12 Hzまでの振戦をとらえるには少なくとも{}回必要です。結果は信頼できないものになります。
+This watch delivers {} readings a second instead of {}. That is enough, but fast tremor is measured a little less precisely.	このウォッチの読み取りは毎秒{}回です（本来は{}回）。これで足りますが、速い振戦の測定精度はやや下がります。
+This watch cannot tell when it is taken off. Tremolo leaves out recordings in which the watch lay perfectly still instead, which is a rougher check.	このウォッチは、外されたことを検知できません。Tremoloは代わりに、ウォッチが完全に静止していた記録を除外します。これは、より大まかな確認方法です。
+{} blocks, about {} in total.	合計{}ブロック、約{}です。
+Tap a bar to read it.	棒をタップすると値を読めます。
+Data quality: Good	データ品質：良好
+Data quality: Fair	データ品質：まずまず
+Data quality: Thin	データ品質：不十分
+yes	はい
+no	いいえ
+Language	言語
+Choose the language of the app	アプリの言語を選択
+The app follows your phone's language where a translation exists. Translations are new and have not been checked by a native-speaking clinician.	翻訳がある場合、アプリはスマートフォンの言語に従います。翻訳は新しく、その言語を母語とする医療従事者による確認はまだ受けていません。
+average	平均
+Tremolo · log now	Tremolo · 今すぐ登録
+0 = none, 10 = worst	0 = なし、10 = 最も悪い
+0 = very good, 10 = very bad	0 = とても良い、10 = とても悪い
+Mood: {}	気分：{}
+Side effects: {}	副作用：{}
+Tremor: {}	振戦：{}
+{}  ·  {} readings a second	{}  ·  毎秒{}回の読み取り
+Left: {}  ·  Right: {}	左：{}  ·  右：{}
+Left: {}	左：{}
+Right: {}	右：{}
+1 measurement	測定1回
+{} measurements	測定{}回
+{} hours	{}時間
+twice	2回
+once	1回
+Fitted: each setting {}, {} per block, finishing the day before.	調整済み：各設定を{}、1ブロックあたり{}、診察の前日に終了します。
+With more time each setting could be tested twice, which is more reliable.	時間がもっとあれば、各設定を2回ずつ試すことができ、より信頼性が高まります。
+The line marks the {}: {}.	線は{}を示します：{}。
+1 trial	測定期間1回
+{} trials	測定期間{}回
+nothing was measured.	測定がありませんでした。
+Checks by the watch	ウォッチによる測定
+On track	予定どおり
+{} of planned	予定の{}
+Watch battery	ウォッチのバッテリー
+After a few hours of measuring, this shows how fast the watch battery runs down.	数時間測定すると、ウォッチのバッテリーがどのくらいの速さで減るかがここに表示されます。
+About {}% an hour, so a full charge lasts about {} hours.	1時間あたり約{}%減るため、フル充電で約{}時間もちます。
+{}% an hour	1時間あたり{}%
+A check every {} min	{}分ごとに1回測定
+Measured over {} hours off the charger in the last two weeks. This is the whole watch, not only Tremolo; comparing the paces shows what more checks cost.	過去2週間のうち、充電器から外していた{}時間で測定した値です。Tremoloだけでなくウォッチ全体の消費です。頻度ごとに比べると、測定を増やした場合の消費がわかります。
+Trial progress	測定期間の進み具合
+See what has been collected	集まったデータを見る
+This shows how much has been collected, not what it found. Tremor results stay hidden until the trial ends, so they cannot influence you.	ここでは、どれだけ集まったかを表示します。何がわかったかは表示しません。振戦の結果は、あなたに影響を与えないよう、測定期間が終了するまで表示されません。
+Time	時間
+Day	日
+{} of {}	{}/{}
+Started	開始
+Ended	終了
+Collected by the watch	ウォッチが集めたデータ
+Checks made	実施した測定
+{} of about {} planned	{}回（予定は約{}回）
+{} more usable measurements are needed before this setting can be compared with another.	この設定をほかの設定と比較できるようになるまで、有効な測定があと{}回必要です。
+Enough to compare this setting with another. More days still make the result firmer.	この設定をほかの設定と比較するのに十分です。日数が増えると、結果はさらに確かなものになります。
+Checks per day	1日あたりの測定数
+checks	測定
+plan for a full day	丸1日分の予定
+Logged by you	あなたが登録したもの
+Daily ratings	1日の評価
+{} of {} days	{}/{} 日
+Guided tests on the watch	ウォッチでのガイド付きテスト
+Day by day	日ごと
+{} checks	測定{}回
+{} usable	有効{}回
+rated	評価済み
+not rated	未評価
+{} events	できごと{}件
+{} tests	テスト{}回
+Events	できごと
+Check your watch	ウォッチを確認してください
+Is this a fair comparison?	これは公平な比較ですか？
+Yes, as far as the app can tell: both settings were measured at similar times of day, with similar activity, over enough days.	アプリでわかる範囲では、はい：両方の設定は、似た時間帯に、似た活動の状態で、十分な日数にわたって測定されています。
+Caution: {}	注意：{}
+The time of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	時間帯が異なります：{2}の測定の{1}%が{3}に行われたのに対し、{5}では{4}%でした。
+at night	夜間
+in the morning	午前
+in the afternoon	午後
+in the evening	夕方から夜
+The activity differs: with {} the arm was at rest in {}% of the measurements, against {}% with {}.	活動の状態が異なります：{1}では測定の{2}%で腕が安静でしたが、{4}では{3}%でした。
+{} was measured on only 1 day, so an unusual day can explain a difference.	{}は1日しか測定されていないため、ふだんと違う1日が差の原因になっている可能性があります。
+{} was measured on only {} days, so an unusual day can explain a difference.	{}は{}日しか測定されていないため、ふだんと違う1日が差の原因になっている可能性があります。
+The circumstances overlap too little to correct for this, so treat the comparison with caution.	状況の重なりが少なすぎて補正できないため、この比較は慎重に扱ってください。
+Compared only within the same time of day and activity, there is still no difference in time with tremor.	同じ時間帯・同じ活動の状態の中だけで比較しても、振戦のある時間に差はありません。
+Compared only within the same time of day and activity, the difference in time with tremor turns around. The circumstances may explain the result.	同じ時間帯・同じ活動の状態の中だけで比較すると、振戦のある時間の差が逆転します。状況の違いがこの結果の原因になっている可能性があります。
+Compared only within the same time of day and activity, the difference in time with tremor shrinks from {} to {} percentage points. The circumstances may explain much of it.	同じ時間帯・同じ活動の状態の中だけで比較すると、振戦のある時間の差は{}から{}パーセントポイントに縮まります。差の大部分は、状況の違いで説明できる可能性があります。
+Compared only within the same time of day and activity, the difference in time with tremor stays about the same ({} percentage points), so the circumstances probably do not explain it.	同じ時間帯・同じ活動の状態の中だけで比較しても、振戦のある時間の差はほぼ変わりません（{}パーセントポイント）。そのため、状況の違いが原因である可能性は低いと考えられます。
+The watch may skip half the checks until Tremolo is allowed to set alarms.	Tremoloにアラームの設定が許可されるまで、ウォッチは測定の半分をスキップすることがあります。
+Allow alarms	アラームを許可
+Open Settings, Apps, Special app access, Alarms and reminders, and allow Tremolo.	「設定」→「アプリ」→「特別なアプリアクセス」→「アラームとリマインダー」を開き、Tremoloを許可してください。
+For a suggestion, make at least {} labelled recordings with tremor and {} without.	提案を受けるには、振戦ありのラベル付き記録を少なくとも{}件、振戦なしを{}件行ってください。
+This level fits your labelled recordings best: it agrees with {} of {}.	このレベルがラベル付き記録に最もよく合っています：{2}件中{1}件と一致します。
+Suggestion: "{}" agrees with {} of your {} labelled recordings, the current level with {}.	提案：「{1}」はラベル付き記録{3}件中{2}件と一致し、現在のレベルは{4}件と一致します。
+Use the suggestion	提案を使う
+Your watch does not let Tremolo set alarms, so it will miss many of the planned checks. Open Tremolo on the watch and tap "Allow alarms".	ウォッチがTremoloにアラームの設定を許可していないため、予定された測定の多くが行われません。ウォッチでTremoloを開き、「アラームを許可」をタップしてください。
+Example data	サンプルデータ
+Everything you see now is made up, to show what Tremolo looks like after a few trials. Your own data is safe and untouched, and your watch keeps measuring.	今表示されているものはすべて架空のデータで、測定期間を数回行った後のTremoloの様子をお見せするためのものです。あなた自身のデータは安全で、変更されていません。ウォッチも測定を続けています。
+Back to my own data	自分のデータに戻る
+Curious what the results look like? Open an example with made-up trials. Your own data stays as it is, and you can go back at any time.	結果がどのように表示されるか見てみませんか？架空の測定期間が入ったサンプルを開けます。あなた自身のデータはそのまま残り、いつでも戻れます。
+Preparing the example…	サンプルを準備しています…
+Show an example	サンプルを表示
+Example	サンプル
+You are looking at example data. Go to the home screen to return to your own.	サンプルデータを表示しています。自分のデータに戻るには、ホーム画面に移動してください。
+Delete this trial	この測定期間を削除
+Delete this trial?	この測定期間を削除しますか？
+The trial and all its measurements are removed for good, and it no longer counts in comparisons. Your daily ratings and events are kept.	測定期間とそのすべての測定が完全に削除され、比較にも含まれなくなります。1日の評価とできごとは残ります。
+Keep	残す
+Working at home	在宅勤務
+Working away from home	外での仕事
+Day off	休みの日
+on days working at home	在宅勤務の日
+on days working away from home	外で仕事をした日
+on days off	休みの日
+The kind of day differs: {}% of the measurements of {} were taken {}, against {}% for {}.	日の種類が異なります：{2}の測定の{1}%が{3}に行われたのに対し、{5}では{4}%でした。
+By kind of day	日の種類別
+What kind of day is today?	今日はどんな日ですか？
+And yesterday?	昨日は？
+Tremor often differs between kinds of days. The report shows them apart, and warns when two settings were measured on different kinds of days.	振戦は、日の種類によって異なることがよくあります。レポートではこれらを分けて表示し、2つの設定が異なる種類の日に測定された場合は注意を表示します。
+Single trials	個別の測定期間
+Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	終了した測定期間を1つずつ、新しい順に表示しています。比較する2つを選んでください。たとえば、同じ設定で日の種類が異なる2つの測定期間を比較できます。
+This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	この測定期間は昼も夜も測定しますが、睡眠データが連携されていません。Tremoloは、腕がどれだけ静止していたかから眠っていた時間を推定し、その間の測定を除外します。睡眠データを連携するか、起きている時間帯を設定するほうが、より信頼できます（どちらも「設定」で行えます）。
+Set the kind of day for earlier days	過去の日の種類を設定
+Kind of day	日の種類
+Set what kind of day each day was. Reports and comparisons use it right away.	それぞれの日がどんな日だったかを設定してください。レポートと比較にすぐ反映されます。
+A trial is running.	測定期間が進行中です。
+Keep measuring when no trial is running	測定期間のないときも測定を続ける
+Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	オンにすると、測定期間と測定期間の間もウォッチが予告なしの測定を続け、通知に「日常モニタリングがオンです」と表示されます。これらの測定は「タイムライン」にのみ表示され、振戦が数週間かけてどう変化するかを示します。測定期間の結果には含まれません。設定を試し終えた後に役立ちますが、測定期間を続けて行っている間はあまり意味がありません。ウォッチのバッテリーを使います。
+Everyday monitoring is on, so the watch keeps measuring for your timeline. These measurements do not count towards any trial. You can switch this off in Settings.	日常モニタリングがオンのため、ウォッチはタイムライン用の測定を続けています。これらの測定は、どの測定期間の結果にも含まれません。「設定」でオフにできます。
+Your own symptoms	あなた自身の症状
+The watch measures tremor only. Add other things you want to follow, such as a neck pull or restless legs. The daily rating then asks for a score for each, and reports and comparisons show them next to the tremor.	ウォッチが測定するのは振戦だけです。首が引っぱられる、脚がむずむずするなど、ほかに経過を見たいものを追加してください。追加すると、1日の評価でそれぞれの点数を入力できるようになり、レポートと比較で振戦と並べて表示されます。
+Symptom	症状
+Add	追加
+Removing a symptom keeps the scores already given; they stay in the reports.	症状を削除しても、すでに入力した点数は残り、レポートにも表示されたままになります。
+A remote control usually names the sides after the body. The left side of the brain steers the right side of the body, and the other way round.	リモコンは通常、体の側で左右を表示します。脳の左側は体の右側を、脳の右側は体の左側をコントロールしています。
+Left side of the brain (right side of the body)	脳の左側（体の右側）
+Right side of the brain (left side of the body)	脳の右側（体の左側）
+Save as a new setting	新しい設定として保存
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results.	同じプログラムを別の振幅で試す場合は、上の振幅を変更し、新しい設定として保存してください。元の設定はそのまま残り、それぞれに別々の結果が記録されます。
+Tap what fits, or describe it yourself below.	当てはまるものをタップするか、下に自分の言葉で書いてください。
+Tightness or pulling in face, hand or arm	顔、手、腕のつっぱりや引っぱられる感じ
+Slurred speech	ろれつが回りにくい
+Flashes of light	光がちらつく
+Slow or clumsy hand	手の動きが遅い、または不器用
+Tingling	しびれ（ピリピリ感）
+Balance or walking worse	バランスや歩行の悪化
+Export all finished trials	終了した測定期間をすべて書き出す
+One file with the measurements, ratings and events of every finished trial, and the setting each was measured on. For your own analysis or to hand to someone who helps you; it cannot be restored into the app.	終了したすべての測定期間の測定、評価、できごとと、それぞれが測定された設定を1つのファイルにまとめます。ご自身での分析用、または手伝ってくれる人に渡すためのものです。アプリに復元することはできません。
+Exported trials: {}	書き出した測定期間：{}
+The export could not be saved.	書き出したファイルを保存できませんでした。
+body	体
+Body left (right brain)	体の左（脳の右）
+Body right (left brain)	体の右（脳の左）
+Left brain (right body)	脳の左（体の右）
+Right brain (left body)	脳の右（体の左）
+Type the values as your remote shows them: by side of the body.	リモコンに表示されているとおりに、体の側ごとに値を入力してください。
+Left side of your body	体の左側
+Right side of your body	体の右側
+Shown as L on most remotes. Your DBS programmer calls this the right side of the brain.	多くのリモコンではLと表示されます。DBS調整担当者は、これを脳の右側と呼びます。
+Shown as R on most remotes. Your DBS programmer calls this the left side of the brain.	多くのリモコンではRと表示されます。DBS調整担当者は、これを脳の左側と呼びます。
+Your DBS settings	あなたのDBS設定
+The programs and amplitudes you want to compare. Add new ones here whenever you get them, also while a trial is running.	比較したいプログラムと振幅です。新しいものを受け取ったら、測定期間の進行中でも、いつでもここに追加してください。
+No settings yet.	設定はまだありません。
+Tap the photo to enlarge it and zoom in.	写真をタップすると、拡大してズームできます。
+Enlarge the photo	写真を拡大
+Pinch to zoom, or tap twice.	ピンチでズーム、またはダブルタップ。
+Read the values from the photo	写真から値を読み取る
+Reading the photo…	写真を読み取っています…
+The values could not be read from this photo.	この写真から値を読み取れませんでした。
+Found on the photo	写真から見つかった値
+Left side of your body (right side of the brain)	体の左側（脳の右側）
+Right side of your body (left side of the brain)	体の右側（脳の左側）
+Check every value against the photo. The photo shows the setting as it was programmed; if you changed the amplitude with your remote since, type the current one.	すべての値を写真と照らし合わせて確認してください。写真は、調整されたときの設定を示しています。その後リモコンで振幅を変更した場合は、現在の値を入力してください。
+Fill in	入力する
+Nothing found.	何も見つかりませんでした。
+{} and {} each cover only about one day, so an unusual day can explain a difference.	{}と{}はどちらも約1日分しかないため、ふだんと違う1日が差の原因になっている可能性があります。
+{} covers only about one day, so an unusual day can explain a difference.	{}は約1日分しかないため、ふだんと違う1日が差の原因になっている可能性があります。
+Walking pace (1 check)	歩行ペース（測定1回）
+tremor {}, side effects {}, mood {} (1 day)	振戦 {}、副作用 {}、気分 {}（1日）
+Testing the same program at another amplitude? Change the amplitude above and save it as a new setting. The original stays as it was, and each gets its own results. Finished trials always keep the values they were measured on.	同じプログラムを別の振幅で試す場合は、上の振幅を変更し、新しい設定として保存してください。元の設定はそのまま残り、それぞれに別々の結果が記録されます。終了した測定期間には、測定時の値が常に保持されます。
+{} has too few usable measurements ({}) to say whether the comparison is fair.	{}は有効な測定が少なすぎる（{}回）ため、比較が公平かどうか判断できません。
+Compared only within the same time of day and activity, a difference in time with tremor of {} percentage points appears. The circumstances may have hidden it.	同じ時間帯・同じ活動の状態の中だけで比較すると、振戦のある時間に{}パーセントポイントの差が現れます。状況の違いによって差が隠れていた可能性があります。
+Compared only within the same time of day and activity, the difference in time with tremor grows from {} to {} percentage points. The circumstances may have hidden part of it.	同じ時間帯・同じ活動の状態の中だけで比較すると、振戦のある時間の差は{}から{}パーセントポイントに広がります。状況の違いによって差の一部が隠れていた可能性があります。
+Uncertainty: 95% confidence intervals by a two-stage bootstrap: whole days are resampled first, then recordings within each day, so that differences between days widen the interval. With only one or two days measured, the spread between days is poorly known and true uncertainty is larger.	不確かさ：2段階ブートストラップ法による95%信頼区間。まず日単位で再標本化し、次に各日の中の記録を再標本化するため、日ごとの違いが区間の幅に反映されます。測定日が1日か2日しかない場合、日ごとのばらつきがよくわからないため、実際の不確かさはこれより大きくなります。
+Sampling: 20-second recordings at random intervals of roughly {} to {} minutes during the patient's waking hours. The patient cannot tell when a recording is made and sees no results until a trial (or a whole multi-setting plan) has ended.	サンプリング：患者の起きている時間帯に、およそ{}〜{}分のランダムな間隔で20秒間の記録を行います。患者には記録のタイミングがわからず、測定期間（または複数設定の計画全体）が終了するまで結果は表示されません。
+Patient's photo of the programmer screen, as the setting was programmed. If the amplitude differs from the table above, the patient changed it with the remote; the table shows what was in use during the trials.	患者が撮影した、設定が調整されたときのプログラマー画面の写真。振幅が上の表と異なる場合は、患者がリモコンで変更したものです。表には、測定期間中に使われていた値が示されています。
+Trial started	測定期間の開始
+Length	長さ
+Usable measurements	有効な測定
+Typical strength °/s	典型的な強さ °/s
+Days are calendar days; the first and last day of a trial are usually partial. The kind of day is what the patient reported.	日は暦日です。測定期間の最初と最後の日は、通常1日に満たない長さです。日の種類は、患者が申告したものです。
+Being measured now. If you changed your stimulation, use I changed my DBS setting on the home screen.	現在測定中です。刺激を変更した場合は、ホーム画面の「DBS設定を変更しました」を使ってください。
+This setting cannot be deleted now: it is being measured or is part of a running plan.	この設定は現在削除できません：測定中であるか、進行中の計画に含まれています。
+Delete this setting	この設定を削除
+Delete this setting?	この設定を削除しますか？
+It is removed from your list of settings.	設定の一覧から削除されます。
+It is removed from your list of settings. Its trial stays in your results, with the values it was measured on.	設定の一覧から削除されます。この設定の測定期間は、測定時の値とともに結果に残ります。
+It is removed from your list of settings. Its {} trials stay in your results, with the values they were measured on.	設定の一覧から削除されます。この設定の測定期間{}回分は、測定時の値とともに結果に残ります。
+Changed DBS setting	DBS設定を変更
+There is no running trial to record a switch for.	切り替えを登録できる進行中の測定期間がありません。
+the setting you were on	これまでの設定
+Use this when you changed your stimulation while this trial runs. The trial is split at the moment of the switch, so what was measured before it stays with the setting you were on.	この測定期間の進行中に刺激を変更したときに使ってください。測定期間は切り替えの時点で分割され、それより前の測定はこれまでの設定のものとして残ります。
+Trial running on	測定期間が進行中の設定
+1. Which setting are you on now?	1. 現在の設定はどれですか？
+Same program at other values, such as a new amplitude? Open the setting you were on, change the values and choose Save as a new setting. It then appears in this list.	同じプログラムで値だけが違う場合（たとえば新しい振幅）は、これまでの設定を開き、値を変更して「新しい設定として保存」を選んでください。保存すると、この一覧に表示されます。
+Open the setting I was on	これまでの設定を開く
+2. When did you switch?	2. いつ切り替えましたか？
+Time of the switch	切り替えの時刻
+That is before this trial started measuring ({}). Choose a later time.	それは、この測定期間の測定が始まる前です（{}）。それより後の時刻を選んでください。
+Time after the switch that is left out, to let the new setting settle. Choose None for a small change.	新しい設定をなじませるために、切り替え後に測定から除外する時間です。小さな変更の場合は「なし」を選んでください。
+With this settling-in time nothing is left to measure before the trial ends.	この慣らし期間では、測定期間が終了するまでに測定できる時間が残りません。
+Measurements up to {} stay with {}. From then on they count for {}.	{}までの測定は{}のものとして残ります。それ以降は{}の測定として数えます。
+Measurements up to {} stay with {}. After settling in, from {}, they count for {}.	{}までの測定は{}のものとして残ります。慣らし期間のあと、{}からは{}の測定として数えます。
+Trial ends	測定期間の終了
+Record the switch	切り替えを登録
+I changed my DBS setting	DBS設定を変更しました
+Hand resting in lap	手をひざの上で休める
+Sit down. Rest the hand with the watch in your lap, relaxed, and look away from it.	座ってください。ウォッチを着けた手を力を抜いてひざの上に置き、手から目をそらしてください。
+Arm hanging	腕を垂らす
+Stand up. Let the arm with the watch hang relaxed by your side.	立ってください。ウォッチを着けた腕の力を抜いて、体の横に垂らしてください。
+Arms held out	両腕を前に伸ばす
+Hold both arms straight out in front of you, palms down.	手のひらを下にして、両腕をまっすぐ前に伸ばしたままにしてください。
+Elbows bent, hands at chest	ひじを曲げ、手を胸の前に
+Lift your elbows sideways and hold your hands in front of your chest, fingertips almost touching.	ひじを横に上げ、指先がほとんど触れ合うようにして、両手を胸の前で保ってください。
+Position that brings it out most	いちばん強く出る姿勢
+Hold the arm in the position in which your tremor or pulling is usually worst.	振戦や引っぱりがふだんいちばん強く出る姿勢で、腕を保ってください。
+Finger to nose	指を鼻へ
+Touch your nose, then stretch the arm out fully. Repeat slowly for the whole recording.	鼻に触れてから、腕をいっぱいに伸ばしてください。記録の間ずっと、ゆっくり繰り返してください。
+Pouring	注ぐ
+Pour water from one cup into another and back, with the hand wearing the watch.	ウォッチを着けた手で、コップからコップへ水を注ぎ、また戻してください。
+Drinking	飲む
+Lift a cup of water to your mouth and put it down again. Repeat.	水の入ったコップを口元まで持ち上げ、また置いてください。繰り返してください。
+Spoon	スプーン
+Bring a spoon from a bowl to your mouth and back. Repeat.	スプーンを器から口元へ運び、また戻してください。繰り返してください。
+Writing	書く
+Write a sentence or draw a large spiral with the hand wearing the watch.	ウォッチを着けた手で、文を書くか、大きならせんを描いてください。
+Typing	タイピング
+Type on a keyboard as you normally do.	ふだんどおりにキーボードで入力してください。
+Holding the phone	スマートフォンを持つ
+Hold this phone in the hand wearing the watch, as if you were reading it.	ウォッチを着けた手で、画面を読んでいるときのようにこのスマートフォンを持ってください。
+Brush your teeth, or make that movement, with the hand wearing the watch.	ウォッチを着けた手で、歯をみがくか、その動きをしてください。
+Stirring	かき混ぜる
+Stir in a cup or a pan with the hand wearing the watch.	ウォッチを着けた手で、コップや鍋の中をかき混ぜてください。
+Walk around at your normal pace with your arms loose.	腕の力を抜いて、ふだんのペースで歩き回ってください。
+Waving or shaking hands	手を振る、または握手
+Wave, or shake hands with someone, for the whole recording.	記録の間ずっと、手を振るか、誰かと握手をしてください。
+Guided session	ガイド付きセッション
+About fifteen minutes of short tasks, each recorded by the watch and scored by you. These scored recordings are what the analysis is checked against.	約15分間の短い課題です。それぞれをウォッチが記録し、あなたが評価します。評価されたこれらの記録が、解析を確認するための基準になります。
+Start a guided session	ガイド付きセッションを開始
+You do {} short tasks. The watch records each for 20 seconds, and afterwards you say how strong the tremor was. It takes about fifteen minutes.	{}個の短い課題を行います。ウォッチが各課題を20秒間記録し、その後、振戦がどのくらい強かったかを入力していただきます。約15分かかります。
+Have ready: two cups with some water, a spoon and a bowl, pen and paper, a keyboard and a toothbrush. Skip any task you cannot do.	ご用意ください：水を少し入れたコップ2つ、スプーンと器、ペンと紙、キーボード、歯ブラシ。できない課題はスキップしてください。
+Some tasks are everyday movements without tremor. Score those honestly too: they show whether the analysis keeps quiet when it should.	振戦のない日常の動きの課題も含まれています。それらも正直に評価してください。解析が反応すべきでないときに反応しないかどうかがわかります。
+Scored recordings so far	これまでに評価した記録
+Continue with task {}	課題{}から続ける
+Start from the first task	最初の課題から始める
+Begin	開始
+Task {} of {}	課題 {}/{}
+After you tap Record you have {} seconds to get into position. One beep: recording starts. Two beeps: it is done.	「記録」をタップしてから、姿勢をとるまでに{}秒あります。ビープ音1回：記録開始。ビープ音2回：終了です。
+Record	記録
+Skip this task	この課題をスキップ
+Get into position: {}	姿勢をとってください：{}
+Recording: {}	記録中：{}
+How strong was the tremor in that hand?	その手の振戦はどのくらい強かったですか？
+Slight: barely visible. Mild: clearly visible. Moderate: it got in the way. Severe: the task was hardly possible.	ごく軽度：ほとんど見えない。軽度：はっきり見える。中等度：動作のじゃまになった。重度：課題がほとんどできなかった。
+0 None	0 なし
+1 Slight	1 ごく軽度
+2 Mild	2 軽度
+3 Moderate	3 中等度
+4 Severe	4 重度
+Was it jerky or irregular?	ぎくしゃくした動き、または不規則な動きでしたか？
+Save and go on	保存して次へ
+It went wrong, record again	うまくいかなかったので、もう一度記録
+Session finished	セッション終了
+You scored {} recordings this time. Thank you: every session makes the check of the analysis firmer.	今回は{}件の記録を評価しました。ありがとうございます。セッションを重ねるごとに、解析の確認がより確かなものになります。
+Sessions on different days, and on different DBS settings, are worth more than one long one.	長いセッションを1回行うよりも、別々の日に、また別々のDBS設定で行うほうが役に立ちます。
+Yes	はい
+No	いいえ
+Time with tremor, by part of the day	時間帯別の振戦のある時間
+Morning (8–12)	午前（8–12）
+Afternoon (12–17)	午後（12–17）
+Early evening (17–20)	夕方（17–20）
+Late evening (20–24)	夜（20–24）
+too few measurements	測定が少なすぎます
+No part of the day shows a clear difference.	明確な差のある時間帯はありません。
+{}: {} had clearly less tremor.	{}：{}のほうが明らかに振戦が少ない結果でした。
+* Fewer than {} days on one of the two: too few days to judge.	* どちらか一方が{}日未満：日数が少なすぎて判定できません。
+Which hand do you write with?	どちらの手で字を書きますか？
+The hand you use most moves more during the day, which makes tremor harder to measure. The report mentions it.	よく使うほうの手は日中の動きが多く、振戦の測定が難しくなります。このことはレポートに記載されます。
+ (dominant hand)	（利き手）
+ (non-dominant hand)	（利き手ではない手）
+Part of the day	時間帯
+Verdict	判定
+too few days to judge	日数が少なすぎて判定できません
+clearly less tremor with {}	{}のほうが明らかに振戦が少ない
+no clear difference	明確な差なし
+Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	振戦のある時間の割合（%）。かっこ内は測定回数です。時間帯ごとの判定は、両方の設定でそれぞれ{}日以上ある場合にのみ表示されます。
