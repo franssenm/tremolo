@@ -8,6 +8,10 @@ It is an Android phone app with a companion Wear OS app. The watch takes short r
 wrist movement at random moments the wearer cannot predict. The phone analyses them and shows,
 once a trial is over, how much tremor there was with each setting.
 
+**Want to use it?** [Download Tremolo](https://github.com/franssenm/tremolo/releases) and follow
+the [step-by-step install guide](docs/INSTALL.md). No computer and no programming needed. It is
+free, and available in eleven languages.
+
 > **Tremolo is not a medical device.** The method has not been clinically validated. Change
 > stimulation only as your clinician allows, and discuss any results with them.
 
