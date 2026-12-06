@@ -49,6 +49,14 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.getByName(if (keystoreFile.exists()) "upload" else "debug")
         }
+        // The shrunk release code under a second name, so it can be tried on a real phone and
+        // watch next to the installed apps without touching them or their data.
+        create("releaseTest") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".rt"
+            versionNameSuffix = "-test"
+            matchingFallbacks += "release"
+        }
     }
 
     buildFeatures {

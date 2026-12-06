@@ -532,7 +532,7 @@ object ReportExporter {
     }
 
     private fun share(context: Context, files: List<File>, mimeType: String) {
-        val uris = ArrayList(files.map { FileProvider.getUriForFile(context, "app.tremolo.files", it) })
+        val uris = ArrayList(files.map { FileProvider.getUriForFile(context, context.packageName + ".files", it) })
         val intent = if (uris.size == 1) {
             Intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_STREAM, uris[0])
         } else {

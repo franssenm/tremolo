@@ -244,7 +244,7 @@ fun SettingPhotoSection(photo: String, onChange: (String) -> Unit, onValues: (Pr
     var problem by remember { mutableStateOf<String?>(null) }
     val captureUri = remember {
         val file = File(File(context.cacheDir, "exports").apply { mkdirs() }, "capture.jpg")
-        FileProvider.getUriForFile(context, "app.tremolo.files", file)
+        FileProvider.getUriForFile(context, context.packageName + ".files", file)
     }
     fun keep(uri: Uri) {
         scope.launch {
