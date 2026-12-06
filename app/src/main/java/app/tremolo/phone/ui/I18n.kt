@@ -69,7 +69,7 @@ fun Text(
 @Composable
 fun LanguageSection() {
     val context = LocalContext.current
-    SectionTitle("Language")
+    SectionTitle(withEnglish("Language"))
     Text(
         "The app follows your phone's language where a translation exists. Translations are " +
             "new and have not been checked by a native-speaking clinician.",
@@ -85,6 +85,15 @@ fun LanguageSection() {
                 }
             },
             modifier = Modifier.fillMaxWidth(),
-        ) { Text("Choose the language of the app") }
+        ) { Text(withEnglish("Choose the language of the app", "Language")) }
     }
+}
+
+/**
+ * [text] in the app's language, followed by [english] when that differs. Someone who ended
+ * up in a language they cannot read can then still find the way back to the language choice.
+ */
+private fun withEnglish(text: String, english: String = text): String {
+    val translated = tr(text)
+    return if (translated == text) text else "$translated · $english"
 }
