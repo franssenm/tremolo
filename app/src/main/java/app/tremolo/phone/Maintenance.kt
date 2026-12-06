@@ -1,5 +1,6 @@
 package app.tremolo.phone
 
+import app.tremolo.phone.report.Fmt
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -41,7 +42,7 @@ object Calibration {
                 (frequencies.max() + MARGIN_HZ).coerceAtMost(uncalibrated.tremorHiHz)
             app.prefs.personalRangeHz = range
             messages += "Your tremor range is set to %.1f–%.1f Hz, from %d recordings.".format(
-                range.start, range.endInclusive, frequencies.size,
+                Fmt.numberLocale, range.start, range.endInclusive, frequencies.size,
             )
         } else {
             messages += "Tremor range not set: it needs at least $MIN_TREMOR_RECORDINGS recordings " +

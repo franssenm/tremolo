@@ -546,8 +546,15 @@ object Fmt {
     fun clock(minute: Int): String =
         String.format(Locale.ROOT, "%02d:%02d", (minute / 60) % 24, minute % 60)
 
+    /**
+     * The user's own decimal mark, always with the digits 0-9: other texts in the app use those
+     * digits too, and two kinds of digits on one screen read badly.
+     */
+    val numberLocale: Locale
+        get() = Locale.Builder().setLocale(Locale.getDefault()).setUnicodeLocaleKeyword("nu", "latn").build()
+
     fun num(value: Double, decimals: Int = 1): String =
-        String.format(Locale.getDefault(), "%.${decimals}f", value)
+        String.format(numberLocale, "%.${decimals}f", value)
 
     fun pct(value: Double): String = "${num(value, 0)}%"
 

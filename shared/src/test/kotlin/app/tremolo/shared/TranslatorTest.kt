@@ -102,4 +102,29 @@ class TranslatorTest {
             assertTrue("$language translates Save", translator!!.translate("Save") != "Save")
         }
     }
+
+    @Test
+    fun aNumberWithItsUnitInsideASentenceGetsTheUnitTranslated() {
+        val units = Translator(mapOf("{}{} lower" to "{}{} lager", " percentage points" to " procentpunten"))
+        assertEquals("4,2 procentpunten lager", units.translate("4,2 percentage points lower"))
+        assertEquals("0.3 °/s lager", units.translate("0.3 °/s lower"))
+    }
+
+    @Test
+    fun numbersAndUnitsKeepTheirOrderInRightToLeftText() {
+        fun shown(text: String) = Translator.isolateLeftToRight(text).replace('\u2066', '<').replace('\u2069', '>')
+        assertEquals("الصباح <(8–12)>", shown("الصباح (8–12)"))
+        assertEquals("<4 d 18 h>", shown("4 d 18 h"))
+        assertEquals("<1.1 °/s (1.1–1.2)>", shown("1.1 °/s (1.1–1.2)"))
+        assertEquals("تردد الرعاش: <5.2 Hz>.", shown("تردد الرعاش: 5.2 Hz."))
+        assertEquals("(القياسات: <87>)", shown("(القياسات: 87)"))
+        assertEquals("<Program C> · الجسم <R 2.9 mA>", shown("Program C · الجسم R 2.9 mA"))
+        assertEquals("نعم، بقدر ما", shown("نعم، بقدر ما"))
+        // The Arabic comma belongs to the sentence, so a date and a time stay two stretches.
+        assertEquals("<2026/12/11>، <10:15> ص", shown("2026/12/11، 10:15 ص"))
+        // An Arabic date has direction marks between its numbers; each number stays on its own.
+        assertEquals("<11>‏/<12>‏/<2026>، <10:15> ص", shown("11‏/12‏/2026، 10:15 ص"))
+        // Text that was treated once is left alone.
+        assertEquals(Translator.isolateLeftToRight("4 d 18 h"), Translator.isolateLeftToRight(Translator.isolateLeftToRight("4 d 18 h")))
+    }
 }

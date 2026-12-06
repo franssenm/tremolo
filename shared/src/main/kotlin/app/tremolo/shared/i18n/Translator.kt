@@ -15,7 +15,7 @@ import java.util.Locale
  *
  * Anything without a translation is shown in English, so a missing entry is never a crash.
  */
-class Translator(entries: Map<String, String>) {
+class Translator(entries: Map<String, String>, private val rightToLeft: Boolean = false) {
     private class Template(val regex: Regex, val translation: String, val literalLetters: Int)
 
     private val exact = HashMap<String, String>()
@@ -51,7 +51,7 @@ class Translator(entries: Map<String, String>) {
     fun translate(text: String): String {
         if (text.isBlank()) return text
         cache[text]?.let { return it }
-        val result = translateUncached(text)
+        val result = translateUncached(text).let { if (rightToLeft) isolateLeftToRight(it) else it }
         cache[text] = result
         return result
     }
@@ -81,14 +81,21 @@ class Translator(entries: Map<String, String>) {
         for (template in templates) {
             val match = template.regex.matchEntire(core) ?: continue
             // A filled-in value can be a known text or template itself ("7 days", "Tremor bad").
-            val values = match.groupValues.drop(1).map { value ->
-                val inner = value.trim()
-                if (inner.isEmpty() || inner.length >= core.length) value
-                else lookup(inner)?.let { value.replace(inner, it) } ?: value
-            }
+            val values = match.groupValues.drop(1).map { value -> translateValue(value, core.length) }
             return fill(template.translation, values)
         }
         return null
+    }
+
+    private fun translateValue(value: String, coreLength: Int): String {
+        val inner = value.trim()
+        if (inner.isEmpty() || inner.length >= coreLength) return value
+        lookup(inner)?.let { return value.replace(inner, it) }
+        // A number with its unit behind it, such as "4.2 percentage points".
+        val number = NUMBER_PREFIX.find(inner) ?: return value
+        val unit = inner.substring(number.range.last + 1).trim()
+        if (unit.isEmpty()) return value
+        return lookup(unit)?.let { value.replace(unit, it) } ?: value
     }
 
     private fun fill(translation: String, values: List<String>): String {
@@ -103,6 +110,60 @@ class Translator(entries: Map<String, String>) {
         private const val PLACEHOLDER = "{}"
         private const val MIN_LITERAL_LETTERS = 4
         private val FILL = Regex("""\{(\d*)\}""")
+        private val NUMBER_PREFIX = Regex("""^[\d.,]+""")
+
+        private const val LEFT_TO_RIGHT_ISOLATE = '\u2066'
+        private const val POP_ISOLATE = '\u2069'
+        // The Arabic comma, semicolon and question mark count as "common" script, so they are named.
+        // Direction marks end a stretch as well: Arabic dates come with them between the numbers
+        // ("11<mark>/12<mark>/2026"), and each number then keeps the place those marks give it.
+        private val LEFT_TO_RIGHT_RUN = Regex("""[^\p{IsArabic}\p{IsHebrew}\n\u060C\u061B\u061F\u200E\u200F\u061C]+""")
+        private const val SENTENCE_MARKS = ":;,.!?/\u060C\u061B\u061F\u2026\u00B7\u2022*\""
+
+        /**
+         * In a text that runs right to left, a stretch of numbers, units and Latin letters is
+         * kept together in its own order. Without this "8–12" is shown as "12–8", "4 d 18 h" as
+         * "d 18 h 4" and "°/s" as "s/°". Punctuation and brackets at the edges of a stretch stay
+         * with the surrounding sentence.
+         */
+        fun isolateLeftToRight(text: String): String {
+            if (text.indexOf(LEFT_TO_RIGHT_ISOLATE) >= 0) return text
+            return LEFT_TO_RIGHT_RUN.replace(text) { match -> Regex.escapeReplacement(isolateRun(match.value)) }
+        }
+
+        private fun isolateRun(run: String): String {
+            var start = 0
+            var end = run.length
+            fun atEdge(c: Char) = c.isWhitespace() || c in SENTENCE_MARKS
+            while (true) {
+                while (start < end && atEdge(run[start])) start++
+                while (end > start && atEdge(run[end - 1])) end--
+                if (start >= end) return run
+                val open = unmatchedBrackets(run, start, end)
+                when {
+                    start in open -> start++
+                    end - 1 in open -> end--
+                    else -> break
+                }
+            }
+            val core = run.substring(start, end)
+            if (core.none { it in 'A'..'Z' || it in 'a'..'z' || it in '0'..'9' }) return run
+            return run.substring(0, start) + LEFT_TO_RIGHT_ISOLATE + core + POP_ISOLATE + run.substring(end)
+        }
+
+        /** Positions of round brackets between [start] and [end] that have no partner there. */
+        private fun unmatchedBrackets(text: String, start: Int, end: Int): Set<Int> {
+            val alone = HashSet<Int>()
+            val opened = ArrayDeque<Int>()
+            for (i in start until end) {
+                when (text[i]) {
+                    '(' -> opened.addLast(i)
+                    ')' -> if (opened.isEmpty()) alone += i else opened.removeLast()
+                }
+            }
+            alone += opened
+            return alone
+        }
     }
 }
 
@@ -110,6 +171,9 @@ class Translator(entries: Map<String, String>) {
 object Translations {
     /** Languages the app can show, English first. */
     val languages = listOf("en", "nl", "fr", "de", "es", "it", "pt", "ja", "ko", "zh", "ar")
+
+    /** Languages written from right to left. */
+    private val rightToLeft = setOf("ar")
 
     /** Set once at start-up in debug builds to log texts that still lack a translation. */
     @Volatile
@@ -125,7 +189,8 @@ object Translations {
             null
         } else {
             Translations::class.java.getResourceAsStream("/i18n/$language.tsv")?.use { stream ->
-                Translator(parse(stream.bufferedReader(Charsets.UTF_8).readLines())).also { it.onMiss = onMiss }
+                Translator(parse(stream.bufferedReader(Charsets.UTF_8).readLines()), language in rightToLeft)
+                    .also { it.onMiss = onMiss }
             }
         }
         current = language to translator
