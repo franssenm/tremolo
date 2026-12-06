@@ -46,6 +46,10 @@ both problems:
 - A progress screen shows what a running trial has collected, day by day, without results.
 - The phone notifies you when the watch has stopped sending measurements.
 - A finished trial can be deleted from its report.
+- A trial keeps a copy of the setting it was measured on. Changing or deleting a setting
+  afterwards does not alter finished results.
+- When you switch program while a trial is running, you can record the switch. Measurements
+  from that moment on count for the new setting.
 - DBS settings can be added or changed at any time, also while a trial is running. Values are
   typed by side of the body, as a patient's remote shows them; the app names the brain side
   next to it, and the report for the DBS programmer lists both.
@@ -63,6 +67,10 @@ both problems:
 - A data-quality verdict for every trial.
 - Comparison of settings, or of single trials of the same setting, with a check on whether
   the comparison is fair.
+- The same comparison per part of the day: morning, afternoon, early evening and late evening.
+  Tremor follows the clock, so a setting measured mostly in the evening looks better over the
+  whole day than it is. A part of the day gets a verdict only when both settings have at least
+  three days of measurements in it.
 - A plain-language summary for a clinician and a technical report for a DBS programmer, as
   PDF, plus the raw numbers as CSV.
 - An export of all finished trials in one zip file: per trial the measurements, ratings and
@@ -87,8 +95,15 @@ both problems:
 **Making it fit you**
 - An example with made-up trials, to see what the results look like before collecting your own.
 - Calibration with labelled recordings teaches the analysis your own tremor frequency.
+- A guided session: a series of everyday tasks, such as holding the arms out, pouring, writing
+  and brushing teeth. The watch records each one and you score the tremor from 0 (none) to 4
+  (severe). These scored recordings show how well the detection agrees with your own judgement.
+- The hand you write with. A watch on that hand sees more everyday movement, which makes
+  tremor harder to measure; the report mentions it.
 - Three measuring paces, from about 4 to about 15 checks an hour.
-- English and Dutch.
+- English, Dutch, French, German, Spanish, Italian, Portuguese, Japanese, Korean, Chinese
+  (Simplified) and Arabic. Only English and Dutch were written by a speaker of the language;
+  the others are unchecked translations.
 
 ## Privacy
 
@@ -111,6 +126,27 @@ save a backup yourself. See the [privacy policy](docs/privacy.md).
 The watch only records and sends. All analysis happens on the phone, so recordings can be
 re-analysed when the method improves.
 
+## How well it works
+
+The detection is a set of hand-made rules, and it has been checked in three ways. None of
+them is a clinical validation.
+
+- **An open dataset.** On PADS, the Parkinson's Disease Smartwatch dataset published on
+  PhysioNet, the rules report tremor in about 7% of the recordings of healthy people at rest or holding a
+  posture, and they tell people with essential tremor apart from healthy people almost always.
+- **Artificial tremor.** Known tremor mixed into real recordings is found nearly completely
+  when the arm is still, and only about half of the time when the arm is in use.
+- **Scored recordings of one wearer.** With the arm still, the detection agrees well with the
+  wearer's own scores. With the hand in use it is less reliable: rhythmic hand work, such as
+  brushing teeth, can be reported as tremor, and slight tremor during movement can be missed.
+
+What follows from this:
+
+- The figure for the arm at rest is the most trustworthy one.
+- A comparison of two settings stays meaningful when the watch is on the same wrist and the
+  days are alike, because the errors are then the same on both sides.
+- Tremor strength is wrist rotation speed, not a clinical severity score.
+
 ## Requirements
 
 - An Android phone with Android 8.0 or newer.
@@ -122,13 +158,14 @@ re-analysed when the method improves.
 
 ## Building
 
-The project is a standard Gradle build with three modules:
+The project is a standard Gradle build with four modules:
 
 | Module    | What it is                                                          |
 |-----------|---------------------------------------------------------------------|
 | `:shared` | Plain Kotlin: signal processing, phone–watch protocol, statistics, translations |
 | `:wear`   | The Wear OS app                                                     |
 | `:app`    | The phone app                                                       |
+| `:bench`  | A command-line bench that replays recordings through the analysis   |
 
 You need JDK 17 or newer (the one bundled with Android Studio works) and the Android SDK with
 platform 36.
@@ -151,6 +188,33 @@ application id.
 
 Translations live in `shared/src/main/resources/i18n/`, one tab-separated file per language,
 keyed by the English text.
+
+## The bench
+
+The bench runs the same analysis code as the app over recordings on a computer. It is how a
+change to the detection is judged before it reaches the phone. It needs a folder that holds a
+copy of the phone's recordings (`raw/`) and the lists that `tools/export_windows.py` writes
+from a copy of the app's database. Keep that folder outside the repository: it is personal
+data.
+
+```sh
+python tools/export_windows.py <copy of tremolo.db> <data folder>
+./gradlew :bench:run --args="<data folder>"              # the audit
+./gradlew :bench:run --args="<command> <data folder>"    # everything else
+```
+
+| Command    | What it reports                                                            |
+|------------|----------------------------------------------------------------------------|
+| (none)     | The audit: signal quality, recovery of artificial tremor, false alarms, repeatability |
+| `settings` | Finished settings side by side, per part of the day                        |
+| `labels`   | Guided-session scores against the current and candidate rules              |
+| `pads`     | The analysis over the open PADS dataset: `pads <PADS folder> <data folder>` |
+| `compare`  | A candidate rule against the current rules: `compare <data folder> <PADS folder>` |
+
+The other commands (`trace`, `steady`, `hours`, `posture`, `explore`, `agree`) answer narrower
+questions; see `bench/src/main/kotlin/app/tremolo/bench/Main.kt`. Every command writes a
+Markdown report into the data folder. The comparison of settings leaves out a trial that is
+still running, so that it does not break the blinding.
 
 ## Status
 
