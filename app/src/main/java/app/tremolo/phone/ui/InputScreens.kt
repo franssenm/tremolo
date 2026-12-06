@@ -1,3 +1,5 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package app.tremolo.phone.ui
 
 import android.Manifest
@@ -410,7 +412,7 @@ fun SettingsScreen(firstRun: Boolean, onDone: () -> Unit) {
         }
 
         SectionTitle("What is your DBS for?")
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf("dystonia" to "Dystonia", "parkinsons" to "Parkinson's", "essential" to "Essential tremor", "other" to "Other")
                 .forEach { (value, name) ->
                     FilterChip(
@@ -469,7 +471,7 @@ fun SettingsScreen(firstRun: Boolean, onDone: () -> Unit) {
         }
 
         SectionTitle("How often to measure")
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SAMPLING_OPTIONS.forEachIndexed { index, option ->
                 FilterChip(
                     selected = samplingDensity == index,

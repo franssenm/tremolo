@@ -1,7 +1,10 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package app.tremolo.phone.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -257,7 +260,7 @@ fun CompareScreen(onBack: () -> Unit) {
         }
         val byTrial = chosenByTrial ?: (settings.size < 2 && singles.size >= 2)
         if (singles.size >= 2) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 FilterChip(
                     selected = !byTrial,
                     onClick = { chosenByTrial = false },
@@ -316,7 +319,7 @@ fun CompareScreen(onBack: () -> Unit) {
                         LabelValue(label, value)
                     }
                     result.ratingAverages()?.let { LabelValue("Your ratings (average)", it) }
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         FilterChip(
                             selected = a.key == id,
                             onClick = {

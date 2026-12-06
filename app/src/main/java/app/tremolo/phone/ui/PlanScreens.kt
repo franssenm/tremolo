@@ -125,7 +125,7 @@ fun NewPlanScreen(onBack: () -> Unit, onEditSetting: (Long) -> Unit) {
         BigOutlinedButton(onClick = { onEditSetting(0L) }) { Text("Add a setting") }
 
         SectionTitle("2. How many times each?")
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(1, 2, 3).forEach { option ->
                 FilterChip(
                     selected = repeats == option,
