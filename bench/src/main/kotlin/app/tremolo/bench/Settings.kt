@@ -73,8 +73,8 @@ class Settings(private val data: Dataset) {
             text.appendLine("## Is the difference more than the days differ among themselves?").appendLine()
             text.appendLine("Per part of the day, each day with at least 20 checks counts once.").appendLine()
             val a = settings[0]
-            val rows = ArrayList<List<String>>()
             settings.drop(1).forEach { b ->
+                val rows = ArrayList<List<String>>()
                 parts.take(6).forEach { (name, keep) ->
                     fun dayValues(s: String) = usable.filter { it.setting == s && keep(it) }.groupBy { at(it).toLocalDate() }.values.filter { it.size >= 20 }.map { value(it) }
                     val va = dayValues(a)
@@ -98,15 +98,17 @@ class Settings(private val data: Dataset) {
         if (settings.size >= 2) {
             text.appendLine("## As the app will show it").appendLine()
             fun samples(s: String) = usable.filter { it.setting == s }.map { Sample(it.time, it.features) }
-            val rows = app.tremolo.shared.stats.DayParts.compare(samples(settings[0]), samples(settings[1]), zone)
-            text.append(
-                table(
-                    listOf("Part of the day", "A: ${settings[0]}", "B: ${settings[1]}", "Verdict"),
-                    rows.map { listOf(it.part.title, it.a?.tremorTimePct?.f(0) + "%", it.b?.tremorTimePct?.f(0) + "%", it.verdict.toString()) },
-                ),
-            )
-            val whole = TrialStatistics.compare(samples(settings[0]), samples(settings[1]), zone = zone).tremorTime
-            text.appendLine().appendLine("Whole day: ${whole.verdict}, difference ${whole.difference?.value?.f(1)} (${whole.difference?.low?.f(1)} to ${whole.difference?.high?.f(1)})")
+            settings.drop(1).forEach { b ->
+                val rows = app.tremolo.shared.stats.DayParts.compare(samples(settings[0]), samples(b), zone)
+                text.append(
+                    table(
+                        listOf("Part of the day", "A: ${settings[0]}", "B: $b", "Verdict"),
+                        rows.map { listOf(it.part.title, it.a?.tremorTimePct?.let { v -> v.f(0) + "%" } ?: "n/a", it.b?.tremorTimePct?.let { v -> v.f(0) + "%" } ?: "n/a", it.verdict.toString()) },
+                    ),
+                )
+                val whole = TrialStatistics.compare(samples(settings[0]), samples(b), zone = zone).tremorTime
+                text.appendLine().appendLine("Whole day: ${whole.verdict}" + (whole.difference?.let { d -> ", difference ${d.value.f(1)} (${d.low.f(1)} to ${d.high.f(1)})" } ?: "")).appendLine()
+            }
         }
         return text.toString()
     }
