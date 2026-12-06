@@ -223,4 +223,17 @@ use and in the hope that it helps others. It works end to end, but it has been t
 person on one phone and one watch. Expect rough edges, and treat the numbers as an aid to a
 conversation with your clinician, not as a diagnosis.
 
-No licence has been chosen yet, so for now all rights are reserved.
+## Licence
+
+Copyright (C) 2026 franssenm
+
+Tremolo is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License, version 3 or (at your option) any later version, as published by
+the Free Software Foundation. The full text is in [LICENSE](LICENSE).
+
+In short: anyone may use, change and share Tremolo free of charge, and a changed version that
+is passed on must stay open under the same terms.
+
+Tremolo is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. It has
+not been certified as a medical device and has not been clinically validated.
