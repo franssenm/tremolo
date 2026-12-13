@@ -125,7 +125,10 @@ private fun AppNavigation(openRoute: Pair<String, Int>?) {
         }
         composable("compare") { CompareScreen(onBack = back) }
         composable("rating") { RatingScreen(onBack = back, navigate = { nav.navigate(it) }) }
-        composable("dayKinds") { DayKindsScreen(onBack = back) }
+        composable("rating/{day}") { entry ->
+            RatingScreen(onBack = back, day = entry.arguments?.getString("day")?.toLongOrNull())
+        }
+        composable("dayKinds") { DayKindsScreen(onBack = back, navigate = { nav.navigate(it) }) }
         composable("events") { EventLogScreen(onBack = back) }
         composable("medications") { MedicationsScreen(onBack = back) }
         composable("timeline") { TimelineScreen(onBack = back) }

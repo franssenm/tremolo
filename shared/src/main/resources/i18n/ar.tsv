@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	فترات قياس منفردة
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	تُدرج كل فترة قياس منتهية على حدة، الأحدث أولًا. اختاروا اثنتين للمقارنة، مثلًا فترتي قياس للإعداد نفسه في أنواع مختلفة من الأيام.
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	فترة القياس هذه تقيس ليلًا ونهارًا، ولا توجد بيانات نوم مرتبطة. سيقدّر Tremolo وقت نومكم من مدى سكون ذراعكم، ويستبعد تلك القياسات. ربط بيانات النوم أو ضبط ساعات اليقظة، وكلاهما في «الإعدادات»، أجدر بالثقة.
-Set the kind of day for earlier days	تحديد نوع اليوم للأيام السابقة
+Fill in or correct earlier days	تعبئة الأيام السابقة أو تصحيحها
 Kind of day	نوع اليوم
-Set what kind of day each day was. Reports and comparisons use it right away.	حدّدوا نوع كل يوم. تستخدمه التقارير والمقارنات فورًا.
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	حدّدوا نوع كل يوم، أو قيّموا يومًا بعد انقضائه. تستخدمه التقارير والمقارنات فورًا.
+Earlier days	الأيام السابقة
+Not rated	بلا تقييم
+Rated: tremor {}, side effects {}, mood {}	التقييم: رعاش {}، الآثار الجانبية {}، المزاج {}
+Rate this day	تقييم هذا اليوم
+Change the rating	تغيير التقييم
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	انطباعكم الشخصي عن ذلك اليوم، مُدخَل بعد انقضائه. يُحفظ في التقرير بجانب قياسات الساعة.
 A trial is running.	توجد فترة قياس جارية.
 Keep measuring when no trial is running	مواصلة القياس عندما لا توجد فترة قياس جارية
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	عندها تواصل الساعة أخذ قياسات مخفية بين فترات القياس، ويقول إشعارها "المراقبة اليومية مفعّلة". تظهر هذه القياسات في «الخط الزمني» فقط، حيث تبيّن كيف يتطور رعاشكم على مدى أسابيع. لا تُحتسب أبدًا ضمن فترة قياس. هذا مفيد بعد أن تتوقفوا عن اختبار الإعدادات، ويضيف القليل ما دمتم تجرون فترة قياس تلو أخرى. يستهلك ذلك بطارية الساعة.

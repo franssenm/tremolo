@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	Einzelne Messreihen
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	Jede abgeschlossene Messreihe ist einzeln aufgeführt, die neueste zuerst. Wählen Sie zwei zum Vergleichen, zum Beispiel zwei Messreihen derselben Einstellung an unterschiedlichen Arten von Tagen.
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	Diese Messreihe misst Tag und Nacht, und es sind keine Schlafdaten verknüpft. Tremolo schätzt daran, wie still Ihr Arm war, wann Sie geschlafen haben, und lässt diese Messungen weg. Schlafdaten zu verknüpfen oder Ihre Wachzeiten einzustellen, beides in den Einstellungen, ist verlässlicher.
-Set the kind of day for earlier days	Art des Tages für frühere Tage festlegen
+Fill in or correct earlier days	Frühere Tage ausfüllen oder korrigieren
 Kind of day	Art des Tages
-Set what kind of day each day was. Reports and comparisons use it right away.	Legen Sie fest, was für ein Tag jeder Tag war. Berichte und Vergleiche verwenden das sofort.
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	Legen Sie fest, was für ein Tag jeder Tag war, oder bewerten Sie einen Tag nachträglich. Berichte und Vergleiche verwenden das sofort.
+Earlier days	Frühere Tage
+Not rated	Nicht bewertet
+Rated: tremor {}, side effects {}, mood {}	Bewertet: Tremor {}, Nebenwirkungen {}, Stimmung {}
+Rate this day	Diesen Tag bewerten
+Change the rating	Bewertung ändern
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	Ihr eigener Eindruck von diesem Tag, nachträglich angegeben. Er steht im Bericht neben den Messungen der Uhr.
 A trial is running.	Es läuft eine Messreihe.
 Keep measuring when no trial is running	Weiter messen, wenn keine Messreihe läuft
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	Zwischen Messreihen macht die Uhr dann weiter verdeckte Messungen, und ihre Benachrichtigung lautet "Alltagsmessung ist an". Diese Messungen erscheinen nur im Verlauf, wo sie zeigen, wie sich Ihr Tremor über Wochen entwickelt. Sie zählen nie für eine Messreihe. Das ist nützlich, sobald Sie keine Einstellungen mehr testen, und bringt wenig, solange Sie eine Messreihe nach der anderen machen. Es braucht Uhrenakku.

@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	Prove singole
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	Ogni prova conclusa è elencata separatamente, la più recente per prima. Ne scelga due da confrontare, per esempio due prove della stessa impostazione in tipi di giornata diversi.
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	Questa prova misura giorno e notte, e non sono collegati dati del sonno. Tremolo stimerà quando ha dormito in base a quanto era fermo il braccio, ed escluderà quelle misurazioni. Collegare i dati del sonno o impostare le ore di veglia, entrambi in Impostazioni, è più affidabile.
-Set the kind of day for earlier days	Imposta il tipo di giornata per i giorni precedenti
+Fill in or correct earlier days	Compila o correggi i giorni precedenti
 Kind of day	Tipo di giornata
-Set what kind of day each day was. Reports and comparisons use it right away.	Imposti che tipo di giornata è stato ciascun giorno. Rapporti e confronti lo usano subito.
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	Imposti che tipo di giornata è stato ciascun giorno, oppure valuti un giorno a posteriori. Rapporti e confronti lo usano subito.
+Earlier days	Giorni precedenti
+Not rated	Non valutato
+Rated: tremor {}, side effects {}, mood {}	Valutato: tremore {}, effetti collaterali {}, umore {}
+Rate this day	Valuta questo giorno
+Change the rating	Modifica la valutazione
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	La sua impressione di quel giorno, data a posteriori. Nel rapporto viene riportata accanto alle misurazioni dell'orologio.
 A trial is running.	C'è una prova in corso.
 Keep measuring when no trial is running	Continuare a misurare quando non c'è una prova in corso
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	Tra una prova e l'altra l'orologio continua allora a fare misurazioni nascoste, e la sua notifica dice "Il monitoraggio quotidiano è attivo". Queste misurazioni compaiono solo nella Cronologia, dove mostrano come evolve il suo tremore nel corso delle settimane. Non contano mai per una prova. È utile quando ha smesso di testare impostazioni, e aggiunge poco finché esegue una prova dopo l'altra. Consuma batteria dell'orologio.

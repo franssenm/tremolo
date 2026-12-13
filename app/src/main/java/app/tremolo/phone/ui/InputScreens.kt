@@ -57,11 +57,17 @@ import app.tremolo.phone.report.ReportExporter
 import java.time.LocalDate
 import kotlinx.coroutines.launch
 
+/**
+ * The rating of today, or of [day] when an earlier day is filled in or corrected afterwards.
+ * The kind of day of earlier days is set on the earlier-days screen itself.
+ */
 @Composable
-fun RatingScreen(onBack: () -> Unit, navigate: (String) -> Unit = {}) {
+fun RatingScreen(onBack: () -> Unit, navigate: (String) -> Unit = {}, day: Long? = null) {
     val app = app()
     val scope = rememberCoroutineScope()
     val today = remember { LocalDate.now().toEpochDay() }
+    val earlier = day != null && day != today
+    val ratedDay = if (earlier) day!! else today
     // Saveable, so scores set but not yet saved survive a visit to the earlier-days screen.
     var tremor by rememberSaveable { mutableIntStateOf(5) }
     var sideEffects by rememberSaveable { mutableIntStateOf(0) }
@@ -81,17 +87,19 @@ fun RatingScreen(onBack: () -> Unit, navigate: (String) -> Unit = {}) {
     var kindYesterday by remember { mutableStateOf("") }
 
     LaunchedEffect(today) {
-        app.dao.dayKindsBetween(today - 1, today).forEach {
-            if (it.epochDay == today) kindToday = it.kind else kindYesterday = it.kind
+        if (!earlier) {
+            app.dao.dayKindsBetween(today - 1, today).forEach {
+                if (it.epochDay == today) kindToday = it.kind else kindYesterday = it.kind
+            }
         }
         if (!loaded) {
-            app.dao.rating(today)?.let {
+            app.dao.rating(ratedDay)?.let {
                 tremor = it.tremor
                 sideEffects = it.sideEffects
                 mood = it.mood
                 note = it.note
             }
-            app.dao.symptomScoresBetween(today, today).forEach { symptomScores[it.name] = it.score }
+            app.dao.symptomScoresBetween(ratedDay, ratedDay).forEach { symptomScores[it.name] = it.score }
             loaded = true
         }
     }
@@ -105,25 +113,33 @@ fun RatingScreen(onBack: () -> Unit, navigate: (String) -> Unit = {}) {
         }
     }
 
-    Screen(title = "Today: ${Fmt.date(today)}", onBack = onBack) {
-        Text("Your own impression of today. It is kept next to the watch measurements in the report.")
+    Screen(title = if (earlier) Fmt.date(ratedDay) else "Today: ${Fmt.date(today)}", onBack = onBack) {
+        Text(
+            if (earlier) {
+                "Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report."
+            } else {
+                "Your own impression of today. It is kept next to the watch measurements in the report."
+            },
+        )
         Score("Tremor", "none", "worst", tremor) { tremor = it }
         Score("Side effects", "none", "worst", sideEffects) { sideEffects = it }
         Score("Mood", "very good", "very bad", mood) { mood = it }
         symptoms.forEach { name ->
             Score(name, "none", "worst", symptomScores[name] ?: 0) { symptomScores[name] = it }
         }
-        DayKindPicker("What kind of day is today?", kindToday) { kindToday = it }
-        DayKindPicker("And yesterday?", kindYesterday) { kindYesterday = it }
-        TextButton(
-            onClick = { navigate("dayKinds") },
-            modifier = Modifier.heightIn(min = TouchTarget),
-        ) { Text("Set the kind of day for earlier days") }
-        Text(
-            "Tremor often differs between kinds of days. The report shows them apart, and warns " +
-                "when two settings were measured on different kinds of days.",
-            style = MaterialTheme.typography.bodySmall,
-        )
+        if (!earlier) {
+            DayKindPicker("What kind of day is today?", kindToday) { kindToday = it }
+            DayKindPicker("And yesterday?", kindYesterday) { kindYesterday = it }
+            TextButton(
+                onClick = { navigate("dayKinds") },
+                modifier = Modifier.heightIn(min = TouchTarget),
+            ) { Text("Fill in or correct earlier days") }
+            Text(
+                "Tremor often differs between kinds of days. The report shows them apart, and warns " +
+                    "when two settings were measured on different kinds of days.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
         OutlinedTextField(
             value = note,
             onValueChange = { note = it },
@@ -133,10 +149,12 @@ fun RatingScreen(onBack: () -> Unit, navigate: (String) -> Unit = {}) {
         )
         BigButton(onClick = {
             scope.launch {
-                app.dao.upsertRating(DailyRating(today, tremor, sideEffects, mood, note.trim()))
-                symptoms.forEach { name -> app.dao.saveSymptomScore(SymptomScore(today, name, symptomScores[name] ?: 0)) }
-                listOf(today to kindToday, today - 1 to kindYesterday).forEach { (day, kind) ->
-                    if (kind.isEmpty()) app.dao.clearDayKind(day) else app.dao.saveDayKind(DayKindEntry(day, kind))
+                app.dao.upsertRating(DailyRating(ratedDay, tremor, sideEffects, mood, note.trim()))
+                symptoms.forEach { name -> app.dao.saveSymptomScore(SymptomScore(ratedDay, name, symptomScores[name] ?: 0)) }
+                if (!earlier) {
+                    listOf(today to kindToday, today - 1 to kindYesterday).forEach { (kindDay, kind) ->
+                        if (kind.isEmpty()) app.dao.clearDayKind(kindDay) else app.dao.saveDayKind(DayKindEntry(kindDay, kind))
+                    }
                 }
                 onBack()
             }
@@ -201,24 +219,27 @@ private fun SymptomsSection() {
 }
 
 /**
- * The kind of day for each of the last weeks. Unlike a rating, this is a plain fact, so it
- * can be filled in or corrected afterwards. Every tap is saved at once.
+ * The last weeks, day by day: the kind of day, saved at every tap, and the rating, which
+ * opens on its own screen. A rating given afterwards is a recollection; the user asked to be
+ * able to fill in a missed day or correct one all the same.
  */
 @Composable
-fun DayKindsScreen(onBack: () -> Unit) {
+fun DayKindsScreen(onBack: () -> Unit, navigate: (String) -> Unit = {}) {
     val app = app()
     val scope = rememberCoroutineScope()
     val today = remember { LocalDate.now().toEpochDay() }
     val kinds = remember { mutableStateMapOf<Long, String>() }
+    val ratings = remember { mutableStateMapOf<Long, DailyRating>() }
     val dayFormat = remember { DateTimeFormatter.ofPattern("EEEE d MMMM", Locale.getDefault()) }
 
     LaunchedEffect(today) {
         app.dao.dayKindsBetween(today - DAY_KIND_HISTORY + 1, today).forEach { kinds[it.epochDay] = it.kind }
+        app.dao.ratingsBetween(today - DAY_KIND_HISTORY + 1, today).forEach { ratings[it.epochDay] = it }
     }
 
-    Screen(title = "Kind of day", onBack = onBack) {
+    Screen(title = "Earlier days", onBack = onBack) {
         Text(
-            "Set what kind of day each day was. Reports and comparisons use it right away.",
+            "Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.",
             style = MaterialTheme.typography.bodySmall,
         )
         for (day in today downTo today - DAY_KIND_HISTORY + 1) {
@@ -228,11 +249,28 @@ fun DayKindsScreen(onBack: () -> Unit) {
                     if (kind.isEmpty()) app.dao.clearDayKind(day) else app.dao.saveDayKind(DayKindEntry(day, kind))
                 }
             }
+            // Today is rated on the screen this one was opened from.
+            if (day != today) {
+                val rating = ratings[day]
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                    Text(
+                        if (rating == null) "Not rated"
+                        else "Rated: tremor ${rating.tremor}, side effects ${rating.sideEffects}, mood ${rating.mood}",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.weight(1f),
+                    )
+                    TextButton(
+                        onClick = { navigate("rating/$day") },
+                        modifier = Modifier.heightIn(min = TouchTarget),
+                    ) { Text(if (rating == null) "Rate this day" else "Change the rating") }
+                }
+            }
+            HorizontalDivider()
         }
     }
 }
 
-/** How many days back the kind of day can be set. */
+/** How many days back the kind of day and the rating can be set. */
 private const val DAY_KIND_HISTORY = 28L
 
 /** Tapping the chosen kind again clears it. */

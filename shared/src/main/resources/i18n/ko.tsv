@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	개별 측정 기간
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	완료된 측정 기간이 최신순으로 하나씩 나열됩니다. 비교할 두 개를 고르세요. 예를 들어 같은 설정으로 서로 다른 유형의 날에 한 측정 기간 두 개를 고를 수 있습니다.
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	이 측정 기간은 밤낮으로 측정하며, 연결된 수면 데이터가 없습니다. Tremolo가 팔이 얼마나 가만히 있었는지를 보고 잠든 시간을 추정하여 그 측정을 제외합니다. 설정에서 수면 데이터를 연결하거나 깨어 있는 시간을 지정하는 편이 더 믿을 수 있습니다.
-Set the kind of day for earlier days	지난 날들의 하루 유형 지정
+Fill in or correct earlier days	지난 날들 입력 또는 수정
 Kind of day	하루 유형
-Set what kind of day each day was. Reports and comparisons use it right away.	각 날이 어떤 날이었는지 지정하세요. 보고서와 비교에 바로 반영됩니다.
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	각 날이 어떤 날이었는지 지정하거나, 지난 날을 나중에 평가하세요. 보고서와 비교에 바로 반영됩니다.
+Earlier days	지난 날들
+Not rated	평가 안 함
+Rated: tremor {}, side effects {}, mood {}	평가함: 떨림 {}, 부작용 {}, 기분 {}
+Rate this day	이 날 평가하기
+Change the rating	평가 변경
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	그날에 대한 본인의 느낌을 나중에 입력한 것입니다. 보고서에서 워치 측정 옆에 함께 표시됩니다.
 A trial is running.	측정 기간이 진행 중입니다.
 Keep measuring when no trial is running	진행 중인 측정 기간이 없을 때도 계속 측정
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	그러면 측정 기간 사이에도 워치가 숨은 측정을 계속하며, 알림에는 "일상 모니터링이 켜져 있습니다."라고 표시됩니다. 이 측정은 타임라인에만 나타나며, 몇 주에 걸쳐 떨림이 어떻게 변하는지 보여 줍니다. 측정 기간에는 절대 포함되지 않습니다. 설정을 시험해 보는 일을 마친 뒤에 유용하며, 측정 기간을 연달아 진행하는 동안에는 큰 도움이 되지 않습니다. 워치 배터리를 사용합니다.

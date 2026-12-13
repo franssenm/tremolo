@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	Losse proeven
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	Elke afgeronde proef staat apart in de lijst, de nieuwste bovenaan. Kies er twee om te vergelijken, bijvoorbeeld twee proeven van dezelfde instelling op verschillende soorten dagen.
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	Deze proef meet dag en nacht, en er zijn geen slaapgegevens gekoppeld. Tremolo schat uit hoe stil je arm was wanneer je sliep, en laat die metingen weg. Slaapgegevens koppelen of je wakkere uren instellen, beide in Instellingen, is betrouwbaarder.
-Set the kind of day for earlier days	Het soort dag instellen voor eerdere dagen
+Fill in or correct earlier days	Eerdere dagen invullen of verbeteren
 Kind of day	Soort dag
-Set what kind of day each day was. Reports and comparisons use it right away.	Stel in wat voor dag elke dag was. Rapporten en vergelijkingen gebruiken het meteen.
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	Stel in wat voor dag elke dag was, of beoordeel een dag achteraf. Rapporten en vergelijkingen gebruiken het meteen.
+Earlier days	Eerdere dagen
+Not rated	Niet beoordeeld
+Rated: tremor {}, side effects {}, mood {}	Beoordeeld: tremor {}, bijwerkingen {}, stemming {}
+Rate this day	Deze dag beoordelen
+Change the rating	Beoordeling wijzigen
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	Je eigen indruk van die dag, achteraf gegeven. Die komt in het rapport naast de horlogemetingen te staan.
 A trial is running.	Er loopt een proef.
 Keep measuring when no trial is running	Blijven meten als er geen proef loopt
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	Tussen proeven blijft het horloge dan verborgen metingen doen, en de melding zegt "Dagelijkse monitoring staat aan". Deze metingen verschijnen alleen in de Tijdlijn, waar ze laten zien hoe je tremor zich over weken ontwikkelt. Ze tellen nooit mee voor een proef. Dit is nuttig zodra je geen instellingen meer test, en voegt weinig toe zolang je de ene proef na de andere doet. Het kost batterij van het horloge.

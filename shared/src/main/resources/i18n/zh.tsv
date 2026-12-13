@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	单个测试期
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	每个已完成的测试期单独列出，最新的在前。请选择两个进行比较，例如同一设置在不同类型日子里的两个测试期。
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	这个测试期昼夜都测量，而且没有关联睡眠数据。Tremolo 会根据您手臂静止的程度估计您何时在睡觉，并排除这些测量。关联睡眠数据或设定清醒时段（都在“设置”中）更可靠。
-Set the kind of day for earlier days	为之前的日子设定日子类型
+Fill in or correct earlier days	补填或更正之前的日子
 Kind of day	日子类型
-Set what kind of day each day was. Reports and comparisons use it right away.	设定每一天是哪种日子。报告和比较会立即采用。
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	设定每一天是哪种日子，或事后为某一天评分。报告和比较会立即采用。
+Earlier days	之前的日子
+Not rated	未评分
+Rated: tremor {}, side effects {}, mood {}	已评分：震颤 {}，副作用 {}，情绪 {}
+Rate this day	为这一天评分
+Change the rating	更改评分
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	您事后给出的对那一天的印象。它会在报告中与手表测量结果并列显示。
 A trial is running.	有测试期正在进行。
 Keep measuring when no trial is running	没有测试期时继续测量
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	这样，在两个测试期之间手表会继续进行隐藏测量，其通知会显示“日常监测已开启”。这些测量只出现在“时间线”中，显示您的震颤在数周内的变化。它们从不计入任何测试期。当您不再测试设置时，这很有用；如果您一个接一个地进行测试期，则帮助不大。它会消耗手表电量。

@@ -710,9 +710,15 @@ Tremor often differs between kinds of days. The report shows them apart, and war
 Single trials	個別の測定期間
 Each finished trial is listed on its own, newest first. Pick two to compare, for example two trials of the same setting on different kinds of days.	終了した測定期間を1つずつ、新しい順に表示しています。比較する2つを選んでください。たとえば、同じ設定で日の種類が異なる2つの測定期間を比較できます。
 This trial measures day and night, and no sleep data is linked. Tremolo will estimate when you slept from how still your arm was, and leave those measurements out. Linking sleep data or setting your waking hours, both in Settings, is more reliable.	この測定期間は昼も夜も測定しますが、睡眠データが連携されていません。Tremoloは、腕がどれだけ静止していたかから眠っていた時間を推定し、その間の測定を除外します。睡眠データを連携するか、起きている時間帯を設定するほうが、より信頼できます（どちらも「設定」で行えます）。
-Set the kind of day for earlier days	過去の日の種類を設定
+Fill in or correct earlier days	過去の日を入力・修正
 Kind of day	日の種類
-Set what kind of day each day was. Reports and comparisons use it right away.	それぞれの日がどんな日だったかを設定してください。レポートと比較にすぐ反映されます。
+Set what kind of day each day was, or rate a day afterwards. Reports and comparisons use it right away.	それぞれの日がどんな日だったかを設定するか、後からその日を評価してください。レポートと比較にすぐ反映されます。
+Earlier days	過去の日
+Not rated	未評価
+Rated: tremor {}, side effects {}, mood {}	評価済み：振戦 {}、副作用 {}、気分 {}
+Rate this day	この日を評価
+Change the rating	評価を変更
+Your own impression of that day, given afterwards. It is kept next to the watch measurements in the report.	その日についてのあなた自身の印象を、後から入力したものです。レポートでは、ウォッチの測定と並べて表示されます。
 A trial is running.	測定期間が進行中です。
 Keep measuring when no trial is running	測定期間のないときも測定を続ける
 Between trials the watch then keeps taking hidden checks, and its notification says "Everyday monitoring is on". These measurements appear only in the Timeline, where they show how your tremor develops over weeks. They never count towards a trial. This is useful once you have stopped testing settings, and adds little while you run one trial after another. It uses watch battery.	オンにすると、測定期間と測定期間の間もウォッチが予告なしの測定を続け、通知に「日常モニタリングがオンです」と表示されます。これらの測定は「タイムライン」にのみ表示され、振戦が数週間かけてどう変化するかを示します。測定期間の結果には含まれません。設定を試し終えた後に役立ちますが、測定期間を続けて行っている間はあまり意味がありません。ウォッチのバッテリーを使います。
