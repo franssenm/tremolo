@@ -1,5 +1,6 @@
 package app.tremolo.bench
 
+import app.tremolo.shared.dsp.AnalyzerParams
 import app.tremolo.shared.dsp.MovementContext
 import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.dsp.WindowFeatures
@@ -11,7 +12,7 @@ import java.time.ZoneId
 import kotlin.math.sqrt
 
 /** Finished settings side by side, per part of the day. A running trial is never shown. */
-class Settings(private val data: Dataset) {
+class Settings(private val data: Dataset, private val params: AnalyzerParams = AnalyzerParams(), private val rule: String? = null) {
     private class Check(val time: Long, val setting: String, val features: WindowFeatures)
 
     fun run(): String {
@@ -21,7 +22,7 @@ class Settings(private val data: Dataset) {
         val finished = data.trials.filter { it.endMillis < now }.associateBy { it.id }
         val passive = data.recordings.filter { it.hasRaw && it.kind == "PASSIVE" && it.trialId in finished.keys }.mapNotNull { rec ->
             val raw = rec.raw() ?: return@mapNotNull null
-            TremorAnalyzer.analyze(raw)?.let { Check(rec.startMillis, finished.getValue(rec.trialId!!).label, it) }
+            TremorAnalyzer.analyze(raw, params)?.let { Check(rec.startMillis, finished.getValue(rec.trialId!!).label, it) }
         }
         val asleep = SleepClassifier.split(passive.map { Sample(it.time, it.features) }).asleep.map { it.timeMillis }.toSet()
         val usable = passive.filter { it.time !in asleep && TrialStatistics.isUsable(Sample(it.time, it.features)) }
@@ -42,6 +43,7 @@ class Settings(private val data: Dataset) {
             "Daytime, arm in use" to { c -> at(c).hour in 10..17 && c.features.context == MovementContext.ACTIVE },
         )
         text.appendLine("# Finished settings side by side").appendLine()
+        if (rule != null) text.appendLine("Analysed with a candidate rule, not the rules in the app: $rule.").appendLine()
         text.appendLine("Hidden checks while awake. Per cell: time with tremor · checks · median strength when present (deg/s).").appendLine()
         text.append(
             table(

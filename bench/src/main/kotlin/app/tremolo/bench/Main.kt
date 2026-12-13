@@ -81,8 +81,12 @@ fun main(args: Array<String>) {
         return
     }
     if (args.firstOrNull() == "settings") {
-        val out = File(args[1], "settings-side-by-side.md")
-        out.writeText(Settings(Dataset(File(args[1]))).run())
+        // "settings <data folder> <ratio>" repeats the comparison with the candidate slow-movement rule.
+        val ratio = args.getOrNull(2)?.toDouble()
+        val out = File(args[1], if (ratio == null) "settings-side-by-side.md" else "settings-side-by-side-candidate-$ratio.md")
+        val settings = if (ratio == null) Settings(Dataset(File(args[1])))
+        else Settings(Dataset(File(args[1])), app.tremolo.shared.dsp.AnalyzerParams(minTremorToSlowRatio = ratio), "shaking at least $ratio× slow movement")
+        out.writeText(settings.run())
         println("Report written to ${out.absolutePath}")
         return
     }
