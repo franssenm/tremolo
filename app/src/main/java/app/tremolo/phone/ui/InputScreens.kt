@@ -567,6 +567,7 @@ fun SettingsScreen(firstRun: Boolean, onDone: () -> Unit) {
         }
 
         if (!firstRun) SleepSection()
+        if (!firstRun && !app.prefs.demoMode) ZoneSection()
         if (!firstRun) LanguageSection()
 
         if (!firstRun) {

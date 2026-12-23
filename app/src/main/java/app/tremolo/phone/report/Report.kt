@@ -17,9 +17,9 @@ import app.tremolo.phone.SleepImport
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
+import app.tremolo.shared.stats.ZoneHistory
 import app.tremolo.shared.stats.TrialSummary
 import app.tremolo.shared.stats.DayOwner
-import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
@@ -117,11 +117,11 @@ class DataQuality(
 )
 
 /** How many hidden checks the watch was meant to have made in [trial] by [untilMillis]. */
-fun plannedChecks(trial: Trial, untilMillis: Long, zone: ZoneId = ZoneId.systemDefault()): Double {
+fun plannedChecks(trial: Trial, untilMillis: Long, zones: ZoneHistory = Fmt.zones): Double {
     val end = minOf(trial.endMillis, untilMillis)
     fun awake(millis: Long): Boolean {
         if (trial.wakeStartMinute == trial.wakeEndMinute) return true
-        val time = Instant.ofEpochMilli(millis).atZone(zone).toLocalTime()
+        val time = zones.local(millis).toLocalTime()
         val minute = time.hour * 60 + time.minute
         return if (trial.wakeStartMinute < trial.wakeEndMinute) {
             minute in trial.wakeStartMinute until trial.wakeEndMinute
@@ -141,9 +141,9 @@ fun plannedChecks(trial: Trial, untilMillis: Long, zone: ZoneId = ZoneId.systemD
     return measuringHours * 3600 / meanGapSeconds
 }
 
-fun dataQuality(report: TrialReport, zone: ZoneId = ZoneId.systemDefault()): DataQuality {
+fun dataQuality(report: TrialReport, zones: ZoneHistory = Fmt.zones): DataQuality {
     val trial = report.trial
-    val planned = plannedChecks(trial, System.currentTimeMillis(), zone)
+    val planned = plannedChecks(trial, System.currentTimeMillis(), zones)
     val measuringHours = planned * (trial.minIntervalSeconds + trial.maxIntervalSeconds) / 2.0 / 3600
     val skipped = report.skips.values.sum()
     val attempts = report.hiddenWindows.size + skipped
@@ -151,8 +151,8 @@ fun dataQuality(report: TrialReport, zone: ZoneId = ZoneId.systemDefault()): Dat
     val usable = report.samples.filter(TrialStatistics::isUsable)
     val motionless = usable.count { SleepClassifier.isMotionless(it.features) }
     val motionlessPct = if (usable.isEmpty()) 0.0 else 100.0 * motionless / usable.size
-    val perDay = usable.groupingBy { Instant.ofEpochMilli(it.timeMillis).atZone(zone).toLocalDate() }.eachCount()
-    val hoursSeen = usable.map { Instant.ofEpochMilli(it.timeMillis).atZone(zone).hour }.toSet().size
+    val perDay = usable.groupingBy { zones.dateOf(it.timeMillis) }.eachCount()
+    val hoursSeen = usable.map { zones.local(it.timeMillis).hour }.toSet().size
 
     val concerns = buildList {
         if (usable.size < TrialStatistics.MIN_SAMPLES_TO_COMPARE) {
@@ -224,7 +224,7 @@ fun resultRows(
 suspend fun loadReport(
     app: TremoloApp,
     trialId: String,
-    zone: ZoneId = ZoneId.systemDefault(),
+    zones: ZoneHistory = app.zones,
 ): TrialReport? = withContext(Dispatchers.Default) {
     val dao = app.dao
     val trial = dao.trial(trialId) ?: return@withContext null
@@ -248,11 +248,11 @@ suspend fun loadReport(
     val analysed = hidden.mapNotNull { w -> w.features?.let { Sample(w.startMillis, it) } }
     val split = SleepClassifier.split(analysed, SleepImport.sessions(app, trial.startMillis, trial.endMillis))
     val samples = split.awake
-    val firstDay = Instant.ofEpochMilli(trial.startMillis).atZone(zone).toLocalDate().toEpochDay()
-    val lastDay = Instant.ofEpochMilli(trial.endMillis).atZone(zone).toLocalDate().toEpochDay()
+    val firstDay = zones.dateOf(trial.startMillis).toEpochDay()
+    val lastDay = zones.dateOf(trial.endMillis).toEpochDay()
     val allRatings = dao.ratingsBetween(firstDay, lastDay)
     val spans = dao.trialList().map { DayOwner.Span(it.id, it.startMillis, it.endMillis) }
-    val ownRatings = allRatings.filter { DayOwner.owner(LocalDate.ofEpochDay(it.epochDay), spans, zone) == trial.id }
+    val ownRatings = allRatings.filter { DayOwner.owner(LocalDate.ofEpochDay(it.epochDay), spans, zones) == trial.id }
     val ownDays = ownRatings.map { it.epochDay }.toSet()
     TrialReport(
         trial = trial,
@@ -264,7 +264,7 @@ suspend fun loadReport(
         locked = locked,
         samples = samples,
         asleep = split.asleep,
-        summary = TrialStatistics.summarize(samples, zone),
+        summary = TrialStatistics.summarize(samples, zones),
         hiddenWindows = hidden,
         unanalysedCount = hidden.size - analysed.size,
         skips = dao.skipsFor(trialId).filter { during(it.timeMillis) }.groupingBy { it.reason }.eachCount(),
@@ -324,10 +324,10 @@ class SettingResult(
  * left out.
  */
 suspend fun loadTrialResults(app: TremoloApp): List<SettingResult> = withContext(Dispatchers.Default) {
-    val zone = ZoneId.systemDefault()
+    val zones = app.zones
     app.dao.trialList()
         .filter { !it.isRunning() }
-        .mapNotNull { loadReport(app, it.id, zone) }
+        .mapNotNull { loadReport(app, it.id, zones) }
         .filter { !it.locked && it.summary.usableCount > 0 }
         .sortedByDescending { it.trial.startMillis }
         .map { report ->
@@ -348,10 +348,10 @@ suspend fun loadTrialResults(app: TremoloApp): List<SettingResult> = withContext
 
 /** Pools trials per setting, least tremor first. Running and plan-locked trials are left out. */
 suspend fun loadSettingResults(app: TremoloApp): List<SettingResult> = withContext(Dispatchers.Default) {
-    val zone = ZoneId.systemDefault()
+    val zones = app.zones
     app.dao.trialList()
         .filter { !it.isRunning() }
-        .mapNotNull { loadReport(app, it.id, zone) }
+        .mapNotNull { loadReport(app, it.id, zones) }
         .filter { !it.locked }
         // A tremor differs between arms, so trials with the watch on different wrists are
         // never pooled. Older trials without a recorded wrist count as the current one.
@@ -371,7 +371,7 @@ suspend fun loadSettingResults(app: TremoloApp): List<SettingResult> = withConte
                 details = reports.first().setting?.details().orEmpty(),
                 trialCount = reports.size,
                 samples = samples,
-                summary = TrialStatistics.summarize(samples, zone),
+                summary = TrialStatistics.summarize(samples, zones),
                 ratings = reports.flatMap { it.ratings }.distinctBy { it.epochDay },
                 dystonicPosturePct = dystonicPosturePct(samples, app.prefs.dystonicPosture),
                 reports = reports,
@@ -472,13 +472,13 @@ object Insights {
      * Splits days by whether the night before was shorter or longer than the person's own
      * typical night. [hoursByDay] is keyed by the day the sleep ended on.
      */
-    fun sleepEffect(samples: List<Sample>, hoursByDay: Map<LocalDate, Double>, zone: ZoneId): SleepEffect? {
+    fun sleepEffect(samples: List<Sample>, hoursByDay: Map<LocalDate, Double>, zones: ZoneHistory): SleepEffect? {
         if (hoursByDay.size < 4) return null
         val median = hoursByDay.values.sorted().let { it[it.size / 2] }
         val short = ArrayList<Double>()
         val long = ArrayList<Double>()
         for (s in samples.filter(TrialStatistics::isUsable)) {
-            val hours = hoursByDay[Instant.ofEpochMilli(s.timeMillis).atZone(zone).toLocalDate()] ?: continue
+            val hours = hoursByDay[zones.dateOf(s.timeMillis)] ?: continue
             (if (hours < median) short else long) += s.features.tremorFraction * 100
         }
         if (short.size < MIN_SAMPLES || long.size < MIN_SAMPLES) return null
@@ -510,24 +510,27 @@ object Insights {
 }
 
 object Fmt {
+    /** Times are written as the clock showed them where the wearer was; set by TremoloApp. */
+    @Volatile
+    var zones: ZoneHistory = ZoneHistory.of(ZoneId.systemDefault())
+
     private val dateTimeFormat = DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM, FormatStyle.SHORT)
     private val dateFormat = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
     private val isoFormat = DateTimeFormatter.ISO_OFFSET_DATE_TIME
 
     fun dateTime(millis: Long): String =
-        Instant.ofEpochMilli(millis).atZone(ZoneId.systemDefault()).format(dateTimeFormat)
+        zones.local(millis).format(dateTimeFormat)
 
     fun iso(millis: Long): String =
-        Instant.ofEpochMilli(millis).atZone(ZoneId.systemDefault()).format(isoFormat)
+        zones.local(millis).format(isoFormat)
 
     /**
      * The days a trial ran over, such as "25 Nov – 26 Nov", so a trial that began in the
      * evening is not named after that evening alone. Within one day the hours are given.
      */
     fun span(startMillis: Long, endMillis: Long): String {
-        val zone = ZoneId.systemDefault()
-        val from = Instant.ofEpochMilli(startMillis).atZone(zone)
-        val to = Instant.ofEpochMilli(endMillis).atZone(zone)
+        val from = zones.local(startMillis)
+        val to = zones.local(endMillis)
         val day = DateTimeFormatter.ofPattern("d MMM", Locale.getDefault())
         val time = DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT)
         return if (from.toLocalDate() == to.toLocalDate()) {

@@ -5,8 +5,6 @@ import app.tremolo.shared.dsp.WindowFeatures
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
-import java.time.Instant
-import java.time.ZoneId
 
 /** Does the time of day explain part of the variation in time with tremor? */
 class Hours(private val data: Dataset) {
@@ -14,7 +12,7 @@ class Hours(private val data: Dataset) {
 
     fun run(): String {
         val text = StringBuilder()
-        val zone = ZoneId.systemDefault()
+        val zones = data.zones
         // The setting with the most finished trials; a running trial is never shown.
         val now = System.currentTimeMillis()
         val finished = data.trials.filter { it.endMillis < now }
@@ -26,7 +24,7 @@ class Hours(private val data: Dataset) {
         }
         val asleep = SleepClassifier.split(passive.map { Sample(it.time, it.features) }).asleep.map { it.timeMillis }.toSet()
         val usable = passive.filter { it.time !in asleep && TrialStatistics.isUsable(Sample(it.time, it.features)) }
-        fun at(c: Check) = Instant.ofEpochMilli(c.time).atZone(zone)
+        fun at(c: Check) = zones.local(c.time)
         fun share(list: List<Check>) = if (list.size < 8) "n/a" else (100 * list.map { it.features.tremorFraction }.average()).f(0) + "%"
         fun strength(list: List<Check>) = Stats.median(list.filter { it.features.tremorDetected }.map { it.features.tremorRmsWhenPresent }).f(1)
 

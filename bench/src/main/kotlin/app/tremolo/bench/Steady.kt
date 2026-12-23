@@ -6,8 +6,6 @@ import app.tremolo.shared.dsp.WindowFeatures
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
-import java.time.Instant
-import java.time.ZoneId
 import java.util.Random
 import kotlin.math.sqrt
 
@@ -17,7 +15,7 @@ class Steady(private val data: Dataset) {
 
     fun run(): String {
         val text = StringBuilder()
-        val zone = ZoneId.systemDefault()
+        val zones = data.zones
         // The setting with the most finished trials; a running trial is never shown.
         val now = System.currentTimeMillis()
         val finished = data.trials.filter { it.endMillis < now }
@@ -29,7 +27,7 @@ class Steady(private val data: Dataset) {
         }
         val asleep = SleepClassifier.split(passive.map { Sample(it.time, it.features) }).asleep.map { it.timeMillis }.toSet()
         val usable = passive.filter { it.time !in asleep && TrialStatistics.isUsable(Sample(it.time, it.features)) }
-        val days = usable.groupBy { Instant.ofEpochMilli(it.time).atZone(zone).toLocalDate() }.filter { it.value.size >= 50 }.toSortedMap()
+        val days = usable.groupBy { zones.dateOf(it.time) }.filter { it.value.size >= 50 }.toSortedMap()
 
         val measures: List<Pair<String, (Check) -> Boolean>> = listOf(
             "All usable checks" to { _ -> true },

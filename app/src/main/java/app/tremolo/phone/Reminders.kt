@@ -297,11 +297,15 @@ class ReminderReceiver : BroadcastReceiver() {
     }
 }
 
-/** Alarms do not survive a restart, so they are set again here. */
+/**
+ * Alarms do not survive a restart, so they are set again here. The same goes for a change of
+ * time zone: a daily reminder has to follow the clock of the new place.
+ */
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        if (intent.action != Intent.ACTION_BOOT_COMPLETED) return
+        if (intent.action != Intent.ACTION_BOOT_COMPLETED && intent.action != Intent.ACTION_TIMEZONE_CHANGED) return
         val app = context.applicationContext as TremoloApp
+        app.noteZone()
         val pending = goAsync()
         app.appScope.launch {
             try {

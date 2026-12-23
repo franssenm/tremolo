@@ -3,7 +3,9 @@ package app.tremolo.bench
 import app.tremolo.shared.dsp.WindowFeatures
 import app.tremolo.shared.model.RawWindow
 import app.tremolo.shared.model.RawWindowCodec
+import app.tremolo.shared.stats.ZoneHistory
 import java.io.File
+import java.time.ZoneId
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonNull
@@ -61,6 +63,10 @@ class Dataset(dir: File) {
         val o = it.jsonObject
         Rating(o["epochDay"]!!.jsonPrimitive.long, o.text("tremor")!!.toInt())
     }
+
+    /** Where the wearer was and when; this computer's zone when the export does not say. */
+    val zones: ZoneHistory = File(dir, "zones.txt").takeIf { it.isFile }?.let { ZoneHistory.decode(it.readText()) }
+        ?: ZoneHistory.of(ZoneId.systemDefault())
 
     private fun array(file: File): JsonArray = json.parseToJsonElement(file.readText()) as JsonArray
 

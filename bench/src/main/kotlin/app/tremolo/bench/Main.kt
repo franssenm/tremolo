@@ -9,9 +9,7 @@ import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
 import java.io.File
-import java.time.Instant
 import java.time.LocalDate
-import java.time.ZoneId
 import java.util.Random
 import kotlin.math.abs
 import kotlin.math.sqrt
@@ -109,7 +107,7 @@ private class Analysed(
 }
 
 private class Audit(private val data: Dataset) {
-    private val zone = ZoneId.systemDefault()
+    private val zones = data.zones
     private val base = AnalyzerParams()
     private val text = StringBuilder()
 
@@ -427,7 +425,7 @@ private class Audit(private val data: Dataset) {
         }
     }
 
-    private fun day(millis: Long): LocalDate = Instant.ofEpochMilli(millis).atZone(zone).toLocalDate()
+    private fun day(millis: Long): LocalDate = zones.dateOf(millis)
 
     private fun date(millis: Long) = day(millis).toString()
 

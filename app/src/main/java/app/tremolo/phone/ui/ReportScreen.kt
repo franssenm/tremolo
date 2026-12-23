@@ -45,7 +45,6 @@ import app.tremolo.shared.stats.DayKind
 import app.tremolo.shared.stats.DayParts
 import app.tremolo.phone.report.loadTrialResults
 import app.tremolo.shared.stats.Fairness
-import java.time.ZoneId
 import app.tremolo.shared.stats.MetricComparison
 import app.tremolo.shared.stats.TrialStatistics
 import app.tremolo.shared.stats.Verdict
@@ -174,7 +173,7 @@ private fun ReportBody(report: TrialReport) {
         }
     }
 
-    val byKind = remember(report) { DayKind.breakdown(report.samples, report.dayKinds, ZoneId.systemDefault()) }
+    val byKind = remember(report) { DayKind.breakdown(report.samples, report.dayKinds, Fmt.zones) }
     if (byKind.isNotEmpty()) {
         SectionTitle("By kind of day")
         byKind.forEach { group ->
@@ -392,7 +391,7 @@ private fun ComparisonCard(a: SettingResult, b: SettingResult, comparison: Compa
             // The heading says what A and B are; repeating the full names makes the lines unreadable.
             Text(describeComparison(comparison.tremorTime, "A", "B", "time with tremor", " percentage points"))
             Text(describeComparison(comparison.amplitude, "A", "B", "tremor strength", " °/s"))
-            val parts = remember(a.key, b.key) { DayParts.compare(a.samples, b.samples, ZoneId.systemDefault()) }
+            val parts = remember(a.key, b.key) { DayParts.compare(a.samples, b.samples, Fmt.zones) }
             Text("Time with tremor, by part of the day", style = MaterialTheme.typography.titleSmall)
             parts.forEach { row ->
                 LabelValue(
@@ -421,7 +420,7 @@ private fun ComparisonCard(a: SettingResult, b: SettingResult, comparison: Compa
                 }
             }
             val fairness = remember(a.key, b.key) {
-                Fairness.check(a.samples, b.samples, "A", "B", ZoneId.systemDefault(), a.dayKinds, b.dayKinds)
+                Fairness.check(a.samples, b.samples, "A", "B", Fmt.zones, a.dayKinds, b.dayKinds)
             }
             Text("Is this a fair comparison?", style = MaterialTheme.typography.titleSmall)
             if (fairness.fair) {

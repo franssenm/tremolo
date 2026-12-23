@@ -25,9 +25,8 @@ import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.protocol.WindowKind
 import app.tremolo.shared.stats.Fairness
 import app.tremolo.shared.stats.Sample
-import java.time.Instant
-import java.time.ZoneId
 import app.tremolo.shared.stats.TrialStatistics
+import app.tremolo.shared.stats.ZoneHistory
 import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -74,7 +73,7 @@ object ReportExporter {
                             comparison.tremorTime, best.label, other.label, "time with tremor", " percentage points",
                         ),
                     )
-                    Fairness.check(best.samples, other.samples, best.label, other.label, ZoneId.systemDefault(), best.dayKinds, other.dayKinds).let { fairness ->
+                    Fairness.check(best.samples, other.samples, best.label, other.label, Fmt.zones, best.dayKinds, other.dayKinds).let { fairness ->
                         fairness.concerns.forEach { pdf.text("Caution: $it", size = 9f) }
                         fairness.matchedNote?.let { pdf.text(it, size = 9f) }
                     }
@@ -101,7 +100,7 @@ object ReportExporter {
     suspend fun shareProgrammerReport(context: Context, app: TremoloApp, results: List<SettingResult>) {
         val watch = app.wear.watchInfo()
         val file = withContext(Dispatchers.IO) {
-            val zone = ZoneId.systemDefault()
+            val zones = app.zones
             val pdf = PdfBuilder()
             val letters = results.indices.map { ('A' + it % 26).toString() }
             val trials = results.flatMap { it.reports }.map { it.trial }
@@ -179,7 +178,7 @@ object ReportExporter {
                     }
                 }
                 result.reports.forEach { trialReport ->
-                    val quality = dataQuality(trialReport, zone)
+                    val quality = dataQuality(trialReport, zones)
                     if (quality.concerns.isNotEmpty()) {
                         pdf.text(
                             "Data quality ${quality.verdict.lowercase()} for the trial of " +
@@ -234,7 +233,7 @@ object ReportExporter {
                 results.mapIndexed { i, r ->
                     val usable = r.samples.filter(TrialStatistics::isUsable)
                     fun hours(range: IntRange) = usable.filter {
-                        Instant.ofEpochMilli(it.timeMillis).atZone(zone).hour in range
+                        zones.local(it.timeMillis).hour in range
                     }
                     listOf(
                         letters[i],
@@ -370,7 +369,7 @@ object ReportExporter {
                             comparison.tremorTime, best.label, other.label, "time with tremor", " percentage points",
                         ),
                     )
-                    Fairness.check(best.samples, other.samples, best.label, other.label, ZoneId.systemDefault(), best.dayKinds, other.dayKinds).let { fairness ->
+                    Fairness.check(best.samples, other.samples, best.label, other.label, app.zones, best.dayKinds, other.dayKinds).let { fairness ->
                         fairness.concerns.forEach { pdf.text("Caution: $it", size = 9f) }
                         fairness.matchedNote?.let { pdf.text(it, size = 9f) }
                     }
@@ -419,7 +418,7 @@ object ReportExporter {
      * setting measured mostly in the evening looks better over the whole day than it is.
      */
     private fun dayPartTable(pdf: PdfBuilder, a: List<Sample>, b: List<Sample>, nameA: String, nameB: String) {
-        val parts = DayParts.compare(a, b, ZoneId.systemDefault())
+        val parts = DayParts.compare(a, b, Fmt.zones)
         if (parts.all { it.a == null || it.b == null }) return
         fun cell(group: GroupSummary?) =
             if (group == null || group.count < 5) "–" else "${Fmt.pct(group.tremorTimePct)} (${group.count})"

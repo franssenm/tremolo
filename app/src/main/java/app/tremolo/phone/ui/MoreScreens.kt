@@ -49,7 +49,6 @@ import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
 import app.tremolo.shared.stats.TrialSummary
 import java.time.LocalDate
-import java.time.ZoneId
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -251,10 +250,10 @@ fun TimelineScreen(onBack: () -> Unit) {
     var dayCount by rememberSaveable { mutableStateOf(14) }
     val data by produceState<TimelineData?>(null, dayCount) {
         value = withContext(Dispatchers.Default) {
-            val zone = ZoneId.systemDefault()
-            val today = LocalDate.now(zone)
+            val zones = app.zones
+            val today = zones.dateOf(System.currentTimeMillis())
             val days = (dayCount - 1 downTo 0).map { today.minusDays(it.toLong()) }
-            val from = days.first().atStartOfDay(zone).toInstant().toEpochMilli()
+            val from = zones.millisOf(days.first().atStartOfDay())
             // Blinding: while a trial or plan runs, its measurements stay out of sight here too.
             val hiddenSince = app.trials.hiddenSince()
             val until = (hiddenSince ?: Long.MAX_VALUE) - 1
@@ -265,9 +264,9 @@ fun TimelineScreen(onBack: () -> Unit) {
             )
             val samples = split.awake
             val events = app.dao.eventsBetween(from, until)
-            val sleep = SleepImport.hoursByWakeDay(app, from, minOf(until, System.currentTimeMillis()), zone)
+            val sleep = SleepImport.hoursByWakeDay(app, from, minOf(until, System.currentTimeMillis()), zones)
             TimelineData(
-                summary = TrialStatistics.summarize(samples, zone),
+                summary = TrialStatistics.summarize(samples, zones),
                 days = days,
                 hiddenSince = hiddenSince,
                 posturePct = dystonicPosturePct(samples, app.prefs.dystonicPosture),
@@ -275,7 +274,7 @@ fun TimelineScreen(onBack: () -> Unit) {
                 doseCurve = Insights.sinceDose(samples, events),
                 sleep = sleep,
                 asleepCount = split.asleep.size,
-                sleepEffect = Insights.sleepEffect(samples, sleep, zone),
+                sleepEffect = Insights.sleepEffect(samples, sleep, zones),
             )
         }
     }

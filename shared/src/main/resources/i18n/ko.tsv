@@ -890,3 +890,12 @@ too few days to judge	판단하기에 날수가 너무 적음
 clearly less tremor with {}	{} 쪽이 떨림이 뚜렷하게 적음
 no clear difference	뚜렷한 차이 없음
 Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	떨림이 있는 시간의 비율(%)이며, 괄호 안은 측정 횟수입니다. 시간대별 판정은 두 설정 모두 최소 {}일이 있을 때만 내립니다.
+Time zones	시간대
+Results use the clock of the place where you were measured. Tremolo notes it when your phone changes time zone. Were you in another zone before that? Add it here.	결과에는 측정한 장소의 시각을 사용합니다. 휴대전화의 시간대가 바뀌면 Tremolo가 기록합니다. 그 전에 다른 시간대에 있었다면 여기에 추가하세요.
+Until {}	{}까지
+Current time zone	현재 시간대
+Add an earlier time zone	이전 시간대 추가
+City or time zone, in English	도시 또는 시간대(영어)
+When did your phone change to the next zone? Use the time it showed after the change.	휴대전화가 다음 시간대로 바뀐 것은 언제인가요? 바뀐 뒤 표시된 시각을 사용하세요.
+Choose the day	날짜 선택
+Clock after the change	바뀐 뒤의 시각

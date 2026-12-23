@@ -12,12 +12,15 @@ import app.tremolo.phone.ui.SettingPhotos
 import app.tremolo.phone.data.Trial
 import app.tremolo.phone.data.TremoloDao
 import app.tremolo.phone.data.TremoloDatabase
+import app.tremolo.phone.report.Fmt
 import app.tremolo.phone.sync.WearBridge
 import app.tremolo.phone.sync.WindowIngestor
 import app.tremolo.shared.dsp.AnalyzerParams
 import app.tremolo.shared.protocol.BACKGROUND_TRIAL_ID
 import app.tremolo.shared.protocol.TrialConfig
+import app.tremolo.shared.stats.ZoneHistory
 import java.io.File
+import java.time.ZoneId
 import java.util.UUID
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -34,8 +37,28 @@ class TremoloApp : Application() {
     val ingestor: WindowIngestor by lazy { WindowIngestor(this, dao) { prefs.analyzerParams() } }
     val trials: TrialManager by lazy { TrialManager(this) }
 
+    /** Where the wearer was and when; every time of day in the results is read from this. */
+    var zones: ZoneHistory
+        get() = Fmt.zones
+        set(value) {
+            prefs.zones = value
+            Fmt.zones = value
+        }
+
+    /**
+     * Notes the phone's time zone when it differs from the last one known. Example data is
+     * made for the zone the phone is in, so there the wearer's own history plays no part.
+     */
+    fun noteZone() {
+        val now = ZoneId.systemDefault()
+        val history = (prefs.zones ?: ZoneHistory.of(now)).changedTo(now, System.currentTimeMillis())
+        zones = history
+        if (prefs.demoMode) Fmt.zones = ZoneHistory.of(now)
+    }
+
     override fun onCreate() {
         super.onCreate()
+        noteZone()
         // In debug builds, texts that still lack a translation are listed in the log.
         if (BuildConfig.DEBUG) Translations.onMiss = { Log.d("TremoloI18n", it.replace("\n", "\\n")) }
         Reminders.createChannel(this)
@@ -132,6 +155,11 @@ class Prefs(context: Context) {
     fun defaultTrialDays(): Int = if (condition == "dystonia") 7 else 3
 
     fun defaultSettlingHours(): Int = if (condition == "dystonia") 24 else 2
+
+    /** The time zones the wearer has been in; null before the first was noted. */
+    var zones: ZoneHistory?
+        get() = sp.getString("zones", null)?.let(ZoneHistory::decode)
+        set(value) { sp.edit().putString("zones", value?.encode()).commit() }
 
     /** Day of the next DBS appointment as an epoch day; 0 when none is set. */
     var appointmentDay: Long

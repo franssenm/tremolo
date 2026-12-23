@@ -75,8 +75,7 @@ fun HandTestsScreen(onBack: () -> Unit, navigate: (String) -> Unit) {
                 SectionTitle("$kind over time")
                 BarChart(
                     history.map {
-                        val day = java.time.Instant.ofEpochMilli(it.timeMillis)
-                            .atZone(java.time.ZoneId.systemDefault()).toLocalDate()
+                        val day = Fmt.zones.dateOf(it.timeMillis)
                         ChartBar("${day.dayOfMonth}/${day.monthValue}", it.score, detail = Fmt.dateTime(it.timeMillis))
                     },
                     unit = unit,

@@ -3,16 +3,17 @@ package app.tremolo.shared
 import app.tremolo.shared.stats.DayOwner
 import java.time.LocalDate
 import java.time.ZoneOffset
+import app.tremolo.shared.stats.ZoneHistory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
 
 class DayOwnerTest {
-    private val zone = ZoneOffset.UTC
+    private val zone = ZoneHistory.of(ZoneOffset.UTC)
     private val day = LocalDate.of(2026, 11, 24)
 
     private fun at(date: LocalDate, hour: Int, minute: Int = 0) =
-        date.atTime(hour, minute).atZone(zone).toInstant().toEpochMilli()
+        zone.millisOf(date.atTime(hour, minute))
 
     @Test
     fun theDayOfASwitchGoesToTheTrialThatHadMostOfIt() {

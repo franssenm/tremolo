@@ -6,8 +6,6 @@ import app.tremolo.shared.model.RawWindow
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
-import java.time.Instant
-import java.time.ZoneId
 import kotlin.math.asin
 import kotlin.math.atan2
 import kotlin.math.sqrt
@@ -40,7 +38,7 @@ class Posture(private val data: Dataset) {
 
     fun run(): String {
         val text = StringBuilder()
-        val zone = ZoneId.systemDefault()
+        val zones = data.zones
         val now = System.currentTimeMillis()
         val finished = data.trials.filter { it.endMillis < now }.map { it.id }.toSet()
         val passive = data.recordings.filter { it.hasRaw && it.kind == "PASSIVE" && it.trialId in finished }.mapNotNull { rec ->
@@ -51,7 +49,7 @@ class Posture(private val data: Dataset) {
         }
         val asleep = SleepClassifier.split(passive.map { Sample(it.time, it.features) }).asleep.map { it.timeMillis }.toSet()
         val usable = passive.filter { it.time !in asleep && TrialStatistics.isUsable(Sample(it.time, it.features)) }
-        fun hour(c: Check) = Instant.ofEpochMilli(c.time).atZone(zone).hour
+        fun hour(c: Check) = zones.local(c.time).hour
         fun share(list: List<Check>) = if (list.size < 15) "n/a" else (100 * list.map { it.features.tremorFraction }.average()).f(0) + "%"
 
         text.appendLine("# Arm position and time with tremor").appendLine()

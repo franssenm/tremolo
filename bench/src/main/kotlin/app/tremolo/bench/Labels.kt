@@ -4,8 +4,6 @@ import app.tremolo.shared.dsp.AnalyzerParams
 import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.dsp.WindowFeatures
 import java.io.File
-import java.time.Instant
-import java.time.ZoneId
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.int
@@ -29,7 +27,7 @@ class Labels(private val data: Dataset, dir: File) {
 
     fun run(): String {
         val text = StringBuilder()
-        val zone = ZoneId.systemDefault()
+        val zones = data.zones
         val scored = data.recordings.filter { it.label?.startsWith("Guided: ") == true && it.hasRaw }.sortedBy { it.startMillis }.mapNotNull { rec ->
             val score = corrections[rec.id] ?: rec.rating ?: return@mapNotNull null
             val raw = rec.raw() ?: return@mapNotNull null
@@ -64,7 +62,7 @@ class Labels(private val data: Dataset, dir: File) {
             table(
                 listOf("When", "Task", "Score", "Arm") + variants.map { it.first },
                 scored.sortedWith(compareBy({ it.score }, { it.rec.startMillis })).map { s ->
-                    val at = Instant.ofEpochMilli(s.rec.startMillis).atZone(zone)
+                    val at = zones.local(s.rec.startMillis)
                     listOf(
                         "%02d:%02d".format(at.hour, at.minute), s.rec.label!!.removePrefix("Guided: "), s.score.toString(),
                         s.results[0]?.context?.name?.lowercase() ?: "n/a",

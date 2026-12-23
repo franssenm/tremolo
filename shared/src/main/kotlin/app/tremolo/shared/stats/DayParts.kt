@@ -1,7 +1,5 @@
 package app.tremolo.shared.stats
 
-import java.time.Instant
-import java.time.ZoneId
 
 /**
  * Parts of the waking day. Tremor follows the clock: in the recordings this was built on it
@@ -38,16 +36,16 @@ object DayParts {
     const val MIN_DAYS = 3
 
     /** Time with tremor of [a] and [b] per part of the day. */
-    fun compare(a: List<Sample>, b: List<Sample>, zone: ZoneId, seed: Int = 42): List<DayPartRow> =
+    fun compare(a: List<Sample>, b: List<Sample>, zones: ZoneHistory, seed: Int = 42): List<DayPartRow> =
         DayPart.entries.map { part ->
             fun within(samples: List<Sample>) = samples.filter {
-                TrialStatistics.isUsable(it) && Instant.ofEpochMilli(it.timeMillis).atZone(zone).hour in part.hours
+                TrialStatistics.isUsable(it) && zones.local(it.timeMillis).hour in part.hours
             }
             val inA = within(a)
             val inB = within(b)
             fun days(samples: List<Sample>) =
-                samples.map { Instant.ofEpochMilli(it.timeMillis).atZone(zone).toLocalDate() }.distinct().size
-            val verdict = TrialStatistics.compare(inA, inB, seed, zone, CONFIDENCE).tremorTime.verdict
+                samples.map { zones.dateOf(it.timeMillis) }.distinct().size
+            val verdict = TrialStatistics.compare(inA, inB, seed, zones, CONFIDENCE).tremorTime.verdict
             val tooFewDays = verdict != Verdict.NOT_ENOUGH_DATA && minOf(days(inA), days(inB)) < MIN_DAYS
             DayPartRow(
                 part,

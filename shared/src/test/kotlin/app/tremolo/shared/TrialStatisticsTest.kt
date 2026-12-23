@@ -8,6 +8,7 @@ import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.TrialStatistics
 import app.tremolo.shared.stats.Verdict
 import java.time.ZoneOffset
+import app.tremolo.shared.stats.ZoneHistory
 import kotlin.random.Random
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -58,7 +59,7 @@ class TrialStatisticsTest {
             sample(34 * hour, 1.0, 90.0, MovementContext.GROSS),
             sample(35 * hour, 1.0, 90.0, MovementContext.WALKING),
         )
-        val s = TrialStatistics.summarize(samples, ZoneOffset.UTC)
+        val s = TrialStatistics.summarize(samples, ZoneHistory.of(ZoneOffset.UTC))
         assertEquals(5, s.windowCount)
         assertEquals(3, s.usableCount)
         assertEquals(50.0, s.tremorTimePct!!.value, 1e-9)
@@ -74,7 +75,7 @@ class TrialStatisticsTest {
 
     @Test
     fun `empty trial gives an empty summary`() {
-        val s = TrialStatistics.summarize(emptyList(), ZoneOffset.UTC)
+        val s = TrialStatistics.summarize(emptyList(), ZoneHistory.of(ZoneOffset.UTC))
         assertEquals(0, s.windowCount)
         assertNull(s.tremorTimePct)
         assertNull(s.medianAmplitude)
@@ -108,13 +109,13 @@ class TrialStatisticsTest {
         }
         val a = days(0.1, 0.1, 0.7)
         val b = days(0.2, 0.2, 0.2)
-        val c = TrialStatistics.compare(a, b, zone = ZoneOffset.UTC)
+        val c = TrialStatistics.compare(a, b, zones = ZoneHistory.of(ZoneOffset.UTC))
         assertEquals(Verdict.NO_CLEAR_DIFFERENCE, c.tremorTime.verdict)
         val d = c.tremorTime.difference!!
         assertEquals(10.0, d.value, 1e-9)
         assertTrue("${d.low}..${d.high}", d.low <= -9.0 && d.high >= 40.0)
         // The same every day: then the days add no doubt.
-        assertEquals(Verdict.B_BETTER, TrialStatistics.compare(days(0.3, 0.3, 0.3), b, zone = ZoneOffset.UTC).tremorTime.verdict)
+        assertEquals(Verdict.B_BETTER, TrialStatistics.compare(days(0.3, 0.3, 0.3), b, zones = ZoneHistory.of(ZoneOffset.UTC)).tremorTime.verdict)
     }
 
     @Test

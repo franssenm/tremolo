@@ -1,8 +1,6 @@
 package app.tremolo.shared.stats
 
-import java.time.Instant
 import java.time.LocalDate
-import java.time.ZoneId
 
 /**
  * What kind of day a measurement was taken on. A day at a desk at home, a day among
@@ -30,19 +28,19 @@ object DayKind {
         else -> "on days off"
     }
 
-    internal fun of(sample: Sample, kinds: Map<LocalDate, String>, zone: ZoneId): String? =
-        kinds[Instant.ofEpochMilli(sample.timeMillis).atZone(zone).toLocalDate()]
+    internal fun of(sample: Sample, kinds: Map<LocalDate, String>, zones: ZoneHistory): String? =
+        kinds[zones.dateOf(sample.timeMillis)]
 
     /** One line of the "by kind of day" breakdown. */
     data class Group(val kind: String, val days: Int, val summary: GroupSummary)
 
     /** Usable measurements grouped by the kind of day they fall on; days without a kind are left out. */
-    fun breakdown(samples: List<Sample>, kinds: Map<LocalDate, String>, zone: ZoneId): List<Group> {
+    fun breakdown(samples: List<Sample>, kinds: Map<LocalDate, String>, zones: ZoneHistory): List<Group> {
         val usable = samples.filter(TrialStatistics::isUsable)
         return ALL.mapNotNull { kind ->
-            val mine = usable.filter { of(it, kinds, zone) == kind }
+            val mine = usable.filter { of(it, kinds, zones) == kind }
             if (mine.isEmpty()) return@mapNotNull null
-            val days = mine.map { Instant.ofEpochMilli(it.timeMillis).atZone(zone).toLocalDate() }.distinct().size
+            val days = mine.map { zones.dateOf(it.timeMillis) }.distinct().size
             Group(kind, days, TrialStatistics.group(mine))
         }
     }

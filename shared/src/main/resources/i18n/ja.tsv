@@ -890,3 +890,12 @@ too few days to judge	日数が少なすぎて判定できません
 clearly less tremor with {}	{}のほうが明らかに振戦が少ない
 no clear difference	明確な差なし
 Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	振戦のある時間の割合（%）。かっこ内は測定回数です。時間帯ごとの判定は、両方の設定でそれぞれ{}日以上ある場合にのみ表示されます。
+Time zones	タイムゾーン
+Results use the clock of the place where you were measured. Tremolo notes it when your phone changes time zone. Were you in another zone before that? Add it here.	結果には、測定した場所の時刻を使います。スマートフォンのタイムゾーンが変わると、Tremolo が記録します。それ以前に別のタイムゾーンにいた場合は、ここで追加してください。
+Until {}	{} まで
+Current time zone	現在のタイムゾーン
+Add an earlier time zone	以前のタイムゾーンを追加
+City or time zone, in English	都市またはタイムゾーン（英語）
+When did your phone change to the next zone? Use the time it showed after the change.	スマートフォンが次のタイムゾーンに変わったのはいつですか？変更後に表示された時刻を入力してください。
+Choose the day	日を選ぶ
+Clock after the change	変更後の時刻

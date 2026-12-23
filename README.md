@@ -111,6 +111,8 @@ both problems:
   (severe). These scored recordings show how well the detection agrees with your own judgement.
 - The hand you write with. A watch on that hand sees more everyday movement, which makes
   tremor harder to measure; the report mentions it.
+- Time zones: after a journey, older results keep the time of day of the place where they were
+  measured. The app notes every change of zone, and an earlier one can be added in the settings.
 - Three measuring paces, from about 4 to about 15 checks an hour.
 - English, Dutch, French, German, Spanish, Italian, Portuguese, Japanese, Korean, Chinese
   (Simplified) and Arabic. Only English and Dutch were written by a speaker of the language;
@@ -212,8 +214,9 @@ keyed by the English text.
 The bench runs the same analysis code as the app over recordings on a computer. It is how a
 change to the detection is judged before it reaches the phone. It needs a folder that holds a
 copy of the phone's recordings (`raw/`) and the lists that `tools/export_windows.py` writes
-from a copy of the app's database. Keep that folder outside the repository: it is personal
-data.
+from a copy of the app's database. With the `prefs.xml` from the same backup next to the
+database, times of day follow the time zones the wearer was in. Keep that folder outside the
+repository: it is personal data.
 
 ```sh
 python tools/export_windows.py <copy of tremolo.db> <data folder>

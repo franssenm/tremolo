@@ -890,3 +890,12 @@ too few days to judge	天数太少，无法判断
 clearly less tremor with {}	{} 的震颤明显更少
 no clear difference	没有明显差异
 Percent of time with tremor, with the number of measurements in brackets. A part of the day gets a verdict only with at least {} days on both settings.	有震颤的时间所占百分比，括号内为测量次数。只有两种设置都至少有 {} 天时，该时段才会给出结论。
+Time zones	时区
+Results use the clock of the place where you were measured. Tremolo notes it when your phone changes time zone. Were you in another zone before that? Add it here.	结果使用测量所在地的时间。手机更改时区时，Tremolo 会记录下来。在那之前您在其他时区吗？请在此添加。
+Until {}	直到 {}
+Current time zone	当前时区
+Add an earlier time zone	添加以前的时区
+City or time zone, in English	城市或时区（英文）
+When did your phone change to the next zone? Use the time it showed after the change.	您的手机是什么时候切换到下一个时区的？请使用切换后显示的时间。
+Choose the day	选择日期
+Clock after the change	切换后的时间

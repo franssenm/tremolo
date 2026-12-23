@@ -7,12 +7,13 @@ import app.tremolo.shared.stats.DayParts
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.Verdict
 import java.time.ZoneOffset
+import app.tremolo.shared.stats.ZoneHistory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
 
 class DayPartsTest {
-    private val zone = ZoneOffset.UTC
+    private val zone = ZoneHistory.of(ZoneOffset.UTC)
     private val hourMillis = 3_600_000L
 
     private fun sample(day: Int, hour: Int, fraction: Double, context: MovementContext = MovementContext.REST) = Sample(

@@ -2,7 +2,6 @@ package app.tremolo.shared.stats
 
 import app.tremolo.shared.dsp.MovementContext
 import app.tremolo.shared.dsp.WindowFeatures
-import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
 import kotlin.random.Random
@@ -60,11 +59,11 @@ object TrialStatistics {
     const val MIN_SAMPLES_TO_COMPARE = 30
     private const val RESAMPLES = 1000
 
-    fun summarize(samples: List<Sample>, zone: ZoneId, seed: Int = 42): TrialSummary {
+    fun summarize(samples: List<Sample>, zones: ZoneHistory, seed: Int = 42): TrialSummary {
         val usable = samples.filter(::isUsable)
         val amplitudes = usable.map { it.features.tremorRmsDegPerSec }.toDoubleArray()
-        val fractionDays = perDay(usable, zone) { it.features.tremorFraction * 100.0 }
-        val amplitudeDays = perDay(usable, zone) { it.features.tremorRmsDegPerSec }
+        val fractionDays = perDay(usable, zones) { it.features.tremorFraction * 100.0 }
+        val amplitudeDays = perDay(usable, zones) { it.features.tremorRmsDegPerSec }
         val detected = usable.filter { it.features.tremorDetected }
         val random = Random(seed)
 
@@ -80,9 +79,9 @@ object TrialStatistics {
                 if (detected.isEmpty()) null
                 else median(detected.map { it.features.dominantFreqHz }.toDoubleArray()),
             byContext = samples.groupBy { it.features.context }.mapValues { group(it.value) },
-            byHour = usable.groupBy { localTime(it, zone).hour }
+            byHour = usable.groupBy { localTime(it, zones).hour }
                 .toSortedMap().mapValues { group(it.value) },
-            byDay = usable.groupBy { localTime(it, zone).toLocalDate() }
+            byDay = usable.groupBy { localTime(it, zones).toLocalDate() }
                 .toSortedMap().mapValues { group(it.value) },
             walking = samples.filter { it.features.context == MovementContext.WALKING && it.features.cadenceSpm > 0 }
                 .takeIf { it.isNotEmpty() }
@@ -102,28 +101,28 @@ object TrialStatistics {
      * counts as clear when the interval at [confidence] leaves out zero.
      */
     fun compare(
-        a: List<Sample>, b: List<Sample>, seed: Int = 42, zone: ZoneId = ZoneId.systemDefault(), confidence: Double = 0.95,
+        a: List<Sample>, b: List<Sample>, seed: Int = 42, zones: ZoneHistory = ZoneHistory.of(ZoneId.systemDefault()), confidence: Double = 0.95,
     ): Comparison {
         val ua = a.filter(::isUsable)
         val ub = b.filter(::isUsable)
         val random = Random(seed)
         return Comparison(
             tremorTime = compareMetric(
-                perDay(ua, zone) { it.features.tremorFraction * 100.0 },
-                perDay(ub, zone) { it.features.tremorFraction * 100.0 },
+                perDay(ua, zones) { it.features.tremorFraction * 100.0 },
+                perDay(ub, zones) { it.features.tremorFraction * 100.0 },
                 random, confidence, ::mean,
             ),
             amplitude = compareMetric(
-                perDay(ua, zone) { it.features.tremorRmsDegPerSec },
-                perDay(ub, zone) { it.features.tremorRmsDegPerSec },
+                perDay(ua, zones) { it.features.tremorRmsDegPerSec },
+                perDay(ub, zones) { it.features.tremorRmsDegPerSec },
                 random, confidence, ::median,
             ),
         )
     }
 
     /** One measure of the samples, kept apart per calendar day. */
-    private fun perDay(samples: List<Sample>, zone: ZoneId, value: (Sample) -> Double): List<DoubleArray> =
-        samples.groupBy { localTime(it, zone).toLocalDate() }.toSortedMap().values
+    private fun perDay(samples: List<Sample>, zones: ZoneHistory, value: (Sample) -> Double): List<DoubleArray> =
+        samples.groupBy { localTime(it, zones).toLocalDate() }.toSortedMap().values
             .map { day -> DoubleArray(day.size) { value(day[it]) } }
 
     private fun pooled(days: List<DoubleArray>): DoubleArray {
@@ -175,8 +174,8 @@ object TrialStatistics {
         medianAmplitude = median(samples.map { it.features.tremorRmsDegPerSec }.toDoubleArray()),
     )
 
-    private fun localTime(sample: Sample, zone: ZoneId) =
-        Instant.ofEpochMilli(sample.timeMillis).atZone(zone).toLocalDateTime()
+    private fun localTime(sample: Sample, zones: ZoneHistory) =
+        zones.local(sample.timeMillis)
 
     private fun bootstrap(
         days: List<DoubleArray>,

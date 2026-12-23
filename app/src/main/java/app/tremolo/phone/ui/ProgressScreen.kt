@@ -15,9 +15,8 @@ import app.tremolo.phone.report.loadReport
 import app.tremolo.phone.report.plannedChecks
 import app.tremolo.shared.i18n.tr
 import app.tremolo.shared.stats.TrialStatistics
-import java.time.Instant
+import app.tremolo.shared.stats.ZoneHistory
 import java.time.LocalDate
-import java.time.ZoneId
 
 /** What one day of a trial has collected. Counts only: nothing about what was measured. */
 private class DayProgress(
@@ -29,8 +28,8 @@ private class DayProgress(
     val tests: Int,
 )
 
-private fun dayProgress(report: TrialReport, now: Long, zone: ZoneId): List<DayProgress> {
-    fun dayOf(millis: Long) = Instant.ofEpochMilli(millis).atZone(zone).toLocalDate()
+private fun dayProgress(report: TrialReport, now: Long, zones: ZoneHistory): List<DayProgress> {
+    fun dayOf(millis: Long) = zones.dateOf(millis)
     val trial = report.trial
     val first = dayOf(trial.startMillis)
     val last = dayOf(minOf(now, trial.endMillis))
@@ -68,8 +67,8 @@ fun ProgressScreen(trialId: String, onBack: () -> Unit, navigate: (String) -> Un
             return@Screen
         }
         val trial = loaded.trial
-        val zone = ZoneId.systemDefault()
-        val days = dayProgress(loaded, now, zone)
+        val zones = app.zones
+        val days = dayProgress(loaded, now, zones)
 
         Text(loaded.label, style = MaterialTheme.typography.headlineSmall)
         Text(
@@ -98,7 +97,7 @@ fun ProgressScreen(trialId: String, onBack: () -> Unit, navigate: (String) -> Un
         }
 
         SectionTitle("Collected by the watch")
-        val planned = plannedChecks(trial, now, zone)
+        val planned = plannedChecks(trial, now, zones)
         val made = loaded.hiddenWindows.size + loaded.skips.values.sum()
         LabelValue("Checks made", "$made of about ${Fmt.num(planned, 0)} planned")
         loaded.coverage().forEach { (label, value) -> LabelValue(label, value) }
@@ -117,7 +116,7 @@ fun ProgressScreen(trialId: String, onBack: () -> Unit, navigate: (String) -> Un
             SectionTitle("Checks per day")
             // A full day's worth, for trials long enough to have one.
             val perDay = if (length >= 86_400_000L) {
-                plannedChecks(trial.copy(endedMillis = null), trial.startMillis + 86_400_000L, zone)
+                plannedChecks(trial.copy(endedMillis = null), trial.startMillis + 86_400_000L, zones)
             } else {
                 null
             }
@@ -143,7 +142,7 @@ fun ProgressScreen(trialId: String, onBack: () -> Unit, navigate: (String) -> Un
         }
         LabelValue("Guided tests on the watch", loaded.tests.size.toString())
         LabelValue("Hand and speech tests", loaded.phoneTests.size.toString())
-        val today = LocalDate.now(zone)
+        val today = zones.dateOf(now)
         if (trial.isRunning(now) && days.any { it.day == today && !it.rated }) {
             BigOutlinedButton(onClick = { navigate("rating") }, modifier = Modifier.fillMaxWidth()) {
                 Text("Rate today")

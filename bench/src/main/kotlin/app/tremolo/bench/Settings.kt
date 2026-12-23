@@ -7,8 +7,6 @@ import app.tremolo.shared.dsp.WindowFeatures
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
-import java.time.Instant
-import java.time.ZoneId
 import kotlin.math.sqrt
 
 /** Finished settings side by side, per part of the day. A running trial is never shown. */
@@ -17,7 +15,7 @@ class Settings(private val data: Dataset, private val params: AnalyzerParams = A
 
     fun run(): String {
         val text = StringBuilder()
-        val zone = ZoneId.systemDefault()
+        val zones = data.zones
         val now = System.currentTimeMillis()
         val finished = data.trials.filter { it.endMillis < now }.associateBy { it.id }
         val passive = data.recordings.filter { it.hasRaw && it.kind == "PASSIVE" && it.trialId in finished.keys }.mapNotNull { rec ->
@@ -26,7 +24,7 @@ class Settings(private val data: Dataset, private val params: AnalyzerParams = A
         }
         val asleep = SleepClassifier.split(passive.map { Sample(it.time, it.features) }).asleep.map { it.timeMillis }.toSet()
         val usable = passive.filter { it.time !in asleep && TrialStatistics.isUsable(Sample(it.time, it.features)) }
-        fun at(c: Check) = Instant.ofEpochMilli(c.time).atZone(zone)
+        fun at(c: Check) = zones.local(c.time)
         fun value(list: List<Check>) = 100 * list.map { it.features.tremorFraction }.average()
         fun share(list: List<Check>) = if (list.size < 8) "n/a" else value(list).f(0) + "%"
         fun strength(list: List<Check>) = Stats.median(list.filter { it.features.tremorDetected }.map { it.features.tremorRmsWhenPresent }).f(1)
@@ -101,14 +99,14 @@ class Settings(private val data: Dataset, private val params: AnalyzerParams = A
             text.appendLine("## As the app will show it").appendLine()
             fun samples(s: String) = usable.filter { it.setting == s }.map { Sample(it.time, it.features) }
             settings.drop(1).forEach { b ->
-                val rows = app.tremolo.shared.stats.DayParts.compare(samples(settings[0]), samples(b), zone)
+                val rows = app.tremolo.shared.stats.DayParts.compare(samples(settings[0]), samples(b), zones)
                 text.append(
                     table(
                         listOf("Part of the day", "A: ${settings[0]}", "B: $b", "Verdict"),
                         rows.map { listOf(it.part.title, it.a?.tremorTimePct?.let { v -> v.f(0) + "%" } ?: "n/a", it.b?.tremorTimePct?.let { v -> v.f(0) + "%" } ?: "n/a", it.verdict.toString()) },
                     ),
                 )
-                val whole = TrialStatistics.compare(samples(settings[0]), samples(b), zone = zone).tremorTime
+                val whole = TrialStatistics.compare(samples(settings[0]), samples(b), zones = zones).tremorTime
                 text.appendLine().appendLine("Whole day: ${whole.verdict}" + (whole.difference?.let { d -> ", difference ${d.value.f(1)} (${d.low.f(1)} to ${d.high.f(1)})" } ?: "")).appendLine()
             }
         }

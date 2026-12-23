@@ -5,8 +5,6 @@ import app.tremolo.shared.dsp.TremorAnalyzer
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.SleepClassifier
 import app.tremolo.shared.stats.TrialStatistics
-import java.time.Instant
-import java.time.ZoneId
 
 /**
  * Does the arm-in-use figure follow the arm-still figure? Tremor that is really there should make
@@ -17,7 +15,7 @@ class Agree(private val data: Dataset) {
     private class Check(val time: Long, val still: Boolean, val fractions: List<Double>)
 
     fun run(): String {
-        val zone = ZoneId.systemDefault()
+        val zones = data.zones
         val now = System.currentTimeMillis()
         val finished = data.trials.filter { it.endMillis < now }.map { it.id }.toSet()
         val analysed = data.recordings.filter { it.hasRaw && it.kind == "PASSIVE" && it.trialId in finished }.mapNotNull { rec ->
@@ -32,7 +30,7 @@ class Agree(private val data: Dataset) {
         }.map { (rec, current, raw) ->
             Check(rec.startMillis, current.context == MovementContext.REST, candidateRules.map { TremorAnalyzer.analyze(raw, it.second)?.tremorFraction ?: 0.0 })
         }
-        fun at(c: Check) = Instant.ofEpochMilli(c.time).atZone(zone)
+        fun at(c: Check) = zones.local(c.time)
         fun part(c: Check) = when (at(c).hour) { in 0..11 -> 0; in 12..16 -> 1; in 17..19 -> 2; else -> 3 }
 
         class Cell(val part: Int, val still: Double, val inUse: List<Double>)

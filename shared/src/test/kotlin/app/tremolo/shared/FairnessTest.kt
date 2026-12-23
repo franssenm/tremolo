@@ -5,13 +5,14 @@ import app.tremolo.shared.dsp.WindowFeatures
 import app.tremolo.shared.stats.Fairness
 import app.tremolo.shared.stats.Sample
 import java.time.ZoneOffset
+import app.tremolo.shared.stats.ZoneHistory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class FairnessTest {
-    private val zone = ZoneOffset.UTC
+    private val zone = ZoneHistory.of(ZoneOffset.UTC)
     private val hourMillis = 3_600_000L
 
     private fun sample(day: Int, hour: Int, fraction: Double, context: MovementContext = MovementContext.REST) = Sample(

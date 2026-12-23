@@ -6,10 +6,10 @@ import androidx.health.connect.client.permission.HealthPermission
 import androidx.health.connect.client.records.SleepSessionRecord
 import androidx.health.connect.client.request.ReadRecordsRequest
 import androidx.health.connect.client.time.TimeRangeFilter
+import app.tremolo.shared.stats.ZoneHistory
 import java.time.Duration
 import java.time.Instant
 import java.time.LocalDate
-import java.time.ZoneId
 
 /**
  * Reads sleep from Health Connect, the on-phone store that Fitbit (Pixel Watch), Samsung
@@ -33,10 +33,10 @@ object SleepImport {
      * is missing, not allowed, or holds no sleep.
      */
     suspend fun hoursByWakeDay(
-        context: Context, fromMillis: Long, toMillis: Long, zone: ZoneId,
+        context: Context, fromMillis: Long, toMillis: Long, zones: ZoneHistory,
     ): Map<LocalDate, Double> {
-        return hoursByDay(read(context, fromMillis, toMillis), zone).filterKeys {
-            !it.isBefore(Instant.ofEpochMilli(fromMillis).atZone(zone).toLocalDate())
+        return hoursByDay(read(context, fromMillis, toMillis), zones).filterKeys {
+            !it.isBefore(zones.dateOf(fromMillis))
         }
     }
 
@@ -67,7 +67,7 @@ object SleepImport {
      * the same night) or are separated by a short time awake are joined; of what remains,
      * only the longest stretch of a day counts, so naps and stray entries do not inflate it.
      */
-    internal fun hoursByDay(sessions: List<Pair<Instant, Instant>>, zone: ZoneId): Map<LocalDate, Double> {
+    internal fun hoursByDay(sessions: List<Pair<Instant, Instant>>, zones: ZoneHistory): Map<LocalDate, Double> {
         val merged = ArrayList<Pair<Instant, Instant>>()
         for (session in sessions.sortedBy { it.first }) {
             val last = merged.lastOrNull()
@@ -77,7 +77,7 @@ object SleepImport {
                 merged += session
             }
         }
-        return merged.groupBy { it.second.atZone(zone).toLocalDate() }
+        return merged.groupBy { zones.dateOf(it.second.toEpochMilli()) }
             .mapValues { (_, list) -> list.maxOf { Duration.between(it.first, it.second).toMinutes() } / 60.0 }
     }
 }
