@@ -37,7 +37,8 @@ object CaptureSchedule {
             nowMillis + min * 1000L,
         )
         if (!isAwake(config, candidate, zone)) {
-            candidate = nextWakeStart(config, candidate, zone) + random.nextInt(max) * 1000L
+            val wake = nextWakeStart(config, candidate, zone)
+            candidate = wake + random.nextInt(awakeSeconds(config, wake, zone, max)) * 1000L
         }
         return if (candidate >= config.endMillis) null else candidate
     }
@@ -53,10 +54,19 @@ object CaptureSchedule {
 
     private fun nextWakeStart(config: TrialConfig, millis: Long, zone: ZoneId): Long {
         val at = Instant.ofEpochMilli(millis).atZone(zone)
-        var wake = at.toLocalDate()
+        fun on(daysAhead: Long) = at.toLocalDate().plusDays(daysAhead)
             .atTime(config.wakeStartMinute / 60, config.wakeStartMinute % 60)
-            .atZone(zone)
-        if (!wake.isAfter(at)) wake = wake.plusDays(1)
-        return wake.toInstant().toEpochMilli()
+            .atZone(zone).toInstant().toEpochMilli()
+        var days = 0L
+        // When the clock goes forward it can skip short waking hours altogether.
+        while (on(days) <= millis || !isAwake(config, on(days), zone)) days++
+        return on(days)
+    }
+
+    /** How long the waking hours last from [wakeMillis] on, in seconds, looking no further than [limit]. */
+    private fun awakeSeconds(config: TrialConfig, wakeMillis: Long, zone: ZoneId, limit: Int): Int {
+        var seconds = 60
+        while (seconds < limit && isAwake(config, wakeMillis + seconds * 1000L, zone)) seconds += 60
+        return minOf(seconds, limit)
     }
 }

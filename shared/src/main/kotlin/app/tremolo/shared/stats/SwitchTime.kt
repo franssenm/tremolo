@@ -9,11 +9,18 @@ import java.time.ZoneId
  * moment with that time on the clock.
  */
 object SwitchTime {
-    /** The latest moment at or before [nowMillis] at which the clock showed [minuteOfDay]. */
+    /**
+     * The latest moment at or before [nowMillis] at which the clock showed [minuteOfDay]. When
+     * the clock goes back it shows some times twice, and the second one counts once it has
+     * passed; when it goes forward it skips some, and those are looked for on an earlier day.
+     */
     fun resolve(minuteOfDay: Int, nowMillis: Long, zone: ZoneId): Long {
         val today = Instant.ofEpochMilli(nowMillis).atZone(zone).toLocalDate()
-        fun on(daysBack: Long) = today.minusDays(daysBack)
-            .atTime(minuteOfDay / 60 % 24, minuteOfDay % 60).atZone(zone).toInstant().toEpochMilli()
-        return on(0).takeIf { it <= nowMillis } ?: on(1)
+        // From tomorrow, which a clock set back over midnight has already shown, to three days
+        // ago, in case both a day and the time on the day before it were skipped.
+        return (-1L..3L).flatMap { daysBack ->
+            val time = today.minusDays(daysBack).atTime(minuteOfDay / 60 % 24, minuteOfDay % 60)
+            zone.rules.getValidOffsets(time).map { time.toInstant(it).toEpochMilli() }
+        }.filter { it <= nowMillis }.max()
     }
 }

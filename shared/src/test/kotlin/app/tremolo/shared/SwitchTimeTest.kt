@@ -1,6 +1,7 @@
 package app.tremolo.shared
 
 import app.tremolo.shared.stats.SwitchTime
+import java.time.Instant
 import java.time.LocalDateTime
 import java.time.ZoneId
 import org.junit.Assert.assertEquals
@@ -25,6 +26,21 @@ class SwitchTimeTest {
     @Test
     fun aTimeStillToComeTodayWasYesterday() {
         assertEquals(at(1, 22, 30), SwitchTime.resolve(22 * 60 + 30, at(2, 9, 0), zone))
+    }
+
+    private fun utc(text: String) = Instant.parse(text).toEpochMilli()
+
+    @Test
+    fun aTimeTheClockShowedTwiceIsTheLatestThatHasPassed() {
+        // On 25 October 2026 the clock went from 03:00 back to 02:00, so 02:30 came twice.
+        assertEquals(utc("2026-10-25T01:30:00Z"), SwitchTime.resolve(2 * 60 + 30, utc("2026-10-25T02:00:00Z"), zone))
+        assertEquals(utc("2026-10-25T00:30:00Z"), SwitchTime.resolve(2 * 60 + 30, utc("2026-10-25T01:10:00Z"), zone))
+    }
+
+    @Test
+    fun aTimeTheClockSkippedTodayWasYesterday() {
+        // On 29 March 2026 the clock went from 02:00 to 03:00.
+        assertEquals(utc("2026-03-28T01:30:00Z"), SwitchTime.resolve(2 * 60 + 30, utc("2026-03-29T10:00:00Z"), zone))
     }
 
     @Test

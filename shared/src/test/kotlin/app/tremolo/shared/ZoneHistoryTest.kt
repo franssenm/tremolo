@@ -5,6 +5,7 @@ import app.tremolo.shared.stats.DayOwner
 import app.tremolo.shared.stats.Sample
 import app.tremolo.shared.stats.TrialStatistics
 import app.tremolo.shared.stats.ZoneHistory
+import java.time.Instant
 import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.ZoneId
@@ -68,6 +69,16 @@ class ZoneHistoryTest {
         // Going east, the clock jumps from 09:00 to 15:00.
         val back = ZoneHistory.of(away).changedTo(home, at(home, 28, 15))
         assertEquals(at(home, 28, 15), back.millisOf(LocalDateTime.of(2026, 12, 28, 12, 0)))
+    }
+
+    @Test
+    fun aTimeSkippedAtHomeButShownAfterAJourneyIsTheOneShown() {
+        fun utc(text: String) = Instant.parse(text).toEpochMilli()
+        // On 29 March 2026 the clock at home went from 02:00 to 03:00, at 01:00 UTC.
+        val zones = ZoneHistory.of(home).changedTo(ZoneId.of("UTC"), utc("2026-03-29T02:00:00Z"))
+        assertEquals(utc("2026-03-29T02:30:00Z"), zones.millisOf(LocalDateTime.of(2026, 3, 29, 2, 30)))
+        // Without the journey it was never shown; the moment an hour later stands in for it.
+        assertEquals(utc("2026-03-29T01:30:00Z"), ZoneHistory.of(home).millisOf(LocalDateTime.of(2026, 3, 29, 2, 30)))
     }
 
     @Test

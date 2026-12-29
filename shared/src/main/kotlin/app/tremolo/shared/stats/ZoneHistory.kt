@@ -30,10 +30,16 @@ class ZoneHistory private constructor(
      * twice, the first; when a journey east skipped it, the moment of the change.
      */
     fun millisOf(time: LocalDateTime): Long {
+        fun until(i: Int) = periods.getOrNull(i + 1)?.fromMillis ?: Long.MAX_VALUE
+        periods.forEachIndexed { i, period ->
+            // None when a clock change skips the time in this zone, two when it repeats it.
+            period.zone.rules.getValidOffsets(time).map { time.toInstant(it).toEpochMilli() }
+                .firstOrNull { it >= period.fromMillis && it < until(i) }?.let { return it }
+        }
+        // The clock never showed it.
         periods.forEachIndexed { i, period ->
             val at = time.atZone(period.zone).toInstant().toEpochMilli()
-            val until = periods.getOrNull(i + 1)?.fromMillis ?: Long.MAX_VALUE
-            if (at < until) return maxOf(at, period.fromMillis)
+            if (at < until(i)) return maxOf(at, period.fromMillis)
         }
         error("the last period has no end")
     }

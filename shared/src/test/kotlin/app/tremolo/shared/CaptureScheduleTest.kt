@@ -2,7 +2,9 @@ package app.tremolo.shared
 
 import app.tremolo.shared.protocol.CaptureSchedule
 import app.tremolo.shared.protocol.TrialConfig
+import java.time.Instant
 import java.time.LocalDateTime
+import java.time.ZoneId
 import java.time.ZoneOffset
 import kotlin.random.Random
 import org.junit.Assert.assertNull
@@ -71,6 +73,28 @@ class CaptureScheduleTest {
             now = CaptureSchedule.next(config, now, random, zone) ?: return
             assertTrue(CaptureSchedule.isAwake(config, now, zone))
         }
+    }
+
+    @Test
+    fun `waking hours shorter than the longest gap still hold the check`() {
+        val short = config.copy(wakeStartMinute = 8 * 60, wakeEndMinute = 8 * 60 + 10)
+        repeat(200) { seed ->
+            val next = CaptureSchedule.next(short, at(2, 12), Random(seed), zone)!!
+            assertTrue(next >= at(3, 8) && next < at(3, 8, 10))
+        }
+    }
+
+    @Test
+    fun `waking hours the clock skips are passed over to the next day`() {
+        // On 29 March 2026 the clock went from 02:00 to 03:00.
+        val amsterdam = ZoneId.of("Europe/Amsterdam")
+        fun utc(text: String) = Instant.parse(text).toEpochMilli()
+        val short = config.copy(
+            startMillis = utc("2026-03-01T00:00:00Z"), endMillis = utc("2026-04-10T00:00:00Z"),
+            wakeStartMinute = 2 * 60, wakeEndMinute = 2 * 60 + 30,
+        )
+        val next = CaptureSchedule.next(short, utc("2026-03-28T12:00:00Z"), Random(1), amsterdam)!!
+        assertTrue(next >= utc("2026-03-30T00:00:00Z") && next < utc("2026-03-30T00:30:00Z"))
     }
 
     @Test
